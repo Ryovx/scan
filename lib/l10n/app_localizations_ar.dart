@@ -410,6 +410,49 @@ class AppLocalizationsAr extends AppLocalizations {
   String get qrCrypto => 'عنوان بيتكوين';
 
   @override
+  String get qrStyle => 'التصميم';
+
+  @override
+  String get qrStylePlain => 'أسود على أبيض';
+
+  @override
+  String get qrStyleCustom => 'مخصص';
+
+  @override
+  String get qrStyleShape => 'شكل المربعات';
+
+  @override
+  String get qrStyleSquare => 'مربعات';
+
+  @override
+  String get qrStyleRounded => 'زوايا دائرية';
+
+  @override
+  String get qrStyleDots => 'نقاط';
+
+  @override
+  String get qrStyleDiamond => 'معينات';
+
+  @override
+  String get qrStyleColour => 'اللون';
+
+  @override
+  String get qrStyleGradient => 'تدرج لوني';
+
+  @override
+  String get qrStyleLogoChoose => 'اختر شعارًا';
+
+  @override
+  String get qrStyleLogoChange => 'غيّر الشعار';
+
+  @override
+  String get qrStyleLogoRemove => 'أزل الشعار';
+
+  @override
+  String get qrStyleNote =>
+      'الأسود على الأبيض يُقرأ على كل هاتف. الشعار أو التدرج يجعل الرمز أجمل وقد يمنع قارئًا في المتجر من قراءته، فاحتفظ بهما للشاشات وللطباعة التي تتحكم بها.';
+
+  @override
   String get fieldFirstName => 'الاسم الأول';
 
   @override

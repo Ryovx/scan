@@ -153,6 +153,18 @@ void main() {
         });
       }
 
+
+      testWidgets('qr style $suffix', (tester) async {
+        tester.view.devicePixelRatio = 1;
+        tester.view.physicalSize = const Size(412, 915);
+        addTearDown(tester.view.reset);
+        await tester.pumpWidget(_app(locale: locale, textScale: scale, child: const Scaffold(body: QrView())));
+        await tester.pumpAndSettle();
+        await tester.tap(find.byType(ExpansionTile));
+        await tester.pumpAndSettle();
+        await expectLater(find.byType(QrView), matchesGoldenFile('goldens/qr_style_$suffix.png'));
+      });
+
       testWidgets('settings $suffix', (tester) async {
         tester.view.devicePixelRatio = 1;
         tester.view.physicalSize = const Size(412, 915);

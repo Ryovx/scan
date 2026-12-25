@@ -21,6 +21,7 @@ It is built for the everyday case: a code on a poster, a router, a parcel, a bus
 | Text | The text, selectable. |
 
 - Creates codes as well as reading them, and creation is split in two because the two are different jobs. QR is its own screen with a content type: link, text, Wi-Fi network, contact, email, phone number, text message, WhatsApp message, location, calendar event, one-time password or Bitcoin address, each with its own form and its own validation. Barcode is the symbologies: Data Matrix, Aztec, PDF417, Code 128, Code 39, Code 93, EAN-13, EAN-8, UPC-A, ITF-14 and ITF. The code is drawn on the phone and leaves it only through the system share sheet.
+- Styles a QR code when the plain one is not what you want: module shape (squares, rounded, dots, diamonds), a foreground colour or a gradient, and a logo in the middle. Styling is off by default and the app says why on the styling panel, because black on white is what reads at every till. Every style the app offers is rendered and decoded back by ZXing in the test suite, logo included, and the three finder patterns stay solid squares so a reader can find the code before it reads a single module.
 - Keeps a history of what was scanned, on the device, which you can delete from Settings or by swiping an entry away.
 - Speaks English, Arabic, Japanese and Chinese, with full right-to-left layout, and lets you pick the language in Settings instead of following the phone. Appearance is light, dark or the system's.
 

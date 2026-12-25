@@ -1,7 +1,6 @@
 import 'dart:io';
 import 'dart:ui' as ui;
 
-import 'package:barcode/barcode.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:path_provider/path_provider.dart';
@@ -9,21 +8,16 @@ import 'package:share_plus/share_plus.dart';
 
 import '../../../core/platform/external_actions.dart';
 import '../../../l10n/app_localizations.dart';
-import 'code_canvas.dart';
 
 class CodePreview extends StatefulWidget {
   const CodePreview({
     super.key,
-    required this.elements,
-    required this.designSize,
-    required this.twoDimensional,
+    required this.preview,
     required this.payload,
     required this.fileName,
   });
 
-  final List<BarcodeElement> elements;
-  final Size designSize;
-  final bool twoDimensional;
+  final Widget? preview;
   final String? payload;
   final String fileName;
 
@@ -60,22 +54,13 @@ class _CodePreviewState extends State<CodePreview> {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final empty = widget.elements.isEmpty;
+    final preview = widget.preview;
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        RepaintBoundary(
-          key: _boundary,
-          child: empty
-              ? const SizedBox.shrink()
-              : CodeCanvas(
-                  elements: widget.elements,
-                  designSize: widget.designSize,
-                  twoDimensional: widget.twoDimensional,
-                ),
-        ),
-        if (!empty) ...[
+        if (preview != null) RepaintBoundary(key: _boundary, child: preview),
+        if (preview != null) ...[
           const SizedBox(height: 20),
           FilledButton.icon(
             onPressed: _share,

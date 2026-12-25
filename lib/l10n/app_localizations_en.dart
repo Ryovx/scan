@@ -412,6 +412,49 @@ class AppLocalizationsEn extends AppLocalizations {
   String get qrCrypto => 'Bitcoin address';
 
   @override
+  String get qrStyle => 'Style';
+
+  @override
+  String get qrStylePlain => 'Plain black on white';
+
+  @override
+  String get qrStyleCustom => 'Custom';
+
+  @override
+  String get qrStyleShape => 'Module shape';
+
+  @override
+  String get qrStyleSquare => 'Squares';
+
+  @override
+  String get qrStyleRounded => 'Rounded';
+
+  @override
+  String get qrStyleDots => 'Dots';
+
+  @override
+  String get qrStyleDiamond => 'Diamonds';
+
+  @override
+  String get qrStyleColour => 'Colour';
+
+  @override
+  String get qrStyleGradient => 'Gradient';
+
+  @override
+  String get qrStyleLogoChoose => 'Choose a logo';
+
+  @override
+  String get qrStyleLogoChange => 'Change the logo';
+
+  @override
+  String get qrStyleLogoRemove => 'Remove the logo';
+
+  @override
+  String get qrStyleNote =>
+      'Black on white reads on every phone. A logo or a gradient makes the code look better and can stop a reader at a till, so keep them for screens and print you control.';
+
+  @override
   String get fieldFirstName => 'First name';
 
   @override

@@ -4,6 +4,7 @@ import 'package:flutter/services.dart';
 
 import '../../../l10n/app_localizations.dart';
 import '../generate_type.dart';
+import '../widgets/code_canvas.dart';
 import '../widgets/code_preview.dart';
 
 class BarcodeView extends StatefulWidget {
@@ -93,9 +94,13 @@ class _BarcodeViewState extends State<BarcodeView> {
         ),
         const SizedBox(height: 20),
         CodePreview(
-          elements: render.elements,
-          designSize: render.design,
-          twoDimensional: _type.isTwoDimensional,
+          preview: render.elements.isEmpty
+              ? null
+              : CodeCanvas(
+                  elements: render.elements,
+                  designSize: render.design,
+                  twoDimensional: _type.isTwoDimensional,
+                ),
           payload: render.elements.isEmpty ? null : _controller.text,
           fileName: 'ryovx-scan-${_type.name}',
         ),

@@ -396,6 +396,49 @@ class AppLocalizationsZh extends AppLocalizations {
   String get qrCrypto => '比特币地址';
 
   @override
+  String get qrStyle => '样式';
+
+  @override
+  String get qrStylePlain => '白底黑码';
+
+  @override
+  String get qrStyleCustom => '自定义';
+
+  @override
+  String get qrStyleShape => '模块形状';
+
+  @override
+  String get qrStyleSquare => '方形';
+
+  @override
+  String get qrStyleRounded => '圆角';
+
+  @override
+  String get qrStyleDots => '圆点';
+
+  @override
+  String get qrStyleDiamond => '菱形';
+
+  @override
+  String get qrStyleColour => '颜色';
+
+  @override
+  String get qrStyleGradient => '渐变';
+
+  @override
+  String get qrStyleLogoChoose => '选择标志';
+
+  @override
+  String get qrStyleLogoChange => '更换标志';
+
+  @override
+  String get qrStyleLogoRemove => '移除标志';
+
+  @override
+  String get qrStyleNote =>
+      '白底黑码在任何手机上都能读。加标志或渐变更好看，但可能让收银台的扫码器读不出来，建议只用于自己能控制的屏幕和印刷品。';
+
+  @override
   String get fieldFirstName => '名';
 
   @override

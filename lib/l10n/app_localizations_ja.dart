@@ -399,6 +399,49 @@ class AppLocalizationsJa extends AppLocalizations {
   String get qrCrypto => 'ビットコインアドレス';
 
   @override
+  String get qrStyle => 'スタイル';
+
+  @override
+  String get qrStylePlain => '白地に黒';
+
+  @override
+  String get qrStyleCustom => 'カスタム';
+
+  @override
+  String get qrStyleShape => 'モジュールの形';
+
+  @override
+  String get qrStyleSquare => '四角';
+
+  @override
+  String get qrStyleRounded => '角丸';
+
+  @override
+  String get qrStyleDots => 'ドット';
+
+  @override
+  String get qrStyleDiamond => 'ひし形';
+
+  @override
+  String get qrStyleColour => '色';
+
+  @override
+  String get qrStyleGradient => 'グラデーション';
+
+  @override
+  String get qrStyleLogoChoose => 'ロゴを選ぶ';
+
+  @override
+  String get qrStyleLogoChange => 'ロゴを変更';
+
+  @override
+  String get qrStyleLogoRemove => 'ロゴを削除';
+
+  @override
+  String get qrStyleNote =>
+      '白地に黒はどの端末でも読めます。ロゴやグラデーションは見栄えは良くなりますが、店頭の読み取り機で読めなくなることがあります。自分で管理できる画面や印刷物向けにしてください。';
+
+  @override
   String get fieldFirstName => '名';
 
   @override

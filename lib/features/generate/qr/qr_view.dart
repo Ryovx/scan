@@ -1,10 +1,15 @@
-import 'package:barcode/barcode.dart';
+import 'dart:io';
+import 'dart:ui' as ui;
+
 import 'package:flutter/material.dart';
 
+import '../../../app/scope.dart';
 import '../../../core/barcode/compose/qr_content.dart';
 import '../../../l10n/app_localizations.dart';
 import '../widgets/code_preview.dart';
+import 'qr_artwork.dart';
 import 'qr_kind.dart';
+import 'qr_style.dart';
 
 class QrView extends StatefulWidget {
   const QrView({super.key, this.initialKind = QrKind.link});
@@ -23,6 +28,9 @@ class _QrViewState extends State<QrView> {
   bool _hidden = false;
   int _minutes = 60;
   late DateTime _start;
+  QrStyle _style = const QrStyle();
+  ui.Image? _logo;
+  bool _styling = false;
 
   @override
   void initState() {
@@ -81,13 +89,16 @@ class _QrViewState extends State<QrView> {
         QrKind.crypto => CryptoDraft(address: _text('address'), amount: _text('amount'), label: _text('label')),
       };
 
-  List<BarcodeElement> _elements(String? payload) {
-    if (payload == null) return const [];
-    try {
-      return Barcode.qrCode().make(payload, width: 600, height: 600).toList();
-    } on BarcodeException {
-      return const [];
-    }
+  Future<void> _pickLogo() async {
+    final path = await AppScope.of(context).system.pickImage();
+    if (path == null) return;
+    final bytes = await File(path).readAsBytes();
+    final image = await decodeLogo(bytes);
+    if (image == null) return;
+    setState(() {
+      _logo = image;
+      _style = _style.copyWith(logo: bytes);
+    });
   }
 
   @override
@@ -96,6 +107,7 @@ class _QrViewState extends State<QrView> {
     final text = Theme.of(context).textTheme;
     final scheme = Theme.of(context).colorScheme;
     final payload = _draft.payload;
+    final image = payload == null ? null : qrImageFor(payload, withLogo: _style.logo != null);
 
     return ListView(
       padding: const EdgeInsets.fromLTRB(20, 16, 20, 28),
@@ -121,11 +133,11 @@ class _QrViewState extends State<QrView> {
         ),
         const SizedBox(height: 18),
         ..._form(l10n),
-        const SizedBox(height: 8),
+        const SizedBox(height: 4),
+        _stylePanel(l10n),
+        const SizedBox(height: 14),
         CodePreview(
-          elements: _elements(payload),
-          designSize: const Size(600, 600),
-          twoDimensional: true,
+          preview: payload == null || image == null ? null : QrArtwork(image: image, style: _style, logo: _logo),
           payload: payload,
           fileName: 'ryovx-scan-qr',
         ),
@@ -205,6 +217,124 @@ class _QrViewState extends State<QrView> {
             _field('amount', l10n.fieldAmount, keyboard: const TextInputType.numberWithOptions(decimal: true)),
             _field('label', l10n.fieldLabel),
           ],
+      };
+
+  Widget _stylePanel(AppLocalizations l10n) {
+    final scheme = Theme.of(context).colorScheme;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        ExpansionTile(
+          tilePadding: EdgeInsets.zero,
+          childrenPadding: const EdgeInsets.only(bottom: 12),
+          initiallyExpanded: _styling,
+          onExpansionChanged: (value) => setState(() => _styling = value),
+          title: Text(l10n.qrStyle),
+          subtitle: Text(
+            _style.isPlain ? l10n.qrStylePlain : l10n.qrStyleCustom,
+            style: Theme.of(context).textTheme.bodySmall?.copyWith(color: scheme.onSurfaceVariant),
+          ),
+          children: [
+            _styleLabel(l10n.qrStyleShape),
+            Wrap(
+              spacing: 8,
+              children: [
+                for (final shape in QrShape.values)
+                  ChoiceChip(
+                    label: Text(_shapeLabel(l10n, shape)),
+                    selected: _style.shape == shape,
+                    onSelected: (_) => setState(() => _style = _style.copyWith(shape: shape)),
+                  ),
+              ],
+            ),
+            const SizedBox(height: 16),
+            _styleLabel(l10n.qrStyleColour),
+            _swatches(selected: _style.foreground, onPick: (colour) => setState(() => _style = _style.copyWith(foreground: colour))),
+            const SizedBox(height: 8),
+            SwitchListTile(
+              contentPadding: EdgeInsets.zero,
+              value: _style.gradientEnd != null,
+              onChanged: (value) => setState(() {
+                _style = value ? _style.copyWith(gradientEnd: qrPalette[1]) : _style.copyWith(clearGradient: true);
+              }),
+              title: Text(l10n.qrStyleGradient),
+            ),
+            if (_style.gradientEnd != null)
+              _swatches(
+                selected: _style.gradientEnd!,
+                onPick: (colour) => setState(() => _style = _style.copyWith(gradientEnd: colour)),
+              ),
+            const SizedBox(height: 12),
+            Row(
+              children: [
+                Expanded(
+                  child: OutlinedButton.icon(
+                    onPressed: _pickLogo,
+                    icon: const Icon(Icons.image_outlined, size: 18),
+                    label: Text(_style.logo == null ? l10n.qrStyleLogoChoose : l10n.qrStyleLogoChange),
+                  ),
+                ),
+                if (_style.logo != null) ...[
+                  const SizedBox(width: 10),
+                  IconButton(
+                    onPressed: () => setState(() {
+                      _logo = null;
+                      _style = _style.copyWith(clearLogo: true);
+                    }),
+                    tooltip: l10n.qrStyleLogoRemove,
+                    icon: const Icon(Icons.close_rounded),
+                  ),
+                ],
+              ],
+            ),
+            const SizedBox(height: 10),
+            Text(
+              l10n.qrStyleNote,
+              style: Theme.of(context).textTheme.bodySmall?.copyWith(color: scheme.onSurfaceVariant),
+            ),
+          ],
+        ),
+      ],
+    );
+  }
+
+  Widget _styleLabel(String label) {
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 8),
+      child: Text(label, style: Theme.of(context).textTheme.labelLarge),
+    );
+  }
+
+  Widget _swatches({required Color selected, required ValueChanged<Color> onPick}) {
+    return Wrap(
+      spacing: 10,
+      runSpacing: 10,
+      children: [
+        for (final colour in qrPalette)
+          GestureDetector(
+            onTap: () => onPick(colour),
+            child: Container(
+              width: 34,
+              height: 34,
+              decoration: BoxDecoration(
+                color: colour,
+                shape: BoxShape.circle,
+                border: Border.all(
+                  color: colour == selected ? Theme.of(context).colorScheme.primary : Colors.transparent,
+                  width: 3,
+                ),
+              ),
+            ),
+          ),
+      ],
+    );
+  }
+
+  String _shapeLabel(AppLocalizations l10n, QrShape shape) => switch (shape) {
+        QrShape.square => l10n.qrStyleSquare,
+        QrShape.rounded => l10n.qrStyleRounded,
+        QrShape.dots => l10n.qrStyleDots,
+        QrShape.diamond => l10n.qrStyleDiamond,
       };
 
   Widget _field(

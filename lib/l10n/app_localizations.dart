@@ -861,6 +861,90 @@ abstract class AppLocalizations {
   /// **'Bitcoin address'**
   String get qrCrypto;
 
+  /// No description provided for @qrStyle.
+  ///
+  /// In en, this message translates to:
+  /// **'Style'**
+  String get qrStyle;
+
+  /// No description provided for @qrStylePlain.
+  ///
+  /// In en, this message translates to:
+  /// **'Plain black on white'**
+  String get qrStylePlain;
+
+  /// No description provided for @qrStyleCustom.
+  ///
+  /// In en, this message translates to:
+  /// **'Custom'**
+  String get qrStyleCustom;
+
+  /// No description provided for @qrStyleShape.
+  ///
+  /// In en, this message translates to:
+  /// **'Module shape'**
+  String get qrStyleShape;
+
+  /// No description provided for @qrStyleSquare.
+  ///
+  /// In en, this message translates to:
+  /// **'Squares'**
+  String get qrStyleSquare;
+
+  /// No description provided for @qrStyleRounded.
+  ///
+  /// In en, this message translates to:
+  /// **'Rounded'**
+  String get qrStyleRounded;
+
+  /// No description provided for @qrStyleDots.
+  ///
+  /// In en, this message translates to:
+  /// **'Dots'**
+  String get qrStyleDots;
+
+  /// No description provided for @qrStyleDiamond.
+  ///
+  /// In en, this message translates to:
+  /// **'Diamonds'**
+  String get qrStyleDiamond;
+
+  /// No description provided for @qrStyleColour.
+  ///
+  /// In en, this message translates to:
+  /// **'Colour'**
+  String get qrStyleColour;
+
+  /// No description provided for @qrStyleGradient.
+  ///
+  /// In en, this message translates to:
+  /// **'Gradient'**
+  String get qrStyleGradient;
+
+  /// No description provided for @qrStyleLogoChoose.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a logo'**
+  String get qrStyleLogoChoose;
+
+  /// No description provided for @qrStyleLogoChange.
+  ///
+  /// In en, this message translates to:
+  /// **'Change the logo'**
+  String get qrStyleLogoChange;
+
+  /// No description provided for @qrStyleLogoRemove.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove the logo'**
+  String get qrStyleLogoRemove;
+
+  /// No description provided for @qrStyleNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Black on white reads on every phone. A logo or a gradient makes the code look better and can stop a reader at a till, so keep them for screens and print you control.'**
+  String get qrStyleNote;
+
   /// No description provided for @fieldFirstName.
   ///
   /// In en, this message translates to:
