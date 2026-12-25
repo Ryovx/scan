@@ -670,6 +670,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'The code is drawn on the phone. Nothing is sent anywhere, and the image is shared through the system share sheet, so it goes only where you send it.'**
   String get generateNote;
+
+  /// No description provided for @generateLatinOnly.
+  ///
+  /// In en, this message translates to:
+  /// **'This format carries Latin characters only. QR carries every language.'**
+  String get generateLatinOnly;
 }
 
 class _AppLocalizationsDelegate

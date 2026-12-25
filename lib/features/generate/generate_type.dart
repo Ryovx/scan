@@ -26,6 +26,8 @@ enum GenerateType {
         _ => false,
       };
 
+  bool get carriesUnicode => this == GenerateType.qr;
+
   bool get isNumeric => switch (this) {
         GenerateType.ean13 ||
         GenerateType.ean8 ||

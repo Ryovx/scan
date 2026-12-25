@@ -109,5 +109,6 @@
   "generateContent": "Content",
   "generateShare": "Share image",
   "generateInvalid": "That content cannot be encoded in this format.",
-  "generateNote": "The code is drawn on the phone. Nothing is sent anywhere, and the image is shared through the system share sheet, so it goes only where you send it."
+  "generateNote": "The code is drawn on the phone. Nothing is sent anywhere, and the image is shared through the system share sheet, so it goes only where you send it.",
+  "generateLatinOnly": "This format carries Latin characters only. QR carries every language."
 }

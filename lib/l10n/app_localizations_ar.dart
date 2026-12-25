@@ -313,4 +313,8 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get generateNote =>
       'يُرسم الرمز على الهاتف، ولا يُرسل إلى أي مكان، وتُشارك الصورة عبر قائمة المشاركة في النظام، فلا تذهب إلا إلى حيث ترسلها.';
+
+  @override
+  String get generateLatinOnly =>
+      'هذا النوع يحمل حروفًا لاتينية فقط. أما QR فيحمل كل اللغات.';
 }

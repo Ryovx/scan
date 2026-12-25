@@ -51,6 +51,13 @@ class _GeneratePageState extends State<GeneratePage> {
       });
       return;
     }
+    if (!_type.carriesUnicode && data.codeUnits.any((unit) => unit > 127)) {
+      setState(() {
+        _elements = const [];
+        _error = AppLocalizations.of(context).generateLatinOnly;
+      });
+      return;
+    }
     try {
       final barcode = Barcode.fromType(_type.barcodeType);
       final design = Size(600, _type.isTwoDimensional ? 600 : 250);

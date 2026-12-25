@@ -314,4 +314,8 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get generateNote =>
       'The code is drawn on the phone. Nothing is sent anywhere, and the image is shared through the system share sheet, so it goes only where you send it.';
+
+  @override
+  String get generateLatinOnly =>
+      'This format carries Latin characters only. QR carries every language.';
 }
