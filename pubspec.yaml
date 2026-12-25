@@ -1,12 +1,13 @@
 name: ryovx_scan
 description: "Ryovx Scan reads QR and barcode symbols with the camera and keeps every result on the device. No ads, no accounts, no network access."
 publish_to: "none"
-version: 1.1.0+3
+version: 1.2.0+4
 
 environment:
   sdk: ^3.14.0
 
 dependencies:
+  barcode: ^2.2.9
   flutter:
     sdk: flutter
   flutter_localizations:
@@ -22,7 +23,7 @@ dev_dependencies:
     sdk: flutter
   flutter_lints: ^6.0.0
   flutter_launcher_icons: ^0.14.4
-
+  zxing_lib: ^1.1.4
 flutter:
   uses-material-design: true
   generate: true

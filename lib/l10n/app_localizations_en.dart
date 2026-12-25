@@ -297,4 +297,21 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get wifiCopyPassword => 'Copy password';
+
+  @override
+  String get generateTitle => 'Create a code';
+
+  @override
+  String get generateContent => 'Content';
+
+  @override
+  String get generateShare => 'Share image';
+
+  @override
+  String get generateInvalid =>
+      'That content cannot be encoded in this format.';
+
+  @override
+  String get generateNote =>
+      'The code is drawn on the phone. Nothing is sent anywhere, and the image is shared through the system share sheet, so it goes only where you send it.';
 }

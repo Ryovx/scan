@@ -297,4 +297,20 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get wifiCopyPassword => 'نسخ كلمة المرور';
+
+  @override
+  String get generateTitle => 'إنشاء رمز';
+
+  @override
+  String get generateContent => 'المحتوى';
+
+  @override
+  String get generateShare => 'مشاركة الصورة';
+
+  @override
+  String get generateInvalid => 'هذا المحتوى لا يمكن ترميزه في هذا النوع.';
+
+  @override
+  String get generateNote =>
+      'يُرسم الرمز على الهاتف، ولا يُرسل إلى أي مكان، وتُشارك الصورة عبر قائمة المشاركة في النظام، فلا تذهب إلا إلى حيث ترسلها.';
 }

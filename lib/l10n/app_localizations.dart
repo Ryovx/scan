@@ -640,6 +640,36 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Copy password'**
   String get wifiCopyPassword;
+
+  /// No description provided for @generateTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Create a code'**
+  String get generateTitle;
+
+  /// No description provided for @generateContent.
+  ///
+  /// In en, this message translates to:
+  /// **'Content'**
+  String get generateContent;
+
+  /// No description provided for @generateShare.
+  ///
+  /// In en, this message translates to:
+  /// **'Share image'**
+  String get generateShare;
+
+  /// No description provided for @generateInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'That content cannot be encoded in this format.'**
+  String get generateInvalid;
+
+  /// No description provided for @generateNote.
+  ///
+  /// In en, this message translates to:
+  /// **'The code is drawn on the phone. Nothing is sent anywhere, and the image is shared through the system share sheet, so it goes only where you send it.'**
+  String get generateNote;
 }
 
 class _AppLocalizationsDelegate

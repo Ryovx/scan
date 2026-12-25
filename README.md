@@ -20,6 +20,7 @@ It is built for the everyday case: a code on a poster, a router, a parcel, a bus
 | Product code | The number and its symbology. |
 | Text | The text, selectable. |
 
+- Creates codes as well as reading them: QR, Data Matrix, Aztec, PDF417, Code 128, Code 39, Code 93, EAN-13, EAN-8, UPC-A, ITF-14 and ITF. The code is drawn on the phone and leaves it only through the system share sheet.
 - Keeps a history of what was scanned, on the device, which you can delete from Settings or by swiping an entry away.
 
 ## What it does not do
@@ -60,6 +61,10 @@ Three consequences are designed in, so that none of them creeps back:
 ### Building it yourself
 
 Flutter adds `INTERNET` to **debug and profile** builds, because the hot reload socket needs it. Release builds do not get it, and `android/app/src/release/AndroidManifest.xml` removes it explicitly so that a dependency cannot quietly add it back. If you build a debug APK to try the app, expect to see `INTERNET` in that APK's manifest. The release artifact is the one that matters.
+
+## Generated codes are tested, not eyeballed
+
+Every symbology the app offers is generated and then decoded back by an independent ZXing implementation in the test suite (`test/generate/roundtrip_test.dart`). A type that cannot be read back is not offered: UPC-E and Codabar are absent for exactly that reason, not because the encoder lacks them.
 
 ## Privacy
 

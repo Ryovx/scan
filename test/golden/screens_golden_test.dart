@@ -11,6 +11,7 @@ import 'package:ryovx_scan/core/barcode/parse/payload_parser.dart';
 import 'package:ryovx_scan/core/data/history_store.dart';
 import 'package:ryovx_scan/core/data/preferences_store.dart';
 import 'package:ryovx_scan/core/platform/system_bridge.dart';
+import 'package:ryovx_scan/features/generate/generate_page.dart';
 import 'package:ryovx_scan/features/history/history_page.dart';
 import 'package:ryovx_scan/features/result/result_page.dart';
 import 'package:ryovx_scan/features/settings/settings_page.dart';
@@ -99,6 +100,15 @@ void main() {
         await tester.pumpWidget(_app(locale: locale, textScale: scale, child: const HistoryPage()));
         await tester.pumpAndSettle();
         await expectLater(find.byType(HistoryPage), matchesGoldenFile('goldens/history_$suffix.png'));
+      });
+
+      testWidgets('generate $suffix', (tester) async {
+        tester.view.devicePixelRatio = 1;
+        tester.view.physicalSize = const Size(412, 915);
+        addTearDown(tester.view.reset);
+        await tester.pumpWidget(_app(locale: locale, textScale: scale, child: const GeneratePage()));
+        await tester.pumpAndSettle();
+        await expectLater(find.byType(GeneratePage), matchesGoldenFile('goldens/generate_$suffix.png'));
       });
 
       testWidgets('settings $suffix', (tester) async {

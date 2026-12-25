@@ -9,6 +9,7 @@ import '../../app/scope.dart';
 import '../../app/theme/app_theme.dart';
 import '../../core/barcode/parse/payload_parser.dart';
 import '../../l10n/app_localizations.dart';
+import '../generate/generate_page.dart';
 import '../history/history_page.dart';
 import '../result/result_page.dart';
 import '../settings/settings_page.dart';
@@ -232,6 +233,13 @@ class _ScannerPageState extends State<ScannerPage> with WidgetsBindingObserver {
     _armLowLightHint();
   }
 
+  Future<void> _openGenerate() async {
+    _lowLightTimer?.cancel();
+    await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const GeneratePage()));
+    if (!mounted) return;
+    _armLowLightHint();
+  }
+
   Future<void> _openSettings() async {
     _lowLightTimer?.cancel();
     await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const SettingsPage()));
@@ -269,7 +277,7 @@ class _ScannerPageState extends State<ScannerPage> with WidgetsBindingObserver {
             SafeArea(
               child: Column(
                 children: [
-                  ScannerTopBar(onHistory: _openHistory, onSettings: _openSettings),
+                  ScannerTopBar(onHistory: _openHistory, onSettings: _openSettings, onCreate: _openGenerate),
                   const Spacer(),
                   ValueListenableBuilder<bool>(
                     valueListenable: _lowLight,
