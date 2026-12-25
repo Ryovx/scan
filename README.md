@@ -100,6 +100,10 @@ Scan asks the user for the camera and nothing else. It defines one permission, `
 
 A caller that dies mid-scan gets nothing back, because there is no one to answer; the scanner closes, the pending request is cleared, and the next caller finds the service free.
 
+### What has been proven, and what has not
+
+The service compiles, its decision logic is covered by unit tests that fail if a status code moves, and the decode and generate paths are covered by Dart tests that draw a code and read it back. What has not been proven is a second app binding to the service on a real device: that needs a phone, a caller app declaring `com.ryovx.scan.permission.API`, and a scan coming back with a result. If you integrate against this and something does not bind, that is the part that has not been walked yet.
+
 ### Versioning
 
 `apiVersion()` is the only compatibility promise. A field added to a request or a result is not a new version; a removed field, a changed meaning, or a new status code is, and the number goes up. A caller that needs a newer API than the one installed gets a number lower than it expects and should say so rather than guess.
