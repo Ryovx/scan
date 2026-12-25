@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
-import 'package:ryovx_scan/core/barcode/build/qr_content.dart';
+import 'package:ryovx_scan/core/barcode/compose/qr_content.dart';
 import 'package:ryovx_scan/core/barcode/model/scan_payload.dart';
 import 'package:ryovx_scan/core/barcode/parse/payload_parser.dart';
 

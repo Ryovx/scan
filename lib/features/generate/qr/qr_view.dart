@@ -1,7 +1,7 @@
 import 'package:barcode/barcode.dart';
 import 'package:flutter/material.dart';
 
-import '../../../core/barcode/build/qr_content.dart';
+import '../../../core/barcode/compose/qr_content.dart';
 import '../../../l10n/app_localizations.dart';
 import '../widgets/code_preview.dart';
 import 'qr_kind.dart';
