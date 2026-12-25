@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 
-import '../core/storage/history_store.dart';
-import '../core/storage/preferences_store.dart';
-import '../core/system/system_bridge.dart';
-import '../features/scanner/scanner_page.dart';
+import '../core/data/history_store.dart';
+import '../core/data/preferences_store.dart';
+import '../core/platform/system_bridge.dart';
+import '../features/scan/scanner_page.dart';
 import '../l10n/app_localizations.dart';
-import 'app_scope.dart';
-import 'theme.dart';
+import 'scope.dart';
+import 'theme/app_theme.dart';
 
 class RyovxScanApp extends StatelessWidget {
   const RyovxScanApp({

@@ -1,10 +1,9 @@
 import 'package:flutter/foundation.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
 
-import '../model/scan_record.dart';
+import '../barcode/model/scan_record.dart';
 import 'json_file_store.dart';
 
-/// The on-device scan history. Nothing here ever leaves the phone.
 final class HistoryStore extends ChangeNotifier {
   HistoryStore._(this._store, this._records);
 
@@ -14,7 +13,6 @@ final class HistoryStore extends ChangeNotifier {
   final JsonFileStore _store;
   final List<ScanRecord> _records;
 
-  /// A store that keeps its records in memory, for tests and previews.
   @visibleForTesting
   HistoryStore.inMemory([List<ScanRecord> records = const []])
       : this._(JsonFileStore('memory-history'), List<ScanRecord>.of(records));

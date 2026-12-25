@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../core/app_info.dart';
-import '../../core/system/external_actions.dart';
+import '../../core/platform/external_actions.dart';
 import '../../l10n/app_localizations.dart';
 
 class AboutPage extends StatelessWidget {

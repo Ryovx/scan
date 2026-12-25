@@ -5,9 +5,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
 
-import '../../app/app_scope.dart';
-import '../../app/theme.dart';
-import '../../core/parse/payload_parser.dart';
+import '../../app/scope.dart';
+import '../../app/theme/app_theme.dart';
+import '../../core/barcode/parse/payload_parser.dart';
 import '../../l10n/app_localizations.dart';
 import '../history/history_page.dart';
 import '../result/result_page.dart';
@@ -25,8 +25,6 @@ class ScannerPage extends StatefulWidget {
 }
 
 class _ScannerPageState extends State<ScannerPage> with WidgetsBindingObserver {
-  /// The symbols people actually meet: retail codes, logistics codes, tickets
-  /// and everything two-dimensional.
   static const List<BarcodeFormat> _formats = [
     BarcodeFormat.qrCode,
     BarcodeFormat.microQrCode,
@@ -115,7 +113,6 @@ class _ScannerPageState extends State<ScannerPage> with WidgetsBindingObserver {
     try {
       await _controller.stop();
     } on MobileScannerException {
-      // The camera was already stopped or never started.
     }
   }
 

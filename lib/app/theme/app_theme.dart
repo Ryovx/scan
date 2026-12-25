@@ -1,15 +1,8 @@
 import 'package:flutter/material.dart';
 
-/// The Ryovx palette, as used by the company's other Android apps: deep ink,
-/// teal in daylight and cyan at night.
-abstract final class BrandColours {
-  static const Color teal = Color(0xFF087A80);
-  static const Color cyan = Color(0xFF19E1E1);
-  static const Color ink = Color(0xFF05080A);
-  static const Color mist = Color(0xFFF1F8F8);
-  static const Color slate = Color(0xFF101C1C);
-  static const Color danger = Color(0xFFFF5A5A);
-}
+import 'colours.dart';
+
+export 'colours.dart';
 
 abstract final class AppTheme {
   static const String fontFamily = 'PlexArabic';

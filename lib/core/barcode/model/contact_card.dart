@@ -1,5 +1,3 @@
-/// One typed value from a contact code, such as a phone number or an email
-/// address, with the label the code gave it (`CELL`, `WORK`, and so on).
 final class ContactField {
   const ContactField(this.value, [this.label]);
 
@@ -7,8 +5,6 @@ final class ContactField {
   final String? label;
 }
 
-/// The parts of a contact code that a person actually wants to see, in the
-/// order a contact card presents them.
 final class ContactCard {
   const ContactCard({
     this.formattedName,

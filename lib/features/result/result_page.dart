@@ -1,16 +1,15 @@
 import 'package:flutter/material.dart';
 
-import '../../app/app_scope.dart';
-import '../../core/model/scan_payload.dart';
-import '../../core/system/external_actions.dart';
-import '../../core/util/format_label.dart';
+import '../../app/scope.dart';
+import '../../core/barcode/model/scan_payload.dart';
+import '../../core/platform/external_actions.dart';
+import '../../core/format/format_label.dart';
 import '../../l10n/app_localizations.dart';
 import 'widgets/contact_view.dart';
 import 'widgets/link_view.dart';
 import 'widgets/simple_views.dart';
 import 'widgets/wifi_view.dart';
 
-/// What was read, presented as something a person can act on.
 class ResultPage extends StatelessWidget {
   const ResultPage({super.key, required this.payload});
 

@@ -93,9 +93,12 @@ Without that file Gradle produces an unsigned APK, which is what a contributor w
 
 ```
 lib/
-  app/        theme, application shell, the objects shared by every screen
-  core/       payload models and parsers, storage, platform bridge, formatting
-  features/   scanner, result, history, settings, about
+  app/            the shell, the theme, the objects every screen shares
+  core/barcode/   payload models and the parsers that build them
+  core/data/      the on-device stores
+  core/format/    labels for symbologies and times
+  core/platform/  the bridge to Android
+  features/       scan, result, history, settings, about
 ```
 
 The payload parsers are pure functions over strings, so every symbol type can be tested without a camera.

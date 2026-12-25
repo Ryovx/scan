@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../../app/app_scope.dart';
+import '../../app/scope.dart';
 import '../../core/app_info.dart';
 import '../../l10n/app_localizations.dart';
 import '../about/about_page.dart';

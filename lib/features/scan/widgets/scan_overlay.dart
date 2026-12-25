@@ -2,9 +2,6 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 
-/// The frame a person lines a code up inside: dimmed surround, four corner
-/// marks, and a slow travelling line. Everything here is painted once; only
-/// the line animates, inside its own repaint boundary.
 class ScanOverlay extends StatelessWidget {
   const ScanOverlay({super.key});
 

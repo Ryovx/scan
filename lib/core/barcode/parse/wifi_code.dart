@@ -1,8 +1,5 @@
-/// The fields of a `WIFI:` payload, in the order a person needs them.
 typedef WifiFields = ({String ssid, String? password, String? security, bool hidden});
 
-/// Reads the `WIFI:S:<name>;T:<type>;P:<password>;H:<hidden>;;` payload used by
-/// the Wi-Fi joining codes printed on routers and in shops.
 abstract final class WifiCode {
   static WifiFields? parse(String input) {
     final separator = input.indexOf(':');

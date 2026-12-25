@@ -1,7 +1,5 @@
 import 'package:mobile_scanner/mobile_scanner.dart';
 
-/// One saved scan. Only what was read is stored; the interpretation is rebuilt
-/// on read, so a parser fix also fixes old entries.
 final class ScanRecord {
   const ScanRecord({required this.id, required this.raw, required this.format, required this.scannedAt});
 

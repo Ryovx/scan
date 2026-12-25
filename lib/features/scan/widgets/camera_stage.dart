@@ -2,12 +2,10 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
 
-import '../../../app/theme.dart';
+import '../../../app/theme/app_theme.dart';
 import '../../../l10n/app_localizations.dart';
 import '../scanner_status.dart';
 
-/// The camera surface, and the two ways it can refuse to work. The preview is
-/// handed straight to the plugin so it is never rebuilt by scan state changes.
 class CameraStage extends StatelessWidget {
   const CameraStage({
     super.key,

@@ -1,7 +1,5 @@
 import '../model/contact_card.dart';
 
-/// Reads the contact payload (vCard 2.1 through 4.0) that phones and business
-/// cards carry. Only the fields a person can act on are kept.
 abstract final class VCard {
   static ContactCard? parse(String input) {
     final lines = _unfold(input);

@@ -1,10 +1,9 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
-import '../../../app/theme.dart';
+import '../../../app/theme/app_theme.dart';
 import '../../../l10n/app_localizations.dart';
 
-/// The three controls a scanner needs, and nothing else.
 class ScannerControls extends StatelessWidget {
   const ScannerControls({
     super.key,
@@ -65,7 +64,6 @@ class ScannerControls extends StatelessWidget {
   }
 }
 
-/// The history and settings entries, floating over the viewfinder.
 class ScannerTopBar extends StatelessWidget {
   const ScannerTopBar({super.key, required this.onHistory, required this.onSettings});
 

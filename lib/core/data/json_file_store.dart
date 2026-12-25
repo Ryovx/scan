@@ -3,10 +3,6 @@ import 'dart:io';
 
 import 'package:path_provider/path_provider.dart';
 
-/// A small JSON document in the app's private support directory.
-///
-/// Writes go to a sibling file first and are then renamed over the original, so
-/// a process death mid-write cannot leave half a document behind.
 final class JsonFileStore {
   JsonFileStore(this.fileName);
 
@@ -32,8 +28,6 @@ final class JsonFileStore {
       await temporary.writeAsString(jsonEncode(data), flush: true);
       await temporary.rename(file.path);
     } on Exception {
-      // A failed write leaves the previous document in place; there is nothing
-      // useful to tell the user while they are scanning.
     }
   }
 

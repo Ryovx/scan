@@ -2,7 +2,6 @@ import 'package:flutter/foundation.dart';
 
 import 'json_file_store.dart';
 
-/// The two choices the app offers. Everything else is deliberately fixed.
 final class PreferencesStore extends ChangeNotifier {
   PreferencesStore._(this._store, this._haptics, this._autoTorch);
 

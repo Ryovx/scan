@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../../../core/model/scan_payload.dart';
+import '../../../core/barcode/model/scan_payload.dart';
 import '../../../l10n/app_localizations.dart';
 import 'detail_panel.dart';
 

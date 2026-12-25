@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-import '../../../app/theme.dart';
-import '../../../core/model/scan_payload.dart';
+import '../../../app/theme/app_theme.dart';
+import '../../../core/barcode/model/scan_payload.dart';
 import '../../../l10n/app_localizations.dart';
 import 'detail_panel.dart';
 
@@ -69,7 +69,6 @@ class LinkView extends StatelessWidget {
   }
 }
 
-/// The question asked before leaving the app for a link.
 Future<bool> confirmLink(BuildContext context, LinkPayload payload) async {
   final l10n = AppLocalizations.of(context);
   final text = Theme.of(context).textTheme;

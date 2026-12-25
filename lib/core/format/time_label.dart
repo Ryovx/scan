@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 
 import '../../l10n/app_localizations.dart';
 
-/// When a scan happened, said the way a person says it.
 String scanTimeLabel(BuildContext context, DateTime when) {
   final l10n = AppLocalizations.of(context);
   final localizations = MaterialLocalizations.of(context);

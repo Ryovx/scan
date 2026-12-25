@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
-import 'package:ryovx_scan/core/model/scan_payload.dart';
-import 'package:ryovx_scan/core/parse/payload_parser.dart';
+import 'package:ryovx_scan/core/barcode/model/scan_payload.dart';
+import 'package:ryovx_scan/core/barcode/parse/payload_parser.dart';
 
 ScanPayload parse(String value, [BarcodeFormat format = BarcodeFormat.qrCode]) =>
     PayloadParser.parse(value, format);

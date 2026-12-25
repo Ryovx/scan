@@ -11,11 +11,7 @@ import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel
 import java.io.File
 
-/**
- * The three platform calls the app needs: the app's own settings page, the
- * Wi-Fi screen, and an image from the system photo picker. None of them needs a
- * permission of its own.
- */
+
 class MainActivity : FlutterActivity() {
     private var pendingPick: MethodChannel.Result? = null
 

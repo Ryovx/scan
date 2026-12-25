@@ -1,12 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
 
-import '../model/scan_payload.dart';
+import '../barcode/model/scan_payload.dart';
 
 import '../../l10n/app_localizations.dart';
 
-/// The name of the symbol a person just scanned. Standards keep their own
-/// names in every language; only "QR code" is written out in words.
 String formatLabel(AppLocalizations l10n, BarcodeFormat format) => switch (format) {
       BarcodeFormat.qrCode || BarcodeFormat.microQrCode => l10n.formatQr,
       BarcodeFormat.aztec => 'Aztec',
@@ -24,7 +22,6 @@ String formatLabel(AppLocalizations l10n, BarcodeFormat format) => switch (forma
       _ => l10n.formatCode,
     };
 
-/// The name of the result screen for a scanned payload.
 String payloadKindLabel(AppLocalizations l10n, PayloadKind kind) => switch (kind) {
       PayloadKind.link => l10n.typeLink,
       PayloadKind.wifi => l10n.typeWifi,
@@ -37,7 +34,6 @@ String payloadKindLabel(AppLocalizations l10n, PayloadKind kind) => switch (kind
       PayloadKind.text => l10n.typeText,
     };
 
-/// The icon that stands for a payload kind, in lists and headers.
 IconData payloadKindIcon(PayloadKind kind) => switch (kind) {
       PayloadKind.link => Icons.link_rounded,
       PayloadKind.wifi => Icons.wifi_rounded,

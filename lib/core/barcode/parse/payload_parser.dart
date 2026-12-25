@@ -5,10 +5,6 @@ import '../model/scan_payload.dart';
 import 'vcard.dart';
 import 'wifi_code.dart';
 
-/// Turns a raw symbol into the thing a person can act on.
-///
-/// Two-dimensional symbols carry typed payloads; one-dimensional symbols carry
-/// a number and nothing else, so they are retail codes by definition.
 abstract final class PayloadParser {
   static const Set<BarcodeFormat> _twoDimensional = {
     BarcodeFormat.qrCode,

@@ -2,9 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import 'app/ryovx_scan_app.dart';
-import 'core/storage/history_store.dart';
-import 'core/storage/preferences_store.dart';
-import 'core/system/system_bridge.dart';
+import 'core/data/history_store.dart';
+import 'core/data/preferences_store.dart';
+import 'core/platform/system_bridge.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();

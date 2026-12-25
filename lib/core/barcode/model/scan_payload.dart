@@ -2,13 +2,8 @@ import 'package:mobile_scanner/mobile_scanner.dart';
 
 import 'contact_card.dart';
 
-/// The kinds of thing a scanned symbol can turn out to be.
 enum PayloadKind { link, wifi, contact, email, phone, sms, location, product, text }
 
-/// A scanned symbol, read and interpreted.
-///
-/// Each variant carries the fields its screen needs, so the interface never
-/// re-parses a string to draw itself.
 sealed class ScanPayload {
   const ScanPayload({required this.raw, required this.format});
 
@@ -17,8 +12,6 @@ sealed class ScanPayload {
 
   PayloadKind get kind;
 
-  /// A single line that names this result in a list. Data, not interface copy,
-  /// so it reads the same in every language.
   String get headline;
 
   String get _oneLine => raw.replaceAll(RegExp(r'\s+'), ' ').trim();
@@ -51,9 +44,6 @@ final class WifiPayload extends ScanPayload {
   final String ssid;
   final String? password;
 
-  /// The security type exactly as the code stated it, or null for an open
-  /// network. Shown as given rather than translated, because it is a
-  /// technical value a person may need to match.
   final String? security;
   final bool hidden;
 
@@ -131,7 +121,6 @@ final class LocationPayload extends ScanPayload {
   String get headline => label ?? '$latitude, $longitude';
 }
 
-/// A retail or logistics symbol: the number is the payload.
 final class ProductPayload extends ScanPayload {
   const ProductPayload({required super.raw, required super.format});
 

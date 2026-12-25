@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 
-import '../../app/app_scope.dart';
-import '../../core/model/scan_record.dart';
-import '../../core/parse/payload_parser.dart';
-import '../../core/util/format_label.dart';
-import '../../core/util/time_label.dart';
+import '../../app/scope.dart';
+import '../../core/barcode/model/scan_record.dart';
+import '../../core/barcode/parse/payload_parser.dart';
+import '../../core/format/format_label.dart';
+import '../../core/format/time_label.dart';
 import '../../l10n/app_localizations.dart';
 import '../result/result_page.dart';
 

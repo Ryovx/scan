@@ -1,10 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
-import '../../../app/theme.dart';
+import '../../../app/theme/app_theme.dart';
 import '../../../l10n/app_localizations.dart';
 
-/// The card that holds a result's fields.
 class DetailPanel extends StatelessWidget {
   const DetailPanel({super.key, required this.children});
 
@@ -34,7 +33,6 @@ class DetailPanel extends StatelessWidget {
   }
 }
 
-/// One labelled value inside a panel, with its own copy button.
 class DetailRow extends StatelessWidget {
   const DetailRow({
     super.key,
@@ -48,8 +46,6 @@ class DetailRow extends StatelessWidget {
   final String label;
   final String value;
 
-  /// Technical values (addresses, keys, numbers) are laid out left to right
-  /// even in an Arabic interface, because that is the order they are written in.
   final bool mono;
   final bool copyable;
   final Widget? trailing;
@@ -113,7 +109,6 @@ class _CopyButton extends StatelessWidget {
   }
 }
 
-/// Free text, shown as it was written.
 class DetailText extends StatelessWidget {
   const DetailText({super.key, required this.text});
 
