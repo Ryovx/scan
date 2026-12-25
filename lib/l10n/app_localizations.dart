@@ -765,6 +765,186 @@ abstract class AppLocalizations {
   /// **'This format carries Latin characters only. QR carries every language.'**
   String get generateLatinOnly;
 
+  /// No description provided for @createQr.
+  ///
+  /// In en, this message translates to:
+  /// **'QR code'**
+  String get createQr;
+
+  /// No description provided for @createBarcode.
+  ///
+  /// In en, this message translates to:
+  /// **'Barcode'**
+  String get createBarcode;
+
+  /// No description provided for @qrKind.
+  ///
+  /// In en, this message translates to:
+  /// **'Content'**
+  String get qrKind;
+
+  /// No description provided for @qrLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Link'**
+  String get qrLink;
+
+  /// No description provided for @qrText.
+  ///
+  /// In en, this message translates to:
+  /// **'Text'**
+  String get qrText;
+
+  /// No description provided for @qrWifi.
+  ///
+  /// In en, this message translates to:
+  /// **'Wi-Fi network'**
+  String get qrWifi;
+
+  /// No description provided for @qrWifiOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'Open'**
+  String get qrWifiOpen;
+
+  /// No description provided for @qrContact.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact'**
+  String get qrContact;
+
+  /// No description provided for @qrEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Email'**
+  String get qrEmail;
+
+  /// No description provided for @qrPhone.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone number'**
+  String get qrPhone;
+
+  /// No description provided for @qrSms.
+  ///
+  /// In en, this message translates to:
+  /// **'Text message'**
+  String get qrSms;
+
+  /// No description provided for @qrWhatsapp.
+  ///
+  /// In en, this message translates to:
+  /// **'WhatsApp message'**
+  String get qrWhatsapp;
+
+  /// No description provided for @qrLocation.
+  ///
+  /// In en, this message translates to:
+  /// **'Location'**
+  String get qrLocation;
+
+  /// No description provided for @qrEvent.
+  ///
+  /// In en, this message translates to:
+  /// **'Calendar event'**
+  String get qrEvent;
+
+  /// No description provided for @qrOtp.
+  ///
+  /// In en, this message translates to:
+  /// **'One-time password'**
+  String get qrOtp;
+
+  /// No description provided for @qrCrypto.
+  ///
+  /// In en, this message translates to:
+  /// **'Bitcoin address'**
+  String get qrCrypto;
+
+  /// No description provided for @fieldFirstName.
+  ///
+  /// In en, this message translates to:
+  /// **'First name'**
+  String get fieldFirstName;
+
+  /// No description provided for @fieldLastName.
+  ///
+  /// In en, this message translates to:
+  /// **'Last name'**
+  String get fieldLastName;
+
+  /// No description provided for @fieldSubject.
+  ///
+  /// In en, this message translates to:
+  /// **'Subject'**
+  String get fieldSubject;
+
+  /// No description provided for @fieldMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Message'**
+  String get fieldMessage;
+
+  /// No description provided for @fieldLatitude.
+  ///
+  /// In en, this message translates to:
+  /// **'Latitude'**
+  String get fieldLatitude;
+
+  /// No description provided for @fieldLongitude.
+  ///
+  /// In en, this message translates to:
+  /// **'Longitude'**
+  String get fieldLongitude;
+
+  /// No description provided for @fieldLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Label'**
+  String get fieldLabel;
+
+  /// No description provided for @fieldTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Title'**
+  String get fieldTitle;
+
+  /// No description provided for @fieldPlace.
+  ///
+  /// In en, this message translates to:
+  /// **'Place'**
+  String get fieldPlace;
+
+  /// No description provided for @fieldIssuer.
+  ///
+  /// In en, this message translates to:
+  /// **'Issuer'**
+  String get fieldIssuer;
+
+  /// No description provided for @fieldAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Account'**
+  String get fieldAccount;
+
+  /// No description provided for @fieldSecret.
+  ///
+  /// In en, this message translates to:
+  /// **'Secret key'**
+  String get fieldSecret;
+
+  /// No description provided for @fieldAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount'**
+  String get fieldAmount;
+
+  /// No description provided for @fieldDurationMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'{minutes} min'**
+  String fieldDurationMinutes(int minutes);
+
   /// No description provided for @eulaVersion.
   ///
   /// In en, this message translates to:

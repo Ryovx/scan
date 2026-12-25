@@ -125,6 +125,43 @@
   "generateInvalid": "That content cannot be encoded in this format.",
   "generateNote": "The code is drawn on the phone. Nothing is sent anywhere, and the image is shared through the system share sheet, so it goes only where you send it.",
   "generateLatinOnly": "This format carries Latin characters only. QR carries every language.",
+  "createQr": "QR code",
+  "createBarcode": "Barcode",
+  "qrKind": "Content",
+  "qrLink": "Link",
+  "qrText": "Text",
+  "qrWifi": "Wi-Fi network",
+  "qrWifiOpen": "Open",
+  "qrContact": "Contact",
+  "qrEmail": "Email",
+  "qrPhone": "Phone number",
+  "qrSms": "Text message",
+  "qrWhatsapp": "WhatsApp message",
+  "qrLocation": "Location",
+  "qrEvent": "Calendar event",
+  "qrOtp": "One-time password",
+  "qrCrypto": "Bitcoin address",
+  "fieldFirstName": "First name",
+  "fieldLastName": "Last name",
+  "fieldSubject": "Subject",
+  "fieldMessage": "Message",
+  "fieldLatitude": "Latitude",
+  "fieldLongitude": "Longitude",
+  "fieldLabel": "Label",
+  "fieldTitle": "Title",
+  "fieldPlace": "Place",
+  "fieldIssuer": "Issuer",
+  "fieldAccount": "Account",
+  "fieldSecret": "Secret key",
+  "fieldAmount": "Amount",
+  "fieldDurationMinutes": "{minutes} min",
+  "@fieldDurationMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
   "eulaVersion": "Version {version}",
   "@eulaVersion": {
     "placeholders": {

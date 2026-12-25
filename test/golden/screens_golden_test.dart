@@ -11,7 +11,9 @@ import 'package:ryovx_scan/core/barcode/parse/payload_parser.dart';
 import 'package:ryovx_scan/core/data/history_store.dart';
 import 'package:ryovx_scan/core/data/preferences_store.dart';
 import 'package:ryovx_scan/core/platform/system_bridge.dart';
-import 'package:ryovx_scan/features/generate/generate_page.dart';
+import 'package:ryovx_scan/features/generate/create_page.dart';
+import 'package:ryovx_scan/features/generate/qr/qr_kind.dart';
+import 'package:ryovx_scan/features/generate/qr/qr_view.dart';
 import 'package:ryovx_scan/features/history/history_page.dart';
 import 'package:ryovx_scan/features/legal/consent_gate.dart';
 import 'package:ryovx_scan/features/legal/eula_page.dart';
@@ -109,13 +111,13 @@ void main() {
         await expectLater(find.byType(HistoryPage), matchesGoldenFile('goldens/history_$suffix.png'));
       });
 
-      testWidgets('generate $suffix', (tester) async {
+      testWidgets('create $suffix', (tester) async {
         tester.view.devicePixelRatio = 1;
         tester.view.physicalSize = const Size(412, 915);
         addTearDown(tester.view.reset);
-        await tester.pumpWidget(_app(locale: locale, textScale: scale, child: const GeneratePage()));
+        await tester.pumpWidget(_app(locale: locale, textScale: scale, child: const CreatePage()));
         await tester.pumpAndSettle();
-        await expectLater(find.byType(GeneratePage), matchesGoldenFile('goldens/generate_$suffix.png'));
+        await expectLater(find.byType(CreatePage), matchesGoldenFile('goldens/create_$suffix.png'));
       });
 
 
@@ -136,6 +138,18 @@ void main() {
           await tester.pumpWidget(_app(locale: locale, textScale: scale, child: const EulaPage()));
           await tester.pumpAndSettle();
           await expectLater(find.byType(EulaPage), matchesGoldenFile('goldens/eula_$suffix.png'));
+        });
+      }
+
+
+      for (final kind in const [QrKind.wifi, QrKind.contact, QrKind.event, QrKind.otp]) {
+        testWidgets('qr ${kind.name} $suffix', (tester) async {
+          tester.view.devicePixelRatio = 1;
+          tester.view.physicalSize = const Size(412, 915);
+          addTearDown(tester.view.reset);
+          await tester.pumpWidget(_app(locale: locale, textScale: scale, child: Scaffold(body: QrView(initialKind: kind))));
+          await tester.pumpAndSettle();
+          await expectLater(find.byType(QrView), matchesGoldenFile('goldens/qr_${kind.name}_$suffix.png'));
         });
       }
 

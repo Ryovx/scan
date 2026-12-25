@@ -111,6 +111,43 @@
   "generateInvalid": "هذا المحتوى لا يمكن ترميزه في هذا النوع.",
   "generateNote": "يُرسم الرمز على الهاتف، ولا يُرسل إلى أي مكان، وتُشارك الصورة عبر قائمة المشاركة في النظام، فلا تذهب إلا إلى حيث ترسلها.",
   "generateLatinOnly": "هذا النوع يحمل حروفًا لاتينية فقط. أما QR فيحمل كل اللغات.",
+  "createQr": "رمز QR",
+  "createBarcode": "باركود",
+  "qrKind": "المحتوى",
+  "qrLink": "رابط",
+  "qrText": "نص",
+  "qrWifi": "شبكة واي فاي",
+  "qrWifiOpen": "مفتوحة",
+  "qrContact": "جهة اتصال",
+  "qrEmail": "بريد إلكتروني",
+  "qrPhone": "رقم هاتف",
+  "qrSms": "رسالة نصية",
+  "qrWhatsapp": "رسالة واتساب",
+  "qrLocation": "موقع",
+  "qrEvent": "موعد في التقويم",
+  "qrOtp": "كلمة مرور لمرة واحدة",
+  "qrCrypto": "عنوان بيتكوين",
+  "fieldFirstName": "الاسم الأول",
+  "fieldLastName": "اسم العائلة",
+  "fieldSubject": "الموضوع",
+  "fieldMessage": "الرسالة",
+  "fieldLatitude": "خط العرض",
+  "fieldLongitude": "خط الطول",
+  "fieldLabel": "التسمية",
+  "fieldTitle": "العنوان",
+  "fieldPlace": "المكان",
+  "fieldIssuer": "الجهة",
+  "fieldAccount": "الحساب",
+  "fieldSecret": "المفتاح السري",
+  "fieldAmount": "المبلغ",
+  "fieldDurationMinutes": "{minutes} دقيقة",
+  "@fieldDurationMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
   "eulaVersion": "الإصدار {version}",
   "@eulaVersion": {
     "placeholders": {

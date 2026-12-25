@@ -111,6 +111,43 @@
   "generateInvalid": "この内容はこの形式ではエンコードできません。",
   "generateNote": "コードは端末上で描画されます。どこにも送信されず、画像はシステムの共有メニューを通してのみ共有されます。",
   "generateLatinOnly": "この形式はラテン文字のみです。すべての言語はQRで扱えます。",
+  "createQr": "QR コード",
+  "createBarcode": "バーコード",
+  "qrKind": "内容",
+  "qrLink": "リンク",
+  "qrText": "テキスト",
+  "qrWifi": "Wi-Fi ネットワーク",
+  "qrWifiOpen": "なし",
+  "qrContact": "連絡先",
+  "qrEmail": "メール",
+  "qrPhone": "電話番号",
+  "qrSms": "SMS",
+  "qrWhatsapp": "WhatsApp メッセージ",
+  "qrLocation": "場所",
+  "qrEvent": "予定",
+  "qrOtp": "ワンタイムパスワード",
+  "qrCrypto": "ビットコインアドレス",
+  "fieldFirstName": "名",
+  "fieldLastName": "姓",
+  "fieldSubject": "件名",
+  "fieldMessage": "本文",
+  "fieldLatitude": "緯度",
+  "fieldLongitude": "経度",
+  "fieldLabel": "ラベル",
+  "fieldTitle": "タイトル",
+  "fieldPlace": "場所",
+  "fieldIssuer": "発行元",
+  "fieldAccount": "アカウント",
+  "fieldSecret": "シークレットキー",
+  "fieldAmount": "金額",
+  "fieldDurationMinutes": "{minutes} 分",
+  "@fieldDurationMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
   "@timeToday": {
     "placeholders": {
       "time": {

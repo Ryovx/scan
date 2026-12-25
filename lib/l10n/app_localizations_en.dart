@@ -364,6 +364,98 @@ class AppLocalizationsEn extends AppLocalizations {
       'This format carries Latin characters only. QR carries every language.';
 
   @override
+  String get createQr => 'QR code';
+
+  @override
+  String get createBarcode => 'Barcode';
+
+  @override
+  String get qrKind => 'Content';
+
+  @override
+  String get qrLink => 'Link';
+
+  @override
+  String get qrText => 'Text';
+
+  @override
+  String get qrWifi => 'Wi-Fi network';
+
+  @override
+  String get qrWifiOpen => 'Open';
+
+  @override
+  String get qrContact => 'Contact';
+
+  @override
+  String get qrEmail => 'Email';
+
+  @override
+  String get qrPhone => 'Phone number';
+
+  @override
+  String get qrSms => 'Text message';
+
+  @override
+  String get qrWhatsapp => 'WhatsApp message';
+
+  @override
+  String get qrLocation => 'Location';
+
+  @override
+  String get qrEvent => 'Calendar event';
+
+  @override
+  String get qrOtp => 'One-time password';
+
+  @override
+  String get qrCrypto => 'Bitcoin address';
+
+  @override
+  String get fieldFirstName => 'First name';
+
+  @override
+  String get fieldLastName => 'Last name';
+
+  @override
+  String get fieldSubject => 'Subject';
+
+  @override
+  String get fieldMessage => 'Message';
+
+  @override
+  String get fieldLatitude => 'Latitude';
+
+  @override
+  String get fieldLongitude => 'Longitude';
+
+  @override
+  String get fieldLabel => 'Label';
+
+  @override
+  String get fieldTitle => 'Title';
+
+  @override
+  String get fieldPlace => 'Place';
+
+  @override
+  String get fieldIssuer => 'Issuer';
+
+  @override
+  String get fieldAccount => 'Account';
+
+  @override
+  String get fieldSecret => 'Secret key';
+
+  @override
+  String get fieldAmount => 'Amount';
+
+  @override
+  String fieldDurationMinutes(int minutes) {
+    return '$minutes min';
+  }
+
+  @override
   String eulaVersion(String version) {
     return 'Version $version';
   }

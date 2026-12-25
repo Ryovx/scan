@@ -351,6 +351,98 @@ class AppLocalizationsJa extends AppLocalizations {
   String get generateLatinOnly => 'この形式はラテン文字のみです。すべての言語はQRで扱えます。';
 
   @override
+  String get createQr => 'QR コード';
+
+  @override
+  String get createBarcode => 'バーコード';
+
+  @override
+  String get qrKind => '内容';
+
+  @override
+  String get qrLink => 'リンク';
+
+  @override
+  String get qrText => 'テキスト';
+
+  @override
+  String get qrWifi => 'Wi-Fi ネットワーク';
+
+  @override
+  String get qrWifiOpen => 'なし';
+
+  @override
+  String get qrContact => '連絡先';
+
+  @override
+  String get qrEmail => 'メール';
+
+  @override
+  String get qrPhone => '電話番号';
+
+  @override
+  String get qrSms => 'SMS';
+
+  @override
+  String get qrWhatsapp => 'WhatsApp メッセージ';
+
+  @override
+  String get qrLocation => '場所';
+
+  @override
+  String get qrEvent => '予定';
+
+  @override
+  String get qrOtp => 'ワンタイムパスワード';
+
+  @override
+  String get qrCrypto => 'ビットコインアドレス';
+
+  @override
+  String get fieldFirstName => '名';
+
+  @override
+  String get fieldLastName => '姓';
+
+  @override
+  String get fieldSubject => '件名';
+
+  @override
+  String get fieldMessage => '本文';
+
+  @override
+  String get fieldLatitude => '緯度';
+
+  @override
+  String get fieldLongitude => '経度';
+
+  @override
+  String get fieldLabel => 'ラベル';
+
+  @override
+  String get fieldTitle => 'タイトル';
+
+  @override
+  String get fieldPlace => '場所';
+
+  @override
+  String get fieldIssuer => '発行元';
+
+  @override
+  String get fieldAccount => 'アカウント';
+
+  @override
+  String get fieldSecret => 'シークレットキー';
+
+  @override
+  String get fieldAmount => '金額';
+
+  @override
+  String fieldDurationMinutes(int minutes) {
+    return '$minutes 分';
+  }
+
+  @override
   String eulaVersion(String version) {
     return '版 $version';
   }

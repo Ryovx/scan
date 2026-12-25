@@ -18,6 +18,8 @@ enum GenerateType {
 
   const GenerateType(this.barcodeType, this.sample);
 
+  static List<GenerateType> get symbologies => values.where((type) => type != GenerateType.qr).toList();
+
   final BarcodeType barcodeType;
   final String sample;
 

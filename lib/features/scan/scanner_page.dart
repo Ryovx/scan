@@ -9,7 +9,7 @@ import '../../app/scope.dart';
 import '../../app/theme/app_theme.dart';
 import '../../core/barcode/parse/payload_parser.dart';
 import '../../l10n/app_localizations.dart';
-import '../generate/generate_page.dart';
+import '../generate/create_page.dart';
 import '../history/history_page.dart';
 import '../result/result_page.dart';
 import '../settings/settings_page.dart';
@@ -235,7 +235,7 @@ class _ScannerPageState extends State<ScannerPage> with WidgetsBindingObserver {
 
   Future<void> _openGenerate() async {
     _lowLightTimer?.cancel();
-    await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const GeneratePage()));
+    await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const CreatePage()));
     if (!mounted) return;
     _armLowLightHint();
   }

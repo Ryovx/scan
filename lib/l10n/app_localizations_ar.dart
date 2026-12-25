@@ -362,6 +362,98 @@ class AppLocalizationsAr extends AppLocalizations {
       'هذا النوع يحمل حروفًا لاتينية فقط. أما QR فيحمل كل اللغات.';
 
   @override
+  String get createQr => 'رمز QR';
+
+  @override
+  String get createBarcode => 'باركود';
+
+  @override
+  String get qrKind => 'المحتوى';
+
+  @override
+  String get qrLink => 'رابط';
+
+  @override
+  String get qrText => 'نص';
+
+  @override
+  String get qrWifi => 'شبكة واي فاي';
+
+  @override
+  String get qrWifiOpen => 'مفتوحة';
+
+  @override
+  String get qrContact => 'جهة اتصال';
+
+  @override
+  String get qrEmail => 'بريد إلكتروني';
+
+  @override
+  String get qrPhone => 'رقم هاتف';
+
+  @override
+  String get qrSms => 'رسالة نصية';
+
+  @override
+  String get qrWhatsapp => 'رسالة واتساب';
+
+  @override
+  String get qrLocation => 'موقع';
+
+  @override
+  String get qrEvent => 'موعد في التقويم';
+
+  @override
+  String get qrOtp => 'كلمة مرور لمرة واحدة';
+
+  @override
+  String get qrCrypto => 'عنوان بيتكوين';
+
+  @override
+  String get fieldFirstName => 'الاسم الأول';
+
+  @override
+  String get fieldLastName => 'اسم العائلة';
+
+  @override
+  String get fieldSubject => 'الموضوع';
+
+  @override
+  String get fieldMessage => 'الرسالة';
+
+  @override
+  String get fieldLatitude => 'خط العرض';
+
+  @override
+  String get fieldLongitude => 'خط الطول';
+
+  @override
+  String get fieldLabel => 'التسمية';
+
+  @override
+  String get fieldTitle => 'العنوان';
+
+  @override
+  String get fieldPlace => 'المكان';
+
+  @override
+  String get fieldIssuer => 'الجهة';
+
+  @override
+  String get fieldAccount => 'الحساب';
+
+  @override
+  String get fieldSecret => 'المفتاح السري';
+
+  @override
+  String get fieldAmount => 'المبلغ';
+
+  @override
+  String fieldDurationMinutes(int minutes) {
+    return '$minutes دقيقة';
+  }
+
+  @override
   String eulaVersion(String version) {
     return 'الإصدار $version';
   }

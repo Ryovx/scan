@@ -111,6 +111,43 @@
   "generateInvalid": "该内容无法用此格式编码。",
   "generateNote": "码在本机绘制，不会发送到任何地方，图片只通过系统分享菜单分享。",
   "generateLatinOnly": "此格式只支持拉丁字符，所有语言都可以用二维码。",
+  "createQr": "二维码",
+  "createBarcode": "条形码",
+  "qrKind": "内容",
+  "qrLink": "链接",
+  "qrText": "文本",
+  "qrWifi": "Wi-Fi 网络",
+  "qrWifiOpen": "无",
+  "qrContact": "联系人",
+  "qrEmail": "电子邮件",
+  "qrPhone": "电话号码",
+  "qrSms": "短信",
+  "qrWhatsapp": "WhatsApp 消息",
+  "qrLocation": "位置",
+  "qrEvent": "日程",
+  "qrOtp": "一次性密码",
+  "qrCrypto": "比特币地址",
+  "fieldFirstName": "名",
+  "fieldLastName": "姓",
+  "fieldSubject": "主题",
+  "fieldMessage": "消息",
+  "fieldLatitude": "纬度",
+  "fieldLongitude": "经度",
+  "fieldLabel": "标签",
+  "fieldTitle": "标题",
+  "fieldPlace": "地点",
+  "fieldIssuer": "签发方",
+  "fieldAccount": "账户",
+  "fieldSecret": "密钥",
+  "fieldAmount": "金额",
+  "fieldDurationMinutes": "{minutes} 分钟",
+  "@fieldDurationMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
   "@timeToday": {
     "placeholders": {
       "time": {

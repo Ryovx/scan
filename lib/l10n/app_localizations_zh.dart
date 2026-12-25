@@ -348,6 +348,98 @@ class AppLocalizationsZh extends AppLocalizations {
   String get generateLatinOnly => '此格式只支持拉丁字符，所有语言都可以用二维码。';
 
   @override
+  String get createQr => '二维码';
+
+  @override
+  String get createBarcode => '条形码';
+
+  @override
+  String get qrKind => '内容';
+
+  @override
+  String get qrLink => '链接';
+
+  @override
+  String get qrText => '文本';
+
+  @override
+  String get qrWifi => 'Wi-Fi 网络';
+
+  @override
+  String get qrWifiOpen => '无';
+
+  @override
+  String get qrContact => '联系人';
+
+  @override
+  String get qrEmail => '电子邮件';
+
+  @override
+  String get qrPhone => '电话号码';
+
+  @override
+  String get qrSms => '短信';
+
+  @override
+  String get qrWhatsapp => 'WhatsApp 消息';
+
+  @override
+  String get qrLocation => '位置';
+
+  @override
+  String get qrEvent => '日程';
+
+  @override
+  String get qrOtp => '一次性密码';
+
+  @override
+  String get qrCrypto => '比特币地址';
+
+  @override
+  String get fieldFirstName => '名';
+
+  @override
+  String get fieldLastName => '姓';
+
+  @override
+  String get fieldSubject => '主题';
+
+  @override
+  String get fieldMessage => '消息';
+
+  @override
+  String get fieldLatitude => '纬度';
+
+  @override
+  String get fieldLongitude => '经度';
+
+  @override
+  String get fieldLabel => '标签';
+
+  @override
+  String get fieldTitle => '标题';
+
+  @override
+  String get fieldPlace => '地点';
+
+  @override
+  String get fieldIssuer => '签发方';
+
+  @override
+  String get fieldAccount => '账户';
+
+  @override
+  String get fieldSecret => '密钥';
+
+  @override
+  String get fieldAmount => '金额';
+
+  @override
+  String fieldDurationMinutes(int minutes) {
+    return '$minutes 分钟';
+  }
+
+  @override
   String eulaVersion(String version) {
     return '版本 $version';
   }

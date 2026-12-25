@@ -1,7 +1,7 @@
 abstract final class AppInfo {
   static const String name = 'Ryovx Scan';
-  static const String version = '2.0.0';
-  static const String build = '6';
+  static const String version = '2.1.0';
+  static const String build = '7';
   static const String licence = 'GPL-3.0';
   static const String publisher = 'Ryovx';
   static const String tagline = 'Release Your Own Vision. eXcel.';
