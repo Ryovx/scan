@@ -142,7 +142,7 @@ void main() {
       }
 
 
-      for (final kind in const [QrKind.wifi, QrKind.contact, QrKind.event, QrKind.otp]) {
+      for (final kind in const [QrKind.wifi, QrKind.contact, QrKind.otp, QrKind.location]) {
         testWidgets('qr ${kind.name} $suffix', (tester) async {
           tester.view.devicePixelRatio = 1;
           tester.view.physicalSize = const Size(412, 915);
