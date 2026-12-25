@@ -74,7 +74,21 @@
   "settingsAutoTorch": "暗いときにフラッシュを提案",
   "settingsHistory": "履歴",
   "settingsPrivacy": "プライバシー",
+  "settingsAppearance": "外観",
+  "settingsAppearanceSystem": "システム",
+  "settingsAppearanceLight": "ライト",
+  "settingsAppearanceDark": "ダーク",
+  "settingsLanguage": "言語",
+  "settingsLanguageSystem": "システムの言語",
+  "settingsLegal": "法的情報",
   "privacyTitle": "プライバシー",
+  "eulaTitle": "エンドユーザーライセンス契約",
+  "consentTitle": "はじめる前に",
+  "consentBody": "Ryovx Scan はカメラでコードを読み取り、すべてをこの端末内に保存します。ライセンス条項を読み、同意してから続けてください。",
+  "consentReadDone": "ライセンスを読みました",
+  "consentAgree": "エンドユーザーライセンス契約を読み、同意します",
+  "consentContinue": "続ける",
+  "consentHint": "ライセンスの最後までスクロールすると続行できます。",
   "privacyIntro": "Ryovx Scanは端末のカメラでコードを読み取ります。読み取った内容は端末から出ません。",
   "privacyPermission": "要求する権限はカメラのみです。他にはありません。",
   "privacyNetwork": "ネットワーク権限は一切ありません。どこにも送信できません。Androidの設定で、このアプリにネットワークアクセスがないことをご自身で確認できます。",
@@ -107,6 +121,14 @@
   "@timeYesterday": {
     "placeholders": {
       "time": {
+        "type": "String"
+      }
+    }
+  },
+  "eulaVersion": "版 {version}",
+  "@eulaVersion": {
+    "placeholders": {
+      "version": {
         "type": "String"
       }
     }

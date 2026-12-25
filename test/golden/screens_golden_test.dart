@@ -13,6 +13,8 @@ import 'package:ryovx_scan/core/data/preferences_store.dart';
 import 'package:ryovx_scan/core/platform/system_bridge.dart';
 import 'package:ryovx_scan/features/generate/generate_page.dart';
 import 'package:ryovx_scan/features/history/history_page.dart';
+import 'package:ryovx_scan/features/legal/consent_gate.dart';
+import 'package:ryovx_scan/features/legal/eula_page.dart';
 import 'package:ryovx_scan/features/result/result_page.dart';
 import 'package:ryovx_scan/features/settings/settings_page.dart';
 import 'package:ryovx_scan/l10n/app_localizations.dart';
@@ -115,6 +117,27 @@ void main() {
         await tester.pumpAndSettle();
         await expectLater(find.byType(GeneratePage), matchesGoldenFile('goldens/generate_$suffix.png'));
       });
+
+
+      testWidgets('consent $suffix', (tester) async {
+        tester.view.devicePixelRatio = 1;
+        tester.view.physicalSize = const Size(412, 915);
+        addTearDown(tester.view.reset);
+        await tester.pumpWidget(_app(locale: locale, textScale: scale, child: ConsentGate(onAccept: () {})));
+        await tester.pumpAndSettle();
+        await expectLater(find.byType(ConsentGate), matchesGoldenFile('goldens/consent_$suffix.png'));
+      });
+
+      if (scale == 1.0) {
+        testWidgets('eula $suffix', (tester) async {
+          tester.view.devicePixelRatio = 1;
+          tester.view.physicalSize = const Size(412, 915);
+          addTearDown(tester.view.reset);
+          await tester.pumpWidget(_app(locale: locale, textScale: scale, child: const EulaPage()));
+          await tester.pumpAndSettle();
+          await expectLater(find.byType(EulaPage), matchesGoldenFile('goldens/eula_$suffix.png'));
+        });
+      }
 
       testWidgets('settings $suffix', (tester) async {
         tester.view.devicePixelRatio = 1;

@@ -1,10 +1,13 @@
 import 'package:flutter/material.dart';
 
+import '../../app/language.dart';
 import '../../app/scope.dart';
 import '../../core/app_info.dart';
+import '../../core/data/preferences_store.dart';
 import '../../l10n/app_localizations.dart';
 import '../about/about_page.dart';
 import '../about/privacy_page.dart';
+import '../legal/eula_page.dart';
 
 class SettingsPage extends StatelessWidget {
   const SettingsPage({super.key});
@@ -34,6 +37,28 @@ class SettingsPage extends StatelessWidget {
               title: Text(l10n.settingsAutoTorch),
             ),
             const SizedBox(height: 8),
+            _SectionHeader(l10n.settingsAppearance),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(20, 4, 20, 8),
+              child: SegmentedButton<Appearance>(
+                showSelectedIcon: false,
+                segments: [
+                  ButtonSegment(value: Appearance.system, label: Text(l10n.settingsAppearanceSystem)),
+                  ButtonSegment(value: Appearance.light, label: Text(l10n.settingsAppearanceLight)),
+                  ButtonSegment(value: Appearance.dark, label: Text(l10n.settingsAppearanceDark)),
+                ],
+                selected: {scope.preferences.appearance},
+                onSelectionChanged: (selection) => scope.preferences.setAppearance(selection.first),
+              ),
+            ),
+            ListTile(
+              leading: const Icon(Icons.translate_rounded),
+              title: Text(l10n.settingsLanguage),
+              subtitle: Text(_languageLabel(l10n, scope.preferences.language)),
+              trailing: const Icon(Icons.chevron_right_rounded),
+              onTap: () => _chooseLanguage(context, scope.preferences),
+            ),
+            const SizedBox(height: 8),
             _SectionHeader(l10n.settingsHistory),
             ListenableBuilder(
               listenable: scope.history,
@@ -45,7 +70,15 @@ class SettingsPage extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 8),
-            _SectionHeader(l10n.settingsPrivacy),
+            _SectionHeader(l10n.settingsLegal),
+            ListTile(
+              leading: const Icon(Icons.gavel_rounded),
+              title: Text(l10n.eulaTitle),
+              trailing: const Icon(Icons.chevron_right_rounded),
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(builder: (_) => const EulaPage()),
+              ),
+            ),
             ListTile(
               leading: const Icon(Icons.shield_outlined),
               title: Text(l10n.privacyTitle),
@@ -67,6 +100,36 @@ class SettingsPage extends StatelessWidget {
         ),
       ),
     );
+  }
+
+  String _languageLabel(AppLocalizations l10n, String code) =>
+      code == systemLanguage ? l10n.settingsLanguageSystem : appLanguageNames[code] ?? code;
+
+  Future<void> _chooseLanguage(BuildContext context, PreferencesStore preferences) async {
+    final l10n = AppLocalizations.of(context);
+    final selected = await showDialog<String>(
+      context: context,
+      builder: (context) => SimpleDialog(
+        title: Text(l10n.settingsLanguage),
+        children: [
+          RadioGroup<String>(
+            groupValue: preferences.language,
+            onChanged: (value) => Navigator.of(context).pop(value),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                for (final code in [systemLanguage, ...appLanguageCodes])
+                  RadioListTile<String>(
+                    value: code,
+                    title: Text(code == systemLanguage ? l10n.settingsLanguageSystem : appLanguageNames[code]!),
+                  ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+    if (selected != null) await preferences.setLanguage(selected);
   }
 
   Future<void> _confirmClear(BuildContext context) async {

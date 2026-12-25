@@ -74,7 +74,21 @@
   "settingsAutoTorch": "光线不足时提示闪光灯",
   "settingsHistory": "记录",
   "settingsPrivacy": "隐私",
+  "settingsAppearance": "外观",
+  "settingsAppearanceSystem": "跟随系统",
+  "settingsAppearanceLight": "浅色",
+  "settingsAppearanceDark": "深色",
+  "settingsLanguage": "语言",
+  "settingsLanguageSystem": "系统语言",
+  "settingsLegal": "法律条款",
   "privacyTitle": "隐私",
+  "eulaTitle": "最终用户许可协议",
+  "consentTitle": "开始之前",
+  "consentBody": "Ryovx Scan 使用摄像头读取条码，所有内容都保存在本机。请先阅读许可条款并同意，然后继续。",
+  "consentReadDone": "已阅读许可协议",
+  "consentAgree": "我已阅读并同意最终用户许可协议",
+  "consentContinue": "继续",
+  "consentHint": "滚动到许可协议末尾即可继续。",
   "privacyIntro": "Ryovx Scan 使用手机摄像头读取码，读取的内容留在本机。",
   "privacyPermission": "只申请一个权限：相机。没有其他权限。",
   "privacyNetwork": "完全没有网络权限，无法向任何地方发送数据。你可以在 Android 设置中确认此应用没有网络访问。",
@@ -107,6 +121,14 @@
   "@timeYesterday": {
     "placeholders": {
       "time": {
+        "type": "String"
+      }
+    }
+  },
+  "eulaVersion": "版本 {version}",
+  "@eulaVersion": {
+    "placeholders": {
+      "version": {
         "type": "String"
       }
     }

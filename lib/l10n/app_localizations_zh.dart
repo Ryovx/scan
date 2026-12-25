@@ -236,7 +236,49 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settingsPrivacy => '隐私';
 
   @override
+  String get settingsAppearance => '外观';
+
+  @override
+  String get settingsAppearanceSystem => '跟随系统';
+
+  @override
+  String get settingsAppearanceLight => '浅色';
+
+  @override
+  String get settingsAppearanceDark => '深色';
+
+  @override
+  String get settingsLanguage => '语言';
+
+  @override
+  String get settingsLanguageSystem => '系统语言';
+
+  @override
+  String get settingsLegal => '法律条款';
+
+  @override
   String get privacyTitle => '隐私';
+
+  @override
+  String get eulaTitle => '最终用户许可协议';
+
+  @override
+  String get consentTitle => '开始之前';
+
+  @override
+  String get consentBody => 'Ryovx Scan 使用摄像头读取条码，所有内容都保存在本机。请先阅读许可条款并同意，然后继续。';
+
+  @override
+  String get consentReadDone => '已阅读许可协议';
+
+  @override
+  String get consentAgree => '我已阅读并同意最终用户许可协议';
+
+  @override
+  String get consentContinue => '继续';
+
+  @override
+  String get consentHint => '滚动到许可协议末尾即可继续。';
 
   @override
   String get privacyIntro => 'Ryovx Scan 使用手机摄像头读取码，读取的内容留在本机。';
@@ -304,4 +346,9 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get generateLatinOnly => '此格式只支持拉丁字符，所有语言都可以用二维码。';
+
+  @override
+  String eulaVersion(String version) {
+    return '版本 $version';
+  }
 }

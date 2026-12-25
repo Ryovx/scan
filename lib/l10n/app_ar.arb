@@ -74,7 +74,21 @@
   "settingsAutoTorch": "اقتراح الفلاش عند ضعف الإضاءة",
   "settingsHistory": "السجل",
   "settingsPrivacy": "الخصوصية",
+  "settingsAppearance": "المظهر",
+  "settingsAppearanceSystem": "النظام",
+  "settingsAppearanceLight": "فاتح",
+  "settingsAppearanceDark": "داكن",
+  "settingsLanguage": "اللغة",
+  "settingsLanguageSystem": "لغة النظام",
+  "settingsLegal": "الشروط",
   "privacyTitle": "الخصوصية",
+  "eulaTitle": "اتفاقية ترخيص المستخدم النهائي",
+  "consentTitle": "قبل أن تبدأ",
+  "consentBody": "يقرأ Ryovx Scan الرموز بالكاميرا ويحفظ كل شيء على هذا الهاتف. اقرأ شروط الترخيص ثم وافق عليها للمتابعة.",
+  "consentReadDone": "تمت قراءة الترخيص",
+  "consentAgree": "قرأت اتفاقية ترخيص المستخدم النهائي وأوافق عليها",
+  "consentContinue": "متابعة",
+  "consentHint": "مرّر حتى نهاية الترخيص للمتابعة.",
   "privacyIntro": "يقرأ Ryovx Scan الرموز بكاميرا هاتفك، وما يقرأه يبقى على هاتفك.",
   "privacyPermission": "يطلب التطبيق إذنًا واحدًا فقط: الكاميرا، ولا يطلب غيره.",
   "privacyNetwork": "لا يملك التطبيق إذن الشبكة إطلاقًا، فلا يستطيع إرسال أي شيء إلى أي مكان. يمكنك التحقق من ذلك بنفسك في إعدادات أندرويد، حيث لا يظهر له أي وصول إلى الشبكة.",
@@ -96,5 +110,13 @@
   "generateShare": "مشاركة الصورة",
   "generateInvalid": "هذا المحتوى لا يمكن ترميزه في هذا النوع.",
   "generateNote": "يُرسم الرمز على الهاتف، ولا يُرسل إلى أي مكان، وتُشارك الصورة عبر قائمة المشاركة في النظام، فلا تذهب إلا إلى حيث ترسلها.",
-  "generateLatinOnly": "هذا النوع يحمل حروفًا لاتينية فقط. أما QR فيحمل كل اللغات."
+  "generateLatinOnly": "هذا النوع يحمل حروفًا لاتينية فقط. أما QR فيحمل كل اللغات.",
+  "eulaVersion": "الإصدار {version}",
+  "@eulaVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  }
 }

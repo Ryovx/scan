@@ -236,7 +236,50 @@ class AppLocalizationsJa extends AppLocalizations {
   String get settingsPrivacy => 'プライバシー';
 
   @override
+  String get settingsAppearance => '外観';
+
+  @override
+  String get settingsAppearanceSystem => 'システム';
+
+  @override
+  String get settingsAppearanceLight => 'ライト';
+
+  @override
+  String get settingsAppearanceDark => 'ダーク';
+
+  @override
+  String get settingsLanguage => '言語';
+
+  @override
+  String get settingsLanguageSystem => 'システムの言語';
+
+  @override
+  String get settingsLegal => '法的情報';
+
+  @override
   String get privacyTitle => 'プライバシー';
+
+  @override
+  String get eulaTitle => 'エンドユーザーライセンス契約';
+
+  @override
+  String get consentTitle => 'はじめる前に';
+
+  @override
+  String get consentBody =>
+      'Ryovx Scan はカメラでコードを読み取り、すべてをこの端末内に保存します。ライセンス条項を読み、同意してから続けてください。';
+
+  @override
+  String get consentReadDone => 'ライセンスを読みました';
+
+  @override
+  String get consentAgree => 'エンドユーザーライセンス契約を読み、同意します';
+
+  @override
+  String get consentContinue => '続ける';
+
+  @override
+  String get consentHint => 'ライセンスの最後までスクロールすると続行できます。';
 
   @override
   String get privacyIntro => 'Ryovx Scanは端末のカメラでコードを読み取ります。読み取った内容は端末から出ません。';
@@ -306,4 +349,9 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get generateLatinOnly => 'この形式はラテン文字のみです。すべての言語はQRで扱えます。';
+
+  @override
+  String eulaVersion(String version) {
+    return '版 $version';
+  }
 }

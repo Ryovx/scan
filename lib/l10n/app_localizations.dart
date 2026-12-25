@@ -543,11 +543,95 @@ abstract class AppLocalizations {
   /// **'Privacy'**
   String get settingsPrivacy;
 
+  /// No description provided for @settingsAppearance.
+  ///
+  /// In en, this message translates to:
+  /// **'Appearance'**
+  String get settingsAppearance;
+
+  /// No description provided for @settingsAppearanceSystem.
+  ///
+  /// In en, this message translates to:
+  /// **'System'**
+  String get settingsAppearanceSystem;
+
+  /// No description provided for @settingsAppearanceLight.
+  ///
+  /// In en, this message translates to:
+  /// **'Light'**
+  String get settingsAppearanceLight;
+
+  /// No description provided for @settingsAppearanceDark.
+  ///
+  /// In en, this message translates to:
+  /// **'Dark'**
+  String get settingsAppearanceDark;
+
+  /// No description provided for @settingsLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Language'**
+  String get settingsLanguage;
+
+  /// No description provided for @settingsLanguageSystem.
+  ///
+  /// In en, this message translates to:
+  /// **'System language'**
+  String get settingsLanguageSystem;
+
+  /// No description provided for @settingsLegal.
+  ///
+  /// In en, this message translates to:
+  /// **'Legal'**
+  String get settingsLegal;
+
   /// No description provided for @privacyTitle.
   ///
   /// In en, this message translates to:
   /// **'Privacy'**
   String get privacyTitle;
+
+  /// No description provided for @eulaTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'End User Licence Agreement'**
+  String get eulaTitle;
+
+  /// No description provided for @consentTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Before you start'**
+  String get consentTitle;
+
+  /// No description provided for @consentBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Ryovx Scan reads codes with the camera and keeps everything on this phone. Read the licence terms, then accept them to continue.'**
+  String get consentBody;
+
+  /// No description provided for @consentReadDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Licence read'**
+  String get consentReadDone;
+
+  /// No description provided for @consentAgree.
+  ///
+  /// In en, this message translates to:
+  /// **'I have read and accept the End User Licence Agreement'**
+  String get consentAgree;
+
+  /// No description provided for @consentContinue.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get consentContinue;
+
+  /// No description provided for @consentHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Scroll to the end of the licence to continue.'**
+  String get consentHint;
 
   /// No description provided for @privacyIntro.
   ///
@@ -680,6 +764,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'This format carries Latin characters only. QR carries every language.'**
   String get generateLatinOnly;
+
+  /// No description provided for @eulaVersion.
+  ///
+  /// In en, this message translates to:
+  /// **'Version {version}'**
+  String eulaVersion(String version);
 }
 
 class _AppLocalizationsDelegate

@@ -3,6 +3,8 @@ import 'package:flutter/material.dart';
 import '../core/data/history_store.dart';
 import '../core/data/preferences_store.dart';
 import '../core/platform/system_bridge.dart';
+import '../features/legal/consent_gate.dart';
+import '../features/legal/eula_text.dart';
 import '../features/scan/scanner_page.dart';
 import '../l10n/app_localizations.dart';
 import 'scope.dart';
@@ -26,15 +28,21 @@ class RyovxScanApp extends StatelessWidget {
       preferences: preferences,
       history: history,
       system: system,
-      child: MaterialApp(
-        onGenerateTitle: (context) => AppLocalizations.of(context).appTitle,
-        debugShowCheckedModeBanner: false,
-        theme: AppTheme.light,
-        darkTheme: AppTheme.dark,
-        themeMode: ThemeMode.system,
-        supportedLocales: AppLocalizations.supportedLocales,
-        localizationsDelegates: AppLocalizations.localizationsDelegates,
-        home: const ScannerPage(),
+      child: ListenableBuilder(
+        listenable: preferences,
+        builder: (context, _) => MaterialApp(
+          onGenerateTitle: (context) => AppLocalizations.of(context).appTitle,
+          debugShowCheckedModeBanner: false,
+          theme: AppTheme.light,
+          darkTheme: AppTheme.dark,
+          themeMode: preferences.themeMode,
+          locale: preferences.locale,
+          supportedLocales: AppLocalizations.supportedLocales,
+          localizationsDelegates: AppLocalizations.localizationsDelegates,
+          home: preferences.consent == eulaVersion
+              ? const ScannerPage()
+              : ConsentGate(onAccept: () => preferences.acceptConsent(eulaVersion)),
+        ),
       ),
     );
   }

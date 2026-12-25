@@ -242,7 +242,51 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsPrivacy => 'Privacy';
 
   @override
+  String get settingsAppearance => 'Appearance';
+
+  @override
+  String get settingsAppearanceSystem => 'System';
+
+  @override
+  String get settingsAppearanceLight => 'Light';
+
+  @override
+  String get settingsAppearanceDark => 'Dark';
+
+  @override
+  String get settingsLanguage => 'Language';
+
+  @override
+  String get settingsLanguageSystem => 'System language';
+
+  @override
+  String get settingsLegal => 'Legal';
+
+  @override
   String get privacyTitle => 'Privacy';
+
+  @override
+  String get eulaTitle => 'End User Licence Agreement';
+
+  @override
+  String get consentTitle => 'Before you start';
+
+  @override
+  String get consentBody =>
+      'Ryovx Scan reads codes with the camera and keeps everything on this phone. Read the licence terms, then accept them to continue.';
+
+  @override
+  String get consentReadDone => 'Licence read';
+
+  @override
+  String get consentAgree =>
+      'I have read and accept the End User Licence Agreement';
+
+  @override
+  String get consentContinue => 'Continue';
+
+  @override
+  String get consentHint => 'Scroll to the end of the licence to continue.';
 
   @override
   String get privacyIntro =>
@@ -318,4 +362,9 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get generateLatinOnly =>
       'This format carries Latin characters only. QR carries every language.';
+
+  @override
+  String eulaVersion(String version) {
+    return 'Version $version';
+  }
 }

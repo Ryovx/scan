@@ -88,7 +88,21 @@
   "settingsAutoTorch": "Suggest the flash in low light",
   "settingsHistory": "History",
   "settingsPrivacy": "Privacy",
+  "settingsAppearance": "Appearance",
+  "settingsAppearanceSystem": "System",
+  "settingsAppearanceLight": "Light",
+  "settingsAppearanceDark": "Dark",
+  "settingsLanguage": "Language",
+  "settingsLanguageSystem": "System language",
+  "settingsLegal": "Legal",
   "privacyTitle": "Privacy",
+  "eulaTitle": "End User Licence Agreement",
+  "consentTitle": "Before you start",
+  "consentBody": "Ryovx Scan reads codes with the camera and keeps everything on this phone. Read the licence terms, then accept them to continue.",
+  "consentReadDone": "Licence read",
+  "consentAgree": "I have read and accept the End User Licence Agreement",
+  "consentContinue": "Continue",
+  "consentHint": "Scroll to the end of the licence to continue.",
   "privacyIntro": "Ryovx Scan reads codes with your phone's camera. What it reads stays on your phone.",
   "privacyPermission": "It asks for one permission: Camera. There is no other.",
   "privacyNetwork": "It has no network permission at all, so it cannot send anything anywhere. You can check this yourself in Android settings, where the app lists no network access.",
@@ -110,5 +124,13 @@
   "generateShare": "Share image",
   "generateInvalid": "That content cannot be encoded in this format.",
   "generateNote": "The code is drawn on the phone. Nothing is sent anywhere, and the image is shared through the system share sheet, so it goes only where you send it.",
-  "generateLatinOnly": "This format carries Latin characters only. QR carries every language."
+  "generateLatinOnly": "This format carries Latin characters only. QR carries every language.",
+  "eulaVersion": "Version {version}",
+  "@eulaVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  }
 }

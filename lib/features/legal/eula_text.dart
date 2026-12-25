@@ -1,0 +1,197 @@
+class EulaSection {
+  const EulaSection(this.heading, this.body);
+
+  final String heading;
+  final String body;
+}
+
+const String eulaVersion = '1.0';
+
+const Map<String, List<EulaSection>> _eulaSections = {
+  'en': [
+    EulaSection(
+      '1. This agreement',
+      'This End User Licence Agreement is between you and Ryovx for the app Ryovx Scan. Installing or using the app means you accept it. If you do not accept it, do not use the app.',
+    ),
+    EulaSection(
+      '2. The licence you get',
+      'Ryovx gives you a personal, non-exclusive, non-transferable licence to use Ryovx Scan on devices you own or control, free of charge. The app is published under the GNU General Public License v3.0, and that licence governs its source code.',
+    ),
+    EulaSection(
+      '3. What the app does',
+      'Ryovx Scan reads QR codes and barcodes with the camera and draws codes you ask it to create. It has no network permission, no account and no analytics. Everything it reads or creates stays on your device.',
+    ),
+    EulaSection(
+      '4. Codes come from other people',
+      'A code is written by whoever made it. Ryovx Scan shows you what a code contains, but it does not check that a link, a Wi-Fi network, a payment address or any other content is safe or true. Opening a link, joining a network or paying an address is your decision.',
+    ),
+    EulaSection(
+      '5. Codes you create',
+      'You are responsible for what you encode. Do not use the app to create codes that are unlawful or misleading, or that impersonate someone else.',
+    ),
+    EulaSection(
+      '6. Your privacy',
+      'The app collects nothing about you and sends nothing anywhere. Scan history is stored on this device and can be deleted from Settings at any time.',
+    ),
+    EulaSection(
+      '7. No warranty',
+      'Ryovx Scan is provided as it is, without warranty of any kind. Ryovx does not promise that every code will be read, that a code it creates will scan on every device, or that content read from a code is safe.',
+    ),
+    EulaSection(
+      '8. Limits of liability',
+      'To the extent the law allows, Ryovx is not liable for loss or damage arising from your use of the app or from content you scanned or created. Nothing here limits rights you have under the consumer law where you live.',
+    ),
+    EulaSection(
+      '9. Changes to these terms',
+      'These terms may change with a new release. When they do, the app shows the new version and asks you to accept it before you continue.',
+    ),
+    EulaSection(
+      '10. Ending this licence',
+      'You may end it at any time by uninstalling the app. It also ends if you break these terms.',
+    ),
+    EulaSection(
+      '11. Law and contact',
+      'These terms are governed by the laws of the Arab Republic of Egypt. Questions can be raised at github.com/Ryovx/scan/issues.',
+    ),
+  ],
+  'ar': [
+    EulaSection(
+      '١. هذه الاتفاقية',
+      'اتفاقية ترخيص المستخدم النهائي هذه بينك وبين Ryovx بشأن تطبيق Ryovx Scan. تثبيت التطبيق أو استخدامه يعني موافقتك عليها. وإن لم توافق فلا تستخدم التطبيق.',
+    ),
+    EulaSection(
+      '٢. الترخيص الممنوح لك',
+      'يمنحك Ryovx ترخيصًا شخصيًا غير حصري وغير قابل للتحويل لاستخدام Ryovx Scan على الأجهزة التي تملكها أو تتحكم بها، دون مقابل. والتطبيق منشور تحت رخصة جنو العمومية العامة الإصدار 3.0، وهذه الرخصة تحكم شفرته المصدرية.',
+    ),
+    EulaSection(
+      '٣. ما يفعله التطبيق',
+      'يقرأ Ryovx Scan رموز QR والباركود بالكاميرا، ويرسم الرموز التي تطلب إنشاءها. لا يملك إذن شبكة، ولا حسابًا، ولا أدوات تحليل. وكل ما يقرأه أو ينشئه يبقى على جهازك.',
+    ),
+    EulaSection(
+      '٤. الرموز يأتي بها غيرك',
+      'الرمز يكتبه من صنعه. يعرض عليك Ryovx Scan ما يحتويه الرمز، لكنه لا يتحقق من سلامة أو صحة أي رابط أو شبكة واي فاي أو عنوان دفع أو أي محتوى آخر. فتح الرابط أو الانضمام إلى الشبكة أو الدفع إلى العنوان قرارك أنت.',
+    ),
+    EulaSection(
+      '٥. الرموز التي تنشئها',
+      'أنت مسؤول عما ترمّزه. لا تستخدم التطبيق لإنشاء رموز مخالفة للقانون أو مضللة أو تنتحل شخصية غيرك.',
+    ),
+    EulaSection(
+      '٦. خصوصيتك',
+      'لا يجمع التطبيق أي شيء عنك ولا يرسل شيئًا إلى أي مكان. سجل القراءات محفوظ على هذا الجهاز، ويمكن حذفه من الإعدادات في أي وقت.',
+    ),
+    EulaSection(
+      '٧. دون ضمان',
+      'يُقدَّم Ryovx Scan كما هو، دون أي ضمان من أي نوع. ولا يَعِد Ryovx بأن كل رمز سيُقرأ، ولا بأن الرمز الذي ينشئه سيُقرأ على كل جهاز، ولا بأن المحتوى المقروء من رمز آمن.',
+    ),
+    EulaSection(
+      '٨. حدود المسؤولية',
+      'بالقدر الذي يسمح به القانون، لا يُسأل Ryovx عن أي خسارة أو ضرر ينشأ عن استخدامك التطبيق أو عن محتوى قرأته أو أنشأته. ولا يحد أي شيء هنا من حقوقك المقررة في قانون حماية المستهلك في بلدك.',
+    ),
+    EulaSection(
+      '٩. تغيير هذه الشروط',
+      'قد تتغير هذه الشروط مع إصدار جديد. وعندها يعرض التطبيق النسخة الجديدة ويطلب موافقتك قبل أن تكمل.',
+    ),
+    EulaSection(
+      '١٠. إنهاء الترخيص',
+      'يمكنك إنهاؤه في أي وقت بإزالة التطبيق. وينتهي أيضًا إذا خالفت هذه الشروط.',
+    ),
+    EulaSection(
+      '١١. القانون والتواصل',
+      'تخضع هذه الشروط لقوانين جمهورية مصر العربية. ويمكن طرح الأسئلة على github.com/Ryovx/scan/issues.',
+    ),
+  ],
+  'ja': [
+    EulaSection(
+      '1. 本契約について',
+      '本エンドユーザーライセンス契約は、アプリ「Ryovx Scan」について、お客様と Ryovx との間で結ばれるものです。本アプリをインストールまたは使用した時点で、本契約に同意したものとみなします。同意できない場合は本アプリを使用しないでください。',
+    ),
+    EulaSection(
+      '2. 許諾されるライセンス',
+      'Ryovx は、お客様が所有または管理する端末で Ryovx Scan を使用するための、個人的・非独占的・譲渡不能なライセンスを無償で許諾します。本アプリは GNU General Public License v3.0 の下で公開されており、そのソースコードには同ライセンスが適用されます。',
+    ),
+    EulaSection(
+      '3. 本アプリの機能',
+      'Ryovx Scan はカメラで QR コードとバーコードを読み取り、作成を求められたコードを描画します。ネットワーク権限、アカウント、解析機能はありません。読み取った内容も作成した内容も、すべて端末内に留まります。',
+    ),
+    EulaSection(
+      '4. コードは他人が作ったものです',
+      'コードは作成した人が書いた内容です。Ryovx Scan はコードの内容を表示しますが、リンク、Wi-Fi ネットワーク、支払先アドレスその他の内容が安全か正しいかを確認するものではありません。リンクを開くか、ネットワークに接続するか、送金するかはお客様の判断です。',
+    ),
+    EulaSection(
+      '5. お客様が作成するコード',
+      '何をコード化するかはお客様の責任です。違法または誤解を招く内容、他人になりすます内容のコード作成に本アプリを使用しないでください。',
+    ),
+    EulaSection(
+      '6. プライバシー',
+      '本アプリはお客様に関する情報を収集せず、どこにも送信しません。読み取り履歴は本端末に保存され、設定からいつでも削除できます。',
+    ),
+    EulaSection(
+      '7. 無保証',
+      'Ryovx Scan は現状のまま提供され、いかなる保証も伴いません。すべてのコードが読み取れること、作成したコードがすべての端末で読み取れること、コードから読み取った内容が安全であることを Ryovx は保証しません。',
+    ),
+    EulaSection(
+      '8. 責任の制限',
+      '法律が認める範囲で、Ryovx は本アプリの使用、または読み取り・作成した内容に起因する損失や損害について責任を負いません。本項は、お客様の居住地の消費者法上の権利を制限するものではありません。',
+    ),
+    EulaSection(
+      '9. 本契約の変更',
+      '本契約は新しいリリースで変更されることがあります。変更した場合は、新しい版を表示し、続行前に同意を求めます。',
+    ),
+    EulaSection(
+      '10. ライセンスの終了',
+      '本アプリを削除することで、いつでも終了できます。本契約に違反した場合にも終了します。',
+    ),
+    EulaSection(
+      '11. 準拠法と連絡先',
+      '本契約はエジプト・アラブ共和国の法律に準拠します。ご質問は github.com/Ryovx/scan/issues までお寄せください。',
+    ),
+  ],
+  'zh': [
+    EulaSection(
+      '1. 本协议',
+      '本最终用户许可协议由你与 Ryovx 就 Ryovx Scan 应用订立。安装或使用本应用即表示你接受本协议。如不接受，请勿使用本应用。',
+    ),
+    EulaSection(
+      '2. 授予你的许可',
+      'Ryovx 授予你一项个人、非独占、不可转让的许可，允许你在自己拥有或控制的设备上免费使用 Ryovx Scan。本应用依据 GNU 通用公共许可证第 3 版发布，其源代码适用该许可证。',
+    ),
+    EulaSection(
+      '3. 本应用的功能',
+      'Ryovx Scan 使用摄像头读取二维码和条形码，并绘制你要求创建的码。它没有网络权限，没有账户，也没有统计分析。它读取或创建的一切都留在你的设备上。',
+    ),
+    EulaSection(
+      '4. 码由他人制作',
+      '码的内容由制作者写入。Ryovx Scan 会显示码中的内容，但不核实其中的链接、Wi-Fi 网络、收款地址或其他内容是否安全、是否属实。是否打开链接、连接网络或付款，由你决定。',
+    ),
+    EulaSection(
+      '5. 你创建的码',
+      '你对所编码的内容负责。请勿使用本应用创建违法、误导他人或冒用他人身份的码。',
+    ),
+    EulaSection(
+      '6. 你的隐私',
+      '本应用不收集你的任何信息，也不向任何地方发送信息。扫描记录保存在本设备上，可随时在设置中删除。',
+    ),
+    EulaSection(
+      '7. 不提供担保',
+      'Ryovx Scan 按现状提供，不附带任何形式的担保。Ryovx 不保证每个码都能被读取，不保证生成的码在每台设备上都能扫描，也不保证从码中读取的内容是安全的。',
+    ),
+    EulaSection(
+      '8. 责任限制',
+      '在法律允许的范围内，Ryovx 对你使用本应用、或你扫描或创建的内容所造成的损失不承担责任。本协议不限制你依所在地区消费者法律享有的权利。',
+    ),
+    EulaSection(
+      '9. 条款变更',
+      '本条款可能随新版本变更。变更时，应用会显示新版本，并在你继续使用前请你接受。',
+    ),
+    EulaSection(
+      '10. 许可的终止',
+      '你可以随时卸载本应用以终止本许可。如你违反本条款，许可亦告终止。',
+    ),
+    EulaSection(
+      '11. 适用法律与联系方式',
+      '本条款受阿拉伯埃及共和国法律管辖。如有疑问，请前往 github.com/Ryovx/scan/issues 提出。',
+    ),
+  ],
+};
+
+List<EulaSection> eulaSections(String languageCode) => _eulaSections[languageCode] ?? _eulaSections['en']!;
