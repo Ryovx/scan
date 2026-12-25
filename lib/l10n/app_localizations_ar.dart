@@ -294,4 +294,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get linkAddress => 'العنوان';
+
+  @override
+  String get wifiCopyPassword => 'نسخ كلمة المرور';
 }

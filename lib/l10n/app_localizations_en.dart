@@ -294,4 +294,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get linkAddress => 'Address';
+
+  @override
+  String get wifiCopyPassword => 'Copy password';
 }

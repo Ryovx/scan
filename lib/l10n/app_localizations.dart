@@ -634,6 +634,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Address'**
   String get linkAddress;
+
+  /// No description provided for @wifiCopyPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy password'**
+  String get wifiCopyPassword;
 }
 
 class _AppLocalizationsDelegate
