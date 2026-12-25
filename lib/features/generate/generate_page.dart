@@ -8,6 +8,8 @@ import 'package:flutter/services.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
 
+import '../../app/scope.dart';
+import '../../core/platform/system_bridge.dart';
 import '../../core/platform/external_actions.dart';
 import '../../l10n/app_localizations.dart';
 import 'generate_type.dart';
@@ -36,8 +38,18 @@ class _GeneratePageState extends State<GeneratePage> {
     _rebuild();
   }
 
+  SystemBridge? _system;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _system = AppScope.of(context).system;
+    _system?.setScreenBrightness(1);
+  }
+
   @override
   void dispose() {
+    _system?.setScreenBrightness(null);
     _controller.dispose();
     super.dispose();
   }

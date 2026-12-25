@@ -26,8 +26,15 @@ class MainActivity : FlutterActivity() {
             "openAppSettings" -> openSettings(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.fromParts("package", packageName, null)), result)
             "openWifiSettings" -> openSettings(Intent(Settings.ACTION_WIFI_SETTINGS), result)
             "pickImage" -> pickImage(result)
+            "setScreenBrightness" -> setScreenBrightness(call, result)
             else -> result.notImplemented()
         }
+    }
+
+    private fun setScreenBrightness(call: MethodCall, result: MethodChannel.Result) {
+        val value = call.argument<Double>("value") ?: -1.0
+        window.attributes = window.attributes.apply { screenBrightness = value.toFloat() }
+        result.success(null)
     }
 
     private fun openSettings(intent: Intent, result: MethodChannel.Result) {

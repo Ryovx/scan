@@ -9,6 +9,16 @@ final class SystemBridge {
 
   Future<bool> openWifiSettings() => _invoke('openWifiSettings');
 
+  Future<void> setScreenBrightness(double? value) async {
+    try {
+      await _channel.invokeMethod<void>('setScreenBrightness', {'value': value ?? -1.0});
+    } on PlatformException {
+      return;
+    } on MissingPluginException {
+      return;
+    }
+  }
+
   Future<String?> pickImage() async {
     try {
       return await _channel.invokeMethod<String>('pickImage');
