@@ -39,8 +39,13 @@ One permission, and nothing else.
 The release APK's merged manifest, taken from the artifact published with this release:
 
 ```
-MANIFEST_DUMP_PLACEHOLDER
+package: com.ryovx.scan
+uses-permission: name='android.permission.CAMERA'
+permission: com.ryovx.scan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+uses-permission: name='com.ryovx.scan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
 ```
+
+`aapt2 dump permissions` on the signed APK, in full. The third and fourth lines are one self-declared signature permission that AndroidX adds for its own internal broadcast receivers: the app defines it for itself, the system never shows it, and no other app can hold it. There is no user-facing permission other than the camera.
 
 The things that are deliberately absent: `INTERNET`, `ACCESS_NETWORK_STATE`, `READ_EXTERNAL_STORAGE`, `WRITE_EXTERNAL_STORAGE`, `READ_CONTACTS`, `WRITE_CONTACTS`, `ACCESS_FINE_LOCATION`, `ACCESS_COARSE_LOCATION`, `VIBRATE`, `WAKE_LOCK`, `POST_NOTIFICATIONS`.
 
