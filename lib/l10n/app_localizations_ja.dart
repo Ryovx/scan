@@ -1,0 +1,309 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+
+import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for Japanese (`ja`).
+class AppLocalizationsJa extends AppLocalizations {
+  AppLocalizationsJa([String locale = 'ja']) : super(locale);
+
+  @override
+  String get appTitle => 'Ryovx Scan';
+
+  @override
+  String get appTagline => 'Release Your Own Vision. eXcel.';
+
+  @override
+  String get scanHint => 'カメラをコードに向けてください';
+
+  @override
+  String get scanLowLight => '暗いですか？フラッシュを点けてください。';
+
+  @override
+  String get scanLowLightAction => '点ける';
+
+  @override
+  String get scanTorchOn => 'フラッシュを点ける';
+
+  @override
+  String get scanTorchOff => 'フラッシュを消す';
+
+  @override
+  String get scanSwitchCamera => 'カメラを切り替える';
+
+  @override
+  String get scanFromImage => '画像から読み取る';
+
+  @override
+  String get scanImageNoCode => 'この画像にはコードがありません。';
+
+  @override
+  String get scanImageFailed => 'この画像を開けませんでした。';
+
+  @override
+  String get cameraDeniedTitle => 'カメラへのアクセスがオフです';
+
+  @override
+  String get cameraDeniedBody => 'コードを読み取るにはカメラが必要です。映像は記録も送信もされません。';
+
+  @override
+  String get cameraDeniedAction => '設定を開く';
+
+  @override
+  String get cameraFailedTitle => 'カメラが起動しませんでした';
+
+  @override
+  String get cameraFailedBody => 'カメラを使っている他のアプリを閉じて、もう一度お試しください。';
+
+  @override
+  String get retry => '再試行';
+
+  @override
+  String get typeLink => 'リンク';
+
+  @override
+  String get typeWifi => 'Wi-Fiネットワーク';
+
+  @override
+  String get typeContact => '連絡先';
+
+  @override
+  String get typeEmail => 'メールアドレス';
+
+  @override
+  String get typePhone => '電話番号';
+
+  @override
+  String get typeSms => 'テキストメッセージ';
+
+  @override
+  String get typeLocation => '位置情報';
+
+  @override
+  String get typeProduct => '商品コード';
+
+  @override
+  String get typeText => 'テキスト';
+
+  @override
+  String get actionCopy => 'コピー';
+
+  @override
+  String get actionCopied => 'コピーしました';
+
+  @override
+  String get actionShare => '共有';
+
+  @override
+  String get actionOpen => '開く';
+
+  @override
+  String get actionCancel => 'キャンセル';
+
+  @override
+  String get actionDelete => '削除';
+
+  @override
+  String get actionCall => '電話';
+
+  @override
+  String get actionSendMessage => 'メッセージを送る';
+
+  @override
+  String get actionSendEmail => 'メールを送る';
+
+  @override
+  String get actionOpenMaps => '地図で開く';
+
+  @override
+  String get actionOpenLink => 'リンクを開く';
+
+  @override
+  String get linkConfirmTitle => 'このリンクを開きますか？';
+
+  @override
+  String get linkConfirmBody => 'Ryovx Scanを離れて、ブラウザでこのアドレスを開きます。';
+
+  @override
+  String get linkInsecure => 'このアドレスは暗号化されていません。送信内容は途中で読まれる可能性があります。';
+
+  @override
+  String get wifiNetwork => 'ネットワーク';
+
+  @override
+  String get wifiPassword => 'パスワード';
+
+  @override
+  String get wifiSecurity => 'セキュリティ';
+
+  @override
+  String get wifiHidden => '非表示のネットワーク';
+
+  @override
+  String get wifiOpenNetwork => 'オープン（パスワードなし）';
+
+  @override
+  String get wifiShowPassword => 'パスワードを表示';
+
+  @override
+  String get wifiHidePassword => 'パスワードを隠す';
+
+  @override
+  String get wifiOpenSettings => 'Wi-Fi設定を開く';
+
+  @override
+  String get contactOrganization => '会社';
+
+  @override
+  String get contactJobTitle => '役職';
+
+  @override
+  String get contactPhone => '電話';
+
+  @override
+  String get contactEmail => 'メール';
+
+  @override
+  String get contactWebsite => 'ウェブサイト';
+
+  @override
+  String get contactNote => 'メモ';
+
+  @override
+  String get contactShare => '連絡先を共有';
+
+  @override
+  String get productNumber => '番号';
+
+  @override
+  String get productNoLookup => 'Ryovx Scanにはネットワーク接続がないため、商品情報の検索は行いません。';
+
+  @override
+  String get textContent => '読み取ったテキスト';
+
+  @override
+  String get historyTitle => '履歴';
+
+  @override
+  String get historyEmptyTitle => 'まだ読み取りはありません';
+
+  @override
+  String get historyEmptyBody => '読み取ったコードはこの端末にのみ保存されます。';
+
+  @override
+  String get historyClear => '履歴を消去';
+
+  @override
+  String get historyClearTitle => '保存された読み取りをすべて削除しますか？';
+
+  @override
+  String get historyClearBody => 'この操作は取り消せません。';
+
+  @override
+  String get historyDeleted => '削除しました';
+
+  @override
+  String get timeJustNow => 'たった今';
+
+  @override
+  String timeToday(String time) {
+    return '今日 $time';
+  }
+
+  @override
+  String timeYesterday(String time) {
+    return '昨日 $time';
+  }
+
+  @override
+  String get settingsTitle => '設定';
+
+  @override
+  String get settingsScanning => '読み取り';
+
+  @override
+  String get settingsHaptics => '読み取り時に振動';
+
+  @override
+  String get settingsAutoTorch => '暗いときにフラッシュを提案';
+
+  @override
+  String get settingsHistory => '履歴';
+
+  @override
+  String get settingsPrivacy => 'プライバシー';
+
+  @override
+  String get privacyTitle => 'プライバシー';
+
+  @override
+  String get privacyIntro => 'Ryovx Scanは端末のカメラでコードを読み取ります。読み取った内容は端末から出ません。';
+
+  @override
+  String get privacyPermission => '要求する権限はカメラのみです。他にはありません。';
+
+  @override
+  String get privacyNetwork =>
+      'ネットワーク権限は一切ありません。どこにも送信できません。Androidの設定で、このアプリにネットワークアクセスがないことをご自身で確認できます。';
+
+  @override
+  String get privacyCamera => 'カメラ映像はコードの検出にのみ使われ、記録も保存もされません。';
+
+  @override
+  String get privacyData => '広告なし。解析なし。アカウントなし。追跡なし。';
+
+  @override
+  String get privacyHistory => '履歴はこの端末にのみ保存されます。設定から削除できます。';
+
+  @override
+  String get aboutTitle => 'このアプリについて';
+
+  @override
+  String get aboutVersion => 'バージョン';
+
+  @override
+  String get aboutLicence => 'ライセンス';
+
+  @override
+  String get aboutLicenceValue => 'GNU General Public License v3.0';
+
+  @override
+  String get aboutBody =>
+      'Ryovx ScanはRyovxが開発しています。やることは一つ、コードを速く、安全に読み取ることです。';
+
+  @override
+  String get formatQr => 'QRコード';
+
+  @override
+  String get formatCode => 'コード';
+
+  @override
+  String get actionFailed => 'この端末で開けるアプリがありません。';
+
+  @override
+  String get linkAddress => 'アドレス';
+
+  @override
+  String get wifiCopyPassword => 'パスワードをコピー';
+
+  @override
+  String get generateTitle => 'コードを作成';
+
+  @override
+  String get generateContent => '内容';
+
+  @override
+  String get generateShare => '画像を共有';
+
+  @override
+  String get generateInvalid => 'この内容はこの形式ではエンコードできません。';
+
+  @override
+  String get generateNote =>
+      'コードは端末上で描画されます。どこにも送信されず、画像はシステムの共有メニューを通してのみ共有されます。';
+
+  @override
+  String get generateLatinOnly => 'この形式はラテン文字のみです。すべての言語はQRで扱えます。';
+}

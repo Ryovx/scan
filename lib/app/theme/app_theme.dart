@@ -7,6 +7,7 @@ export 'colours.dart';
 abstract final class AppTheme {
   static const String fontFamily = 'PlexArabic';
   static const String monoFamily = 'PlexMono';
+  static const List<String> fontFallback = ['NotoJP', 'NotoSC'];
 
   static ThemeData get light => _build(Brightness.light);
 
@@ -37,7 +38,7 @@ abstract final class AppTheme {
       visualDensity: VisualDensity.standard,
     );
 
-    final textTheme = base.textTheme.apply(fontFamily: fontFamily).copyWith(
+    final textTheme = base.textTheme.copyWith(
           displaySmall: base.textTheme.displaySmall?.copyWith(fontWeight: FontWeight.w600, letterSpacing: -0.4),
           headlineSmall: base.textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.w600),
           titleLarge: base.textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w600),
@@ -46,7 +47,7 @@ abstract final class AppTheme {
           bodyMedium: base.textTheme.bodyMedium?.copyWith(height: 1.6),
           bodySmall: base.textTheme.bodySmall?.copyWith(height: 1.5),
           labelLarge: base.textTheme.labelLarge?.copyWith(fontWeight: FontWeight.w500),
-        );
+        ).apply(fontFamily: fontFamily, fontFamilyFallback: fontFallback);
 
     return base.copyWith(
       textTheme: textTheme,

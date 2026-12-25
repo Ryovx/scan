@@ -29,6 +29,11 @@ Future<void> _loadFonts() async {
     }
     await loader.load();
   }
+  for (final cjk in const {'NotoJP': 'NotoSansJP-Subset', 'NotoSC': 'NotoSansSC-Subset'}.entries) {
+    final loader = FontLoader(cjk.key);
+    loader.addFont(rootBundle.load('assets/fonts/${cjk.value}.ttf'));
+    await loader.load();
+  }
   final icons = FontLoader('MaterialIcons');
   icons.addFont(rootBundle.load('fonts/MaterialIcons-Regular.otf'));
   await icons.load();
@@ -72,7 +77,7 @@ void main() {
     'text': PayloadParser.parse('Gate 4, floor 2, meeting room B', BarcodeFormat.qrCode),
   };
 
-  for (final locale in const [Locale('en'), Locale('ar')]) {
+  for (final locale in const [Locale('en'), Locale('ar'), Locale('ja'), Locale('zh')]) {
     for (final scale in const [1.0, 1.6]) {
       final suffix = '${locale.languageCode}_${scale == 1.0 ? 'normal' : 'large'}';
       for (final entry in payloads.entries) {

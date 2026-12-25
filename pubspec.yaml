@@ -37,6 +37,12 @@ flutter:
           weight: 500
         - asset: assets/fonts/IBMPlexSansArabic-SemiBold.ttf
           weight: 600
+    - family: NotoJP
+      fonts:
+        - asset: assets/fonts/NotoSansJP-Subset.ttf
+    - family: NotoSC
+      fonts:
+        - asset: assets/fonts/NotoSansSC-Subset.ttf
     - family: PlexMono
       fonts:
         - asset: assets/fonts/IBMPlexMono-Regular.ttf
