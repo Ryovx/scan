@@ -75,5 +75,6 @@ flutter {
 }
 
 dependencies {
+    implementation(project(":sdk"))
     testImplementation("junit:junit:4.13.2")
 }

@@ -60,6 +60,13 @@ jobs:
       - name: Build per-architecture APKs
         run: flutter build apk --release --split-per-abi
 
+      - name: Build the SDK
+        working-directory: android
+        run: ./gradlew :sdk:assembleRelease
+
+      - name: Name the SDK
+        run: cp build/sdk/outputs/aar/sdk-release.aar ryovx-scan-sdk-1.aar
+
       - name: Build bundle
         run: flutter build appbundle --release
 
@@ -80,6 +87,7 @@ jobs:
             build/app/outputs/flutter-apk/app-x86_64-release.apk
             build/app/outputs/flutter-apk/SHA256SUMS.txt
             build/app/outputs/bundle/release/app-release.aab
+            ryovx-scan-sdk-1.aar
 
       - name: Keep as artifact
         uses: actions/upload-artifact@v4
@@ -88,3 +96,4 @@ jobs:
           path: |
             build/app/outputs/flutter-apk/app-*.apk
             build/app/outputs/bundle/release/app-release.aab
+            ryovx-scan-sdk-1.aar
