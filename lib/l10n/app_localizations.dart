@@ -117,6 +117,60 @@ abstract class AppLocalizations {
   /// **'Point the camera at a code'**
   String get scanHint;
 
+  /// No description provided for @batchOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Batch mode'**
+  String get batchOn;
+
+  /// No description provided for @batchOff.
+  ///
+  /// In en, this message translates to:
+  /// **'Batch mode on'**
+  String get batchOff;
+
+  /// No description provided for @batchCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} scanned'**
+  String batchCount(int count);
+
+  /// No description provided for @batchDuplicate.
+  ///
+  /// In en, this message translates to:
+  /// **'Already in the batch'**
+  String get batchDuplicate;
+
+  /// No description provided for @batchTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Batch'**
+  String get batchTitle;
+
+  /// No description provided for @batchEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing scanned in this batch yet.'**
+  String get batchEmpty;
+
+  /// No description provided for @batchCopyAll.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy all'**
+  String get batchCopyAll;
+
+  /// No description provided for @batchShareAll.
+  ///
+  /// In en, this message translates to:
+  /// **'Share all'**
+  String get batchShareAll;
+
+  /// No description provided for @batchClear.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear the batch'**
+  String get batchClear;
+
   /// No description provided for @scanLowLight.
   ///
   /// In en, this message translates to:

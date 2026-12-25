@@ -3,6 +3,22 @@
   "appTitle": "Ryovx Scan",
   "appTagline": "Release Your Own Vision. eXcel.",
   "scanHint": "カメラをコードに向けてください",
+  "batchOn": "連続読み取り",
+  "batchOff": "連続読み取り中",
+  "batchCount": "{count} 件",
+  "batchDuplicate": "すでに追加済みです",
+  "batchTitle": "連続読み取り",
+  "batchEmpty": "このバッチにはまだ何もありません。",
+  "batchCopyAll": "すべてコピー",
+  "batchShareAll": "すべて共有",
+  "batchClear": "バッチを消去",
+  "@batchCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "scanLowLight": "暗いですか？フラッシュを点けてください。",
   "scanLowLightAction": "点ける",
   "scanTorchOn": "フラッシュを点ける",

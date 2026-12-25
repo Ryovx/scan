@@ -65,11 +65,22 @@ class ScannerControls extends StatelessWidget {
 }
 
 class ScannerTopBar extends StatelessWidget {
-  const ScannerTopBar({super.key, required this.onHistory, required this.onSettings, required this.onCreate});
+  const ScannerTopBar({
+    super.key,
+    required this.onHistory,
+    required this.onSettings,
+    required this.onCreate,
+    required this.onBatch,
+    required this.batchOn,
+    required this.batchCount,
+  });
 
   final VoidCallback onHistory;
   final VoidCallback onSettings;
   final VoidCallback onCreate;
+  final VoidCallback onBatch;
+  final bool batchOn;
+  final int batchCount;
 
   @override
   Widget build(BuildContext context) {
@@ -79,6 +90,20 @@ class ScannerTopBar extends StatelessWidget {
       child: Row(
         children: [
           _RoundButton(tooltip: l10n.generateTitle, icon: Icons.qr_code_2_rounded, onPressed: onCreate),
+          _RoundButton(
+            tooltip: batchOn ? l10n.batchOff : l10n.batchOn,
+            icon: Icons.layers_outlined,
+            onPressed: onBatch,
+            active: batchOn,
+          ),
+          if (batchCount > 0)
+            Padding(
+              padding: const EdgeInsetsDirectional.only(start: 8),
+              child: Text(
+                l10n.batchCount(batchCount),
+                style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w600),
+              ),
+            ),
           const Spacer(),
           _RoundButton(tooltip: l10n.historyTitle, icon: Icons.history_rounded, onPressed: onHistory),
           _RoundButton(tooltip: l10n.settingsTitle, icon: Icons.tune_rounded, onPressed: onSettings),

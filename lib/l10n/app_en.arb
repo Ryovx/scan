@@ -3,6 +3,22 @@
   "appTitle": "Ryovx Scan",
   "appTagline": "Release Your Own Vision. eXcel.",
   "scanHint": "Point the camera at a code",
+  "batchOn": "Batch mode",
+  "batchOff": "Batch mode on",
+  "batchCount": "{count} scanned",
+  "batchDuplicate": "Already in the batch",
+  "batchTitle": "Batch",
+  "batchEmpty": "Nothing scanned in this batch yet.",
+  "batchCopyAll": "Copy all",
+  "batchShareAll": "Share all",
+  "batchClear": "Clear the batch",
+  "@batchCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "scanLowLight": "Low light? Turn the flash on.",
   "scanLowLightAction": "Turn on",
   "scanTorchOn": "Turn the flash on",

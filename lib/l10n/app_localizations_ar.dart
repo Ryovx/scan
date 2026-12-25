@@ -19,6 +19,35 @@ class AppLocalizationsAr extends AppLocalizations {
   String get scanHint => 'وجّه الكاميرا نحو الرمز';
 
   @override
+  String get batchOn => 'وضع الدفعة';
+
+  @override
+  String get batchOff => 'وضع الدفعة مفعّل';
+
+  @override
+  String batchCount(int count) {
+    return '$count مقروء';
+  }
+
+  @override
+  String get batchDuplicate => 'موجود في الدفعة بالفعل';
+
+  @override
+  String get batchTitle => 'الدفعة';
+
+  @override
+  String get batchEmpty => 'لا شيء في هذه الدفعة بعد.';
+
+  @override
+  String get batchCopyAll => 'انسخ الكل';
+
+  @override
+  String get batchShareAll => 'شارك الكل';
+
+  @override
+  String get batchClear => 'أفرغ الدفعة';
+
+  @override
   String get scanLowLight => 'الإضاءة خفيفة؟ شغّل الفلاش.';
 
   @override

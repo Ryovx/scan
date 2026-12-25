@@ -12,6 +12,8 @@ import '../../core/barcode/parse/payload_parser.dart';
 import '../../l10n/app_localizations.dart';
 import '../generate/create_page.dart';
 import '../history/history_page.dart';
+import 'batch_page.dart';
+import 'batch_session.dart';
 import '../result/result_page.dart';
 import '../settings/settings_page.dart';
 import 'scanner_status.dart';
@@ -27,6 +29,9 @@ class ScannerPage extends StatefulWidget {
 }
 
 class _ScannerPageState extends State<ScannerPage> with WidgetsBindingObserver {
+  final BatchSession _batch = BatchSession();
+  bool _batchMode = false;
+
   static const List<BarcodeFormat> _formats = [
     BarcodeFormat.qrCode,
     BarcodeFormat.microQrCode,
@@ -160,6 +165,19 @@ class _ScannerPageState extends State<ScannerPage> with WidgetsBindingObserver {
   }
 
   Future<void> _openResult(String value, BarcodeFormat format) async {
+    if (_batchMode) {
+      final added = _batch.add(value, format);
+      final scope = AppScope.of(context);
+      await scope.history.add(value, format);
+      if (!mounted) return;
+      if (!added) {
+        ScaffoldMessenger.of(context)
+          ..hideCurrentSnackBar()
+          ..showSnackBar(SnackBar(content: Text(AppLocalizations.of(context).batchDuplicate), duration: const Duration(seconds: 2)));
+      }
+      _busy = false;
+      return;
+    }
     final scope = AppScope.of(context);
     final payload = PayloadParser.parse(value, format);
     await scope.history.add(value, format);
@@ -245,6 +263,13 @@ class _ScannerPageState extends State<ScannerPage> with WidgetsBindingObserver {
     _armLowLightHint();
   }
 
+  void _toggleBatch() {
+    setState(() => _batchMode = !_batchMode);
+    if (!_batchMode && !_batch.isEmpty) {
+      Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => BatchPage(session: _batch)));
+    }
+  }
+
   Future<void> _openSettings() async {
     _lowLightTimer?.cancel();
     await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const SettingsPage()));
@@ -282,7 +307,14 @@ class _ScannerPageState extends State<ScannerPage> with WidgetsBindingObserver {
             SafeArea(
               child: Column(
                 children: [
-                  ScannerTopBar(onHistory: _openHistory, onSettings: _openSettings, onCreate: _openGenerate),
+                  ScannerTopBar(
+                    onHistory: _openHistory,
+                    onSettings: _openSettings,
+                    onCreate: _openGenerate,
+                    onBatch: _toggleBatch,
+                    batchOn: _batchMode,
+                    batchCount: _batch.count,
+                  ),
                   const Spacer(),
                   ValueListenableBuilder<bool>(
                     valueListenable: _lowLight,

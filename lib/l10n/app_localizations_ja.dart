@@ -19,6 +19,35 @@ class AppLocalizationsJa extends AppLocalizations {
   String get scanHint => 'カメラをコードに向けてください';
 
   @override
+  String get batchOn => '連続読み取り';
+
+  @override
+  String get batchOff => '連続読み取り中';
+
+  @override
+  String batchCount(int count) {
+    return '$count 件';
+  }
+
+  @override
+  String get batchDuplicate => 'すでに追加済みです';
+
+  @override
+  String get batchTitle => '連続読み取り';
+
+  @override
+  String get batchEmpty => 'このバッチにはまだ何もありません。';
+
+  @override
+  String get batchCopyAll => 'すべてコピー';
+
+  @override
+  String get batchShareAll => 'すべて共有';
+
+  @override
+  String get batchClear => 'バッチを消去';
+
+  @override
   String get scanLowLight => '暗いですか？フラッシュを点けてください。';
 
   @override

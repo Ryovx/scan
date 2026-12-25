@@ -3,6 +3,22 @@
   "appTitle": "Ryovx Scan",
   "appTagline": "Release Your Own Vision. eXcel.",
   "scanHint": "وجّه الكاميرا نحو الرمز",
+  "batchOn": "وضع الدفعة",
+  "batchOff": "وضع الدفعة مفعّل",
+  "batchCount": "{count} مقروء",
+  "batchDuplicate": "موجود في الدفعة بالفعل",
+  "batchTitle": "الدفعة",
+  "batchEmpty": "لا شيء في هذه الدفعة بعد.",
+  "batchCopyAll": "انسخ الكل",
+  "batchShareAll": "شارك الكل",
+  "batchClear": "أفرغ الدفعة",
+  "@batchCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "scanLowLight": "الإضاءة خفيفة؟ شغّل الفلاش.",
   "scanLowLightAction": "تشغيل",
   "scanTorchOn": "تشغيل الفلاش",

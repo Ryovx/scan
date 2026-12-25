@@ -19,6 +19,35 @@ class AppLocalizationsZh extends AppLocalizations {
   String get scanHint => '将摄像头对准二维码或条形码';
 
   @override
+  String get batchOn => '批量扫描';
+
+  @override
+  String get batchOff => '批量模式已开';
+
+  @override
+  String batchCount(int count) {
+    return '已扫描 $count 个';
+  }
+
+  @override
+  String get batchDuplicate => '已在批量中';
+
+  @override
+  String get batchTitle => '批量';
+
+  @override
+  String get batchEmpty => '这一批还没有内容。';
+
+  @override
+  String get batchCopyAll => '全部复制';
+
+  @override
+  String get batchShareAll => '全部分享';
+
+  @override
+  String get batchClear => '清空批量';
+
+  @override
   String get scanLowLight => '光线不足？请打开闪光灯。';
 
   @override

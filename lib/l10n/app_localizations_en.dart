@@ -19,6 +19,35 @@ class AppLocalizationsEn extends AppLocalizations {
   String get scanHint => 'Point the camera at a code';
 
   @override
+  String get batchOn => 'Batch mode';
+
+  @override
+  String get batchOff => 'Batch mode on';
+
+  @override
+  String batchCount(int count) {
+    return '$count scanned';
+  }
+
+  @override
+  String get batchDuplicate => 'Already in the batch';
+
+  @override
+  String get batchTitle => 'Batch';
+
+  @override
+  String get batchEmpty => 'Nothing scanned in this batch yet.';
+
+  @override
+  String get batchCopyAll => 'Copy all';
+
+  @override
+  String get batchShareAll => 'Share all';
+
+  @override
+  String get batchClear => 'Clear the batch';
+
+  @override
   String get scanLowLight => 'Low light? Turn the flash on.';
 
   @override
