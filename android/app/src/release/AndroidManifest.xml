@@ -1,0 +1,11 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!--
+      The release build must not be able to reach the network. Flutter adds
+      INTERNET to debug and profile builds for the hot-reload socket; a plugin
+      could add it here too. Both are removed, so the shipped manifest is the
+      permission list the README states.
+    -->
+    <uses-permission android:name="android.permission.INTERNET" tools:node="remove" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" tools:node="remove" />
+</manifest>
