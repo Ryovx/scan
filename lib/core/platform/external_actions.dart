@@ -15,6 +15,7 @@ abstract final class ExternalActions {
     try {
       await SharePlus.instance.share(ShareParams(text: text));
     } on PlatformException {
+      return;
     }
   }
 

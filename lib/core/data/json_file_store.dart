@@ -28,6 +28,7 @@ final class JsonFileStore {
       await temporary.writeAsString(jsonEncode(data), flush: true);
       await temporary.rename(file.path);
     } on Exception {
+      return;
     }
   }
 
