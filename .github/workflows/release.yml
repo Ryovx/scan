@@ -47,6 +47,10 @@ jobs:
       - name: Analyze
         run: flutter analyze --no-fatal-infos
 
+      - name: Test the service contract
+        working-directory: android
+        run: ./gradlew :app:testDebugUnitTest
+
       - name: Test
         run: flutter test --exclude-tags golden
 

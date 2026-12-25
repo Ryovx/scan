@@ -46,16 +46,16 @@ class ScanApiService : Service() {
 
         override fun scan(options: Bundle): ScanResult {
             val requestId = UUID.randomUUID().toString()
-            if (ContextCompat.checkSelfPermission(this@ScanApiService, Manifest.permission.CAMERA) !=
+            val granted = ContextCompat.checkSelfPermission(this@ScanApiService, Manifest.permission.CAMERA) ==
                 PackageManager.PERMISSION_GRANTED
-            ) {
-                return ScanResult.failure(ScanResult.PERMISSION_DENIED, "the camera permission is not granted", requestId)
-            }
-            if (!packageManager.hasSystemFeature(PackageManager.FEATURE_CAMERA_ANY)) {
-                return ScanResult.failure(ScanResult.NO_CAMERA, "this device has no camera", requestId)
+            val hasCamera = packageManager.hasSystemFeature(PackageManager.FEATURE_CAMERA_ANY)
+            val busy = scanning.get()
+            val verdict = ScanGate.check(granted, hasCamera, busy, false)
+            if (verdict != ScanResult.OK) {
+                return ScanResult.failure(verdict, describe(verdict), requestId)
             }
             if (!scanning.compareAndSet(false, true)) {
-                return ScanResult.failure(ScanResult.BUSY, "another scan is already open", requestId)
+                return ScanResult.failure(ScanResult.BUSY, describe(ScanResult.BUSY), requestId)
             }
             val pending = ScanRelay.begin(requestId)
                 ?: run {
@@ -88,6 +88,16 @@ class ScanApiService : Service() {
         bridge?.shutdown()
         bridge = null
         super.onDestroy()
+    }
+
+    private fun describe(status: Int): String = when (status) {
+        ScanResult.PERMISSION_DENIED -> "the camera permission is not granted"
+        ScanResult.NO_CAMERA -> "this device has no camera"
+        ScanResult.BUSY -> "another scan is already open"
+        ScanResult.CANCELLED -> "the scan was cancelled"
+        ScanResult.TIMEOUT -> "the scanner did not answer in time"
+        ScanResult.NOT_RECOGNISED -> "no code was found"
+        else -> "the request could not be read"
     }
 
     private fun bridge(): ApiBridge = bridge ?: ApiBridge(this).also { bridge = it }

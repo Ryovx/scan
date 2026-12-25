@@ -68,6 +68,42 @@ Flutter adds `INTERNET` to **debug and profile** builds, because the hot reload 
 
 Every symbology the app offers is generated and then decoded back by an independent ZXing implementation in the test suite (`test/generate/roundtrip_test.dart`). A type that cannot be read back is not offered: UPC-E and Codabar are absent for exactly that reason, not because the encoder lacks them.
 
+## Other apps can call it
+
+Ryovx Scan is also a service. Two ways in, because the two callers are different:
+
+| Entry point | Pattern | Who it is for |
+| --- | --- | --- |
+| Bound service, AIDL | Shizuku and Play Services shape: bind, check `apiVersion()`, call, unbind | An app that holds a connection and may call more than once: a till, a warehouse tool, a notes app that keeps a scanner open |
+| Intents | ZXing shape: start an activity, read the result in `onActivityResult` | An app that wants one scan or one code and cannot hold a binder |
+
+The service is `com.ryovx.scan.api.ScanApiService`, action `com.ryovx.scan.api.IScanService`, guarded by the permission `com.ryovx.scan.permission.API` that a caller declares in its own manifest. The intents are `com.ryovx.scan.action.SCAN` and `com.ryovx.scan.action.ENCODE`.
+
+### What Scan asks for, and what it defines
+
+Scan asks the user for the camera and nothing else. It defines one permission, `com.ryovx.scan.permission.API`, which is not a permission the user is ever shown: it exists so that another app has to declare that it is a caller. `aapt2 dump permissions` on the release APK shows the camera, that defined permission, and the AndroidX marker the framework adds for its own receivers.
+
+### The contract
+
+`apiVersion()` returns 1. Every call answers with a status code and never throws across the binder:
+
+| Code | Name | When |
+| --- | --- | --- |
+| 0 | `OK` | the call did what was asked |
+| 1 | `NOT_RECOGNISED` | the image held no code Scan can read |
+| 2 | `PERMISSION_DENIED` | the camera permission is not granted, so a scan cannot open |
+| 3 | `NO_CAMERA` | the device has no camera |
+| 4 | `CANCELLED` | the user closed the scanner, or the caller cancelled the request |
+| 5 | `BUSY` | another scan is already open; a second caller is turned away rather than queued |
+| 6 | `BAD_REQUEST` | empty content, bytes that are not an image, an unknown type |
+| 7 | `TIMEOUT` | the engine did not answer in time |
+
+A caller that dies mid-scan gets nothing back, because there is no one to answer; the scanner closes, the pending request is cleared, and the next caller finds the service free.
+
+### Versioning
+
+`apiVersion()` is the only compatibility promise. A field added to a request or a result is not a new version; a removed field, a changed meaning, or a new status code is, and the number goes up. A caller that needs a newer API than the one installed gets a number lower than it expects and should say so rather than guess.
+
 ## Privacy
 
 The app reads codes and stores them locally. Nothing is transmitted, because the app has no way to transmit anything. There is no server, no SDK that phones home, and no identifier of any kind. The full statement is inside the app, under Settings, Privacy.
