@@ -5,7 +5,6 @@ import 'dart:ui' show Color;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:image/image.dart' as img;
 import 'package:ryovx_scan/api/api_result.dart';
-import 'package:ryovx_scan/api/code_writer.dart';
 import 'package:ryovx_scan/api/scan_api.dart';
 import 'package:ryovx_scan/features/generate/generate_type.dart';
 import 'package:ryovx_scan/features/generate/qr/qr_style.dart';

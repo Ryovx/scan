@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
 
+import '../../api/external_session.dart';
 import '../../app/scope.dart';
 import '../../app/theme/app_theme.dart';
 import '../../core/barcode/parse/payload_parser.dart';
@@ -162,6 +163,10 @@ class _ScannerPageState extends State<ScannerPage> with WidgetsBindingObserver {
     final scope = AppScope.of(context);
     final payload = PayloadParser.parse(value, format);
     await scope.history.add(value, format);
+    if (ExternalSession.scanning.value) {
+      await ExternalSession.complete(value, format.name);
+      return;
+    }
     if (!mounted) return;
     await Navigator.of(context).push(ResultPage.route(payload));
     if (!mounted) return;
