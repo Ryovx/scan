@@ -22,6 +22,7 @@ It is built for the everyday case: a code on a poster, a router, a parcel, a bus
 
 - Creates codes as well as reading them: QR, Data Matrix, Aztec, PDF417, Code 128, Code 39, Code 93, EAN-13, EAN-8, UPC-A, ITF-14 and ITF. The code is drawn on the phone and leaves it only through the system share sheet.
 - Keeps a history of what was scanned, on the device, which you can delete from Settings or by swiping an entry away.
+- Speaks English, Arabic, Japanese and Chinese, with full right-to-left layout, and lets you pick the language in Settings instead of following the phone. Appearance is light, dark or the system's.
 
 ## What it does not do
 
@@ -72,7 +73,7 @@ The app reads codes and stores them locally. Nothing is transmitted, because the
 
 ## Supported Android versions
 
-Android 7.0 (API 24) and newer, on phones with a camera. The interface is in English and Arabic, with full right-to-left layout, and follows the system language and text size.
+Android 7.0 (API 24) and newer, on phones with a camera. The interface follows the system text size, and the system language unless you choose one of the four in Settings.
 
 ## Building
 
@@ -103,7 +104,7 @@ lib/
   core/data/      the on-device stores
   core/format/    labels for symbologies and times
   core/platform/  the bridge to Android
-  features/       scan, result, history, settings, about
+  features/       scan, result, generate, history, settings, legal, about
 ```
 
 The payload parsers are pure functions over strings, so every symbol type can be tested without a camera.
@@ -111,6 +112,14 @@ The payload parsers are pure functions over strings, so every symbol type can be
 ## Fonts
 
 IBM Plex Sans Arabic and IBM Plex Mono, bundled under the SIL Open Font License (`assets/fonts/OFL.txt`). Bundling them means Arabic shaping does not depend on the device's fonts.
+
+Japanese and Chinese use Noto Sans subsets cut to the characters the app actually carries, so the download stays small without leaving a missing glyph behind. `tool/build_font_subsets.py` rebuilds them from the strings and the licence text, and takes the full fonts as arguments:
+
+```sh
+python3 tool/build_font_subsets.py --ja-source /path/NotoSansJP.ttf --sc-source /path/NotoSansSC.ttf
+```
+
+Run it whenever a new string is added, or the new character will render as an empty box.
 
 ## Licence
 

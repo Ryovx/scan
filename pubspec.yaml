@@ -1,7 +1,7 @@
 name: ryovx_scan
 description: "Ryovx Scan reads QR and barcode symbols with the camera and keeps every result on the device. No ads, no accounts, no network access."
 publish_to: "none"
-version: 1.2.1+5
+version: 2.0.0+6
 
 environment:
   sdk: ^3.14.0
