@@ -1,0 +1,228 @@
+{
+  "@@locale": "hi",
+  "appTitle": "Ryovx Scan",
+  "appTagline": "Release Your Own Vision. eXcel.",
+  "scanHint": "कैमरा किसी कोड पर रखें",
+  "resultAnnounce": "स्कैन हुआ: {text}",
+  "@resultAnnounce": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "batchOn": "बैच मोड",
+  "batchOff": "बैच मोड चालू",
+  "batchCount": "{count} स्कैन हुए",
+  "@batchCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "batchDuplicate": "पहले से बैच में है",
+  "batchTitle": "बैच",
+  "batchEmpty": "इस बैच में अभी कुछ स्कैन नहीं हुआ।",
+  "batchCopyAll": "सब कॉपी करें",
+  "batchShareAll": "सब शेयर करें",
+  "batchClear": "बैच खाली करें",
+  "scanLowLight": "रोशनी कम है? फ़्लैश चालू करें।",
+  "scanLowLightAction": "चालू करें",
+  "scanTorchOn": "फ़्लैश चालू करें",
+  "scanTorchOff": "फ़्लैश बंद करें",
+  "scanSwitchCamera": "कैमरा बदलें",
+  "scanFromImage": "किसी तस्वीर से स्कैन करें",
+  "scanImageNoCode": "उस तस्वीर में कोई कोड नहीं मिला।",
+  "scanImageFailed": "वह तस्वीर खुल नहीं सकी।",
+  "cameraDeniedTitle": "कैमरे की अनुमति बंद है",
+  "cameraDeniedBody": "कोड पढ़ने के लिए Ryovx Scan को कैमरा चाहिए। यह जो देखता है उसे कभी रिकॉर्ड या अपलोड नहीं करता।",
+  "cameraDeniedAction": "सेटिंग्स खोलें",
+  "cameraFailedTitle": "कैमरा शुरू नहीं हुआ",
+  "cameraFailedBody": "कैमरा इस्तेमाल करने वाला कोई दूसरा ऐप बंद करें, फिर दोबारा कोशिश करें।",
+  "retry": "दोबारा कोशिश करें",
+  "typeLink": "लिंक",
+  "typeWifi": "वाई-फ़ाई नेटवर्क",
+  "typeContact": "संपर्क",
+  "typeEmail": "ईमेल पता",
+  "typePhone": "फ़ोन नंबर",
+  "typeSms": "टेक्स्ट संदेश",
+  "typeLocation": "जगह",
+  "typeProduct": "प्रोडक्ट कोड",
+  "typeText": "टेक्स्ट",
+  "actionCopy": "कॉपी",
+  "actionCopied": "कॉपी हो गया",
+  "actionShare": "शेयर",
+  "actionShareCode": "कोड को तस्वीर के रूप में शेयर करें",
+  "actionOpen": "खोलें",
+  "actionCancel": "रद्द करें",
+  "actionDelete": "हटाएँ",
+  "actionCall": "कॉल करें",
+  "actionSendMessage": "संदेश भेजें",
+  "actionSendEmail": "ईमेल भेजें",
+  "actionOpenMaps": "मैप में खोलें",
+  "actionOpenLink": "लिंक खोलें",
+  "linkConfirmTitle": "यह लिंक खोलें?",
+  "linkConfirmBody": "आप यह पता ब्राउज़र में खोलने के लिए Ryovx Scan से बाहर जा रहे हैं।",
+  "linkInsecure": "यह पता एन्क्रिप्ट नहीं है। इस पर भेजी गई हर चीज़ रास्ते में पढ़ी जा सकती है।",
+  "wifiNetwork": "नेटवर्क",
+  "wifiPassword": "पासवर्ड",
+  "wifiSecurity": "सुरक्षा",
+  "wifiHidden": "छिपा हुआ नेटवर्क",
+  "wifiOpenNetwork": "खुला, कोई पासवर्ड नहीं",
+  "wifiShowPassword": "पासवर्ड दिखाएँ",
+  "wifiHidePassword": "पासवर्ड छिपाएँ",
+  "wifiOpenSettings": "वाई-फ़ाई सेटिंग्स खोलें",
+  "contactOrganization": "संस्था",
+  "contactJobTitle": "पद",
+  "contactPhone": "फ़ोन",
+  "contactEmail": "ईमेल",
+  "contactWebsite": "वेबसाइट",
+  "contactNote": "नोट",
+  "contactShare": "संपर्क शेयर करें",
+  "productNumber": "नंबर",
+  "productNoLookup": "Ryovx Scan के पास नेटवर्क की पहुँच नहीं है, इसलिए यह प्रोडक्ट नहीं खोजता।",
+  "textContent": "स्कैन किया गया टेक्स्ट",
+  "historyTitle": "इतिहास",
+  "historyEmptyTitle": "अभी कोई स्कैन नहीं",
+  "historyEmptyBody": "आपके स्कैन यहीं, सिर्फ़ इसी फ़ोन पर सहेजे जाते हैं।",
+  "historyClear": "इतिहास साफ़ करें",
+  "historyClearTitle": "हर सहेजा स्कैन हटाएँ?",
+  "historyClearBody": "इसे वापस नहीं किया जा सकता।",
+  "historyDeleted": "हट गया",
+  "historySearch": "खोजें",
+  "historySearchHint": "इतिहास में खोजें",
+  "historyFilterAll": "सब",
+  "historyExport": "एक्सपोर्ट",
+  "historyExportCsv": "CSV के रूप में एक्सपोर्ट करें",
+  "historyExportJson": "JSON के रूप में एक्सपोर्ट करें",
+  "historySelected": "{count} चुने गए",
+  "@historySelected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "historyDeleteSelected": "चुने हुए स्कैन हटाएँ",
+  "historyNoMatch": "उस खोज से कुछ नहीं मिला।",
+  "timeJustNow": "अभी",
+  "timeToday": "आज, {time}",
+  "@timeToday": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "timeYesterday": "कल, {time}",
+  "@timeYesterday": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTitle": "सेटिंग्स",
+  "settingsScanning": "स्कैनिंग",
+  "settingsHaptics": "स्कैन पर कंपन",
+  "settingsAutoTorch": "कम रोशनी में फ़्लैश सुझाएँ",
+  "settingsHistory": "इतिहास",
+  "settingsPrivacy": "गोपनीयता",
+  "settingsAppearance": "रूप",
+  "settingsAppearanceSystem": "सिस्टम",
+  "settingsAppearanceLight": "हल्का",
+  "settingsAppearanceDark": "गहरा",
+  "settingsLanguage": "भाषा",
+  "settingsLanguageSystem": "सिस्टम की भाषा",
+  "settingsLegal": "कानूनी",
+  "privacyTitle": "गोपनीयता",
+  "eulaTitle": "अंतिम उपयोगकर्ता लाइसेंस अनुबंध",
+  "consentTitle": "शुरू करने से पहले",
+  "consentBody": "Ryovx Scan कैमरे से कोड पढ़ता है और सब कुछ इसी फ़ोन पर रखता है। लाइसेंस की शर्तें पढ़ें, फिर आगे बढ़ने के लिए उन्हें स्वीकार करें।",
+  "consentReadDone": "लाइसेंस पढ़ लिया",
+  "consentAgree": "मैंने अंतिम उपयोगकर्ता लाइसेंस अनुबंध पढ़ लिया है और स्वीकार करता हूँ",
+  "consentContinue": "आगे बढ़ें",
+  "consentHint": "आगे बढ़ने के लिए लाइसेंस के अंत तक स्क्रॉल करें।",
+  "privacyIntro": "Ryovx Scan आपके फ़ोन के कैमरे से कोड पढ़ता है। जो पढ़ा जाता है वह आपके फ़ोन पर ही रहता है।",
+  "privacyPermission": "यह सिर्फ़ एक अनुमति माँगता है: कैमरा। इसके अलावा कोई नहीं।",
+  "privacyNetwork": "इसके पास नेटवर्क की अनुमति बिल्कुल नहीं है, इसलिए यह कुछ भी कहीं नहीं भेज सकता। आप इसे Android सेटिंग्स में खुद देख सकते हैं, जहाँ ऐप किसी नेटवर्क की पहुँच नहीं दिखाता।",
+  "privacyCamera": "कैमरे की फ़ीड सिर्फ़ कोड खोजने के लिए इस्तेमाल होती है और कभी रिकॉर्ड या सहेजी नहीं जाती।",
+  "privacyData": "न विज्ञापन। न एनालिटिक्स। न खाता। न ट्रैकिंग।",
+  "privacyHistory": "स्कैन का इतिहास इसी डिवाइस पर रहता है, कहीं और नहीं। आप इसे सेटिंग्स से हटा सकते हैं।",
+  "aboutTitle": "परिचय",
+  "aboutVersion": "संस्करण",
+  "aboutLicence": "लाइसेंस",
+  "aboutLicenceValue": "GNU General Public License v3.0",
+  "aboutBody": "Ryovx Scan, Ryovx बनाता है। यह एक काम करता है: कोड पढ़ना, तेज़ और निजी तौर पर।",
+  "formatQr": "QR कोड",
+  "formatCode": "कोड",
+  "actionFailed": "इस फ़ोन पर कोई चीज़ इसे नहीं खोल सकती।",
+  "linkAddress": "पता",
+  "wifiCopyPassword": "पासवर्ड कॉपी करें",
+  "generateTitle": "कोड बनाएँ",
+  "generateContent": "सामग्री",
+  "generateShare": "तस्वीर शेयर करें",
+  "generateInvalid": "यह सामग्री इस फ़ॉर्मैट में एन्कोड नहीं हो सकती।",
+  "generateNote": "कोड फ़ोन पर ही बनाया जाता है। कहीं कुछ नहीं भेजा जाता, और तस्वीर सिस्टम के शेयर शीट से शेयर होती है, इसलिए यह सिर्फ़ वहीं जाती है जहाँ आप भेजते हैं।",
+  "generateLatinOnly": "यह फ़ॉर्मैट सिर्फ़ लैटिन अक्षर ले सकता है। QR हर भाषा ले सकता है।",
+  "createQr": "QR कोड",
+  "createBarcode": "बारकोड",
+  "qrKind": "सामग्री",
+  "qrLink": "लिंक",
+  "qrText": "टेक्स्ट",
+  "qrWifi": "वाई-फ़ाई नेटवर्क",
+  "qrWifiOpen": "खुला",
+  "qrContact": "संपर्क",
+  "qrEmail": "ईमेल",
+  "qrPhone": "फ़ोन नंबर",
+  "qrSms": "टेक्स्ट संदेश",
+  "qrWhatsapp": "व्हाट्सऐप संदेश",
+  "qrLocation": "जगह",
+  "qrEvent": "कैलेंडर इवेंट",
+  "qrOtp": "एक बार का पासवर्ड",
+  "qrCrypto": "बिटकॉइन पता",
+  "qrStyle": "शैली",
+  "qrStylePlain": "सफ़ेद पर सादा काला",
+  "qrStyleCustom": "अपना",
+  "qrStyleShape": "मॉड्यूल का आकार",
+  "qrStyleSquare": "चौकोर",
+  "qrStyleRounded": "गोल",
+  "qrStyleDots": "बिंदु",
+  "qrStyleDiamond": "हीरे",
+  "qrStyleColour": "रंग",
+  "qrStyleGradient": "ग्रेडिएंट",
+  "qrStyleLogoChoose": "लोगो चुनें",
+  "qrStyleLogoChange": "लोगो बदलें",
+  "qrStyleLogoRemove": "लोगो हटाएँ",
+  "qrStyleNote": "सफ़ेद पर काला हर फ़ोन पर पढ़ा जाता है। लोगो या ग्रेडिएंट कोड को बेहतर दिखाता है और काउंटर पर रीडर रोक सकता है, इसलिए इन्हें उन स्क्रीन और प्रिंट के लिए रखें जो आपके काबू में हों।",
+  "fieldFirstName": "पहला नाम",
+  "fieldLastName": "अंतिम नाम",
+  "fieldSubject": "विषय",
+  "fieldMessage": "संदेश",
+  "fieldLatitude": "अक्षांश",
+  "fieldLongitude": "देशांतर",
+  "fieldLabel": "लेबल",
+  "fieldTitle": "शीर्षक",
+  "fieldPlace": "जगह",
+  "fieldIssuer": "जारीकर्ता",
+  "fieldAccount": "खाता",
+  "fieldSecret": "गुप्त कुंजी",
+  "fieldAmount": "रकम",
+  "fieldDurationMinutes": "{minutes} मिनट",
+  "@fieldDurationMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "eulaVersion": "संस्करण {version}",
+  "@eulaVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  }
+}

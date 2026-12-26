@@ -38,6 +38,11 @@ Future<void> _loadFonts() async {
     latin.addFont(rootBundle.load('assets/fonts/IBMPlexSansLatin-$weight.ttf'));
   }
   await latin.load();
+  final deva = FontLoader('NotoDeva');
+  for (final weight in const ['Regular', 'Medium', 'SemiBold']) {
+    deva.addFont(rootBundle.load('assets/fonts/NotoSansDevanagari-$weight.ttf'));
+  }
+  await deva.load();
   for (final cjk in const {'NotoJP': 'NotoSansJP-Subset', 'NotoSC': 'NotoSansSC-Subset'}.entries) {
     final loader = FontLoader(cjk.key);
     loader.addFont(rootBundle.load('assets/fonts/${cjk.value}.ttf'));
@@ -86,7 +91,7 @@ void main() {
     'text': PayloadParser.parse('Gate 4, floor 2, meeting room B', BarcodeFormat.qrCode),
   };
 
-  for (final locale in const [Locale('en'), Locale('ar'), Locale('fr'), Locale('ja'), Locale('tr'), Locale('ur'), Locale('zh')]) {
+  for (final locale in const [Locale('en'), Locale('ar'), Locale('fr'), Locale('hi'), Locale('ja'), Locale('tr'), Locale('ur'), Locale('zh')]) {
     for (final scale in const [1.0, 1.6]) {
       final suffix = '${locale.languageCode}_${scale == 1.0 ? 'normal' : 'large'}';
       for (final entry in payloads.entries) {

@@ -7,7 +7,7 @@ export 'colours.dart';
 abstract final class AppTheme {
   static const String fontFamily = 'PlexArabic';
   static const String monoFamily = 'PlexMono';
-  static const List<String> fontFallback = ['PlexLatin', 'NotoJP', 'NotoSC'];
+  static const List<String> fontFallback = ['PlexLatin', 'NotoDeva', 'NotoJP', 'NotoSC'];
 
   static ThemeData get light => _build(Brightness.light);
 
