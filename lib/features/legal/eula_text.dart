@@ -284,6 +284,98 @@ const Map<String, List<EulaSection>> _eulaSections = {
       'ये शर्तें अरब गणराज्य मिस्र के कानून के अधीन हैं। सवाल github.com/Ryovx/scan/issues पर भेजे जा सकते हैं।',
     ),
   ],
+  'tl': [
+    EulaSection(
+      '1. Ang kasunduang ito',
+      'Ang Kasunduan sa Lisensya ng End User na ito ay nasa pagitan mo at ng Ryovx para sa app na Ryovx Scan. Kapag ini-install o ginamit mo ang app, tinatanggap mo ito. Kung hindi mo ito tinatanggap, huwag gamitin ang app.',
+    ),
+    EulaSection(
+      '2. Ang lisensyang ibinibigay sa iyo',
+      'Binibigyan ka ng Ryovx ng personal, hindi eksklusibo, at hindi naililipat na lisensya para gamitin ang Ryovx Scan sa mga device na pag-aari mo o kontrolado mo, nang walang bayad. Nailalathala ang app sa ilalim ng GNU General Public License v3.0, at ang lisensyang iyon ang namamahala sa source code nito.',
+    ),
+    EulaSection(
+      '3. Ang ginagawa ng app',
+      'Nagbabasa ang Ryovx Scan ng QR code at barcode gamit ang camera at gumuguhit ng code na hinihiling mong gawin. Wala itong pahintulot sa network, walang account at walang analytics. Nananatili sa device mo ang lahat ng nababasa o nagagawa nito.',
+    ),
+    EulaSection(
+      '4. Galing sa ibang tao ang mga code',
+      'Ang gumawa ng code ang nagsulat nito. Ipinapakita sa iyo ng Ryovx Scan ang nilalaman ng code, pero hindi nito sinisiguro na ligtas o totoo ang isang link, Wi-Fi network, address ng bayad o anumang nilalaman. Desisyon mo ang pagbukas ng link, pagsali sa network o pagbabayad sa isang address.',
+    ),
+    EulaSection(
+      '5. Mga code na ginawa mo',
+      'Ikaw ang may pananagutan sa ini-encode mo. Huwag gamitin ang app para gumawa ng code na labag sa batas o nakapanlilinlang, o nagpapanggap na ibang tao.',
+    ),
+    EulaSection(
+      '6. Ang privacy mo',
+      'Wala itong kinokolekta tungkol sa iyo at wala itong ipinapadala kahit saan. Naka-save sa device na ito ang kasaysayan ng scan at mabubura ito sa Settings anumang oras.',
+    ),
+    EulaSection(
+      '7. Walang warranty',
+      'Ibinibigay ang Ryovx Scan kung ano ito, nang walang anumang warranty. Hindi nangangako ang Ryovx na mababasa ang bawat code, na mag-scan sa bawat device ang code na ginawa nito, o na ligtas ang nilalamang nabasa mula sa isang code.',
+    ),
+    EulaSection(
+      '8. Hangganan ng pananagutan',
+      "Hangga't pinapayagan ng batas, hindi mananagot ang Ryovx sa anumang pagkawala o pinsalang dulot ng paggamit mo ng app o ng nilalamang nabasa o nagawa mo. Walang bahagi dito ang naglilimita sa mga karapatan mo sa ilalim ng batas ng mamimili sa lugar mo.",
+    ),
+    EulaSection(
+      '9. Pagbabago ng mga tuntunin',
+      'Maaaring magbago ang mga tuntuning ito sa isang bagong release. Kapag nagbago, ipapakita ng app ang mga bagong tuntunin at hihilingin ang pagtanggap bago magpatuloy.',
+    ),
+    EulaSection(
+      '10. Pagtatapos ng lisensya',
+      'Maaari mong tapusin ito anumang oras sa pag-uninstall ng app. Natatapos din ito kapag nilabag mo ang mga tuntuning ito.',
+    ),
+    EulaSection(
+      '11. Batas na gagamitin at pakikipag-ugnayan',
+      'Ang mga tuntuning ito ay nasa ilalim ng batas ng Arab Republic of Egypt. Maaaring ipadala ang mga tanong sa github.com/Ryovx/scan/issues.',
+    ),
+  ],
+  'id': [
+    EulaSection(
+      '1. Perjanjian ini',
+      'Perjanjian Lisensi Pengguna Akhir ini adalah antara Anda dan Ryovx untuk aplikasi Ryovx Scan. Memasang atau memakai aplikasi berarti Anda menerimanya. Jika tidak menerimanya, jangan pakai aplikasi ini.',
+    ),
+    EulaSection(
+      '2. Lisensi yang Anda dapat',
+      'Ryovx memberi Anda lisensi pribadi, non-eksklusif, dan tidak dapat dialihkan untuk memakai Ryovx Scan di perangkat yang Anda miliki atau kendalikan, tanpa biaya. Aplikasi ini diterbitkan di bawah GNU General Public License v3.0, dan lisensi itu mengatur kode sumbernya.',
+    ),
+    EulaSection(
+      '3. Apa yang dilakukan aplikasi',
+      'Ryovx Scan membaca kode QR dan barcode dengan kamera serta menggambar kode yang Anda minta. Aplikasi ini tidak punya izin jaringan, akun, atau analitik. Semua yang dibaca atau dibuatnya tetap di perangkat Anda.',
+    ),
+    EulaSection(
+      '4. Kode datang dari orang lain',
+      'Kode ditulis oleh yang membuatnya. Ryovx Scan menunjukkan isi kode, tetapi tidak memeriksa bahwa tautan, jaringan Wi-Fi, alamat pembayaran, atau isi lain aman atau benar. Membuka tautan, bergabung ke jaringan, atau membayar ke sebuah alamat adalah keputusan Anda.',
+    ),
+    EulaSection(
+      '5. Kode yang Anda buat',
+      'Anda bertanggung jawab atas apa yang Anda kodekan. Jangan memakai aplikasi untuk membuat kode yang melanggar hukum atau menyesatkan, atau yang menyamar sebagai orang lain.',
+    ),
+    EulaSection(
+      '6. Privasi Anda',
+      'Aplikasi tidak mengumpulkan apa pun tentang Anda dan tidak mengirim apa pun ke mana pun. Riwayat pindaian disimpan di perangkat ini dan bisa dihapus dari Pengaturan kapan saja.',
+    ),
+    EulaSection(
+      '7. Tanpa jaminan',
+      'Ryovx Scan disediakan apa adanya, tanpa jaminan apa pun. Ryovx tidak menjanjikan setiap kode akan terbaca, kode yang dibuatnya akan terpindai di setiap perangkat, atau isi yang dibaca dari sebuah kode aman.',
+    ),
+    EulaSection(
+      '8. Batas tanggung jawab',
+      'Sejauh diizinkan hukum, Ryovx tidak bertanggung jawab atas kerugian yang timbul dari pemakaian aplikasi ini atau dari isi yang Anda baca atau buat. Tidak ada bagian di sini yang membatasi hak Anda berdasarkan hukum perlindungan konsumen di tempat Anda.',
+    ),
+    EulaSection(
+      '9. Perubahan ketentuan',
+      'Ketentuan ini bisa berubah pada rilis baru. Saat berubah, aplikasi menampilkan ketentuan baru dan meminta Anda menerimanya sebelum melanjutkan.',
+    ),
+    EulaSection(
+      '10. Berakhirnya lisensi',
+      'Anda bisa mengakhirinya kapan saja dengan menghapus pasang aplikasi ini. Lisensi juga berakhir jika Anda melanggar ketentuan ini.',
+    ),
+    EulaSection(
+      '11. Hukum yang berlaku dan kontak',
+      'Ketentuan ini diatur oleh hukum Republik Arab Mesir. Pertanyaan bisa dikirim ke github.com/Ryovx/scan/issues.',
+    ),
+  ],
   'ja': [
     EulaSection(
       '1. 本契約について',

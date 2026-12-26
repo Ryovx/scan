@@ -1,0 +1,228 @@
+{
+  "@@locale": "id",
+  "appTitle": "Ryovx Scan",
+  "appTagline": "Release Your Own Vision. eXcel.",
+  "scanHint": "Arahkan kamera ke sebuah kode",
+  "resultAnnounce": "Hasil pindai: {text}",
+  "@resultAnnounce": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "batchOn": "Mode batch",
+  "batchOff": "Mode batch aktif",
+  "batchCount": "{count} dipindai",
+  "@batchCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "batchDuplicate": "Sudah ada di batch",
+  "batchTitle": "Batch",
+  "batchEmpty": "Belum ada yang dipindai di batch ini.",
+  "batchCopyAll": "Salin semua",
+  "batchShareAll": "Bagikan semua",
+  "batchClear": "Kosongkan batch",
+  "scanLowLight": "Cahaya kurang? Nyalakan lampu kilat.",
+  "scanLowLightAction": "Nyalakan",
+  "scanTorchOn": "Nyalakan lampu kilat",
+  "scanTorchOff": "Matikan lampu kilat",
+  "scanSwitchCamera": "Ganti kamera",
+  "scanFromImage": "Pindai dari gambar",
+  "scanImageNoCode": "Tidak ada kode di gambar itu.",
+  "scanImageFailed": "Gambar itu tidak bisa dibuka.",
+  "cameraDeniedTitle": "Akses kamera dimatikan",
+  "cameraDeniedBody": "Ryovx Scan perlu kamera untuk membaca kode. Aplikasi ini tidak pernah merekam atau mengunggah apa yang dilihatnya.",
+  "cameraDeniedAction": "Buka pengaturan",
+  "cameraFailedTitle": "Kamera tidak menyala",
+  "cameraFailedBody": "Tutup aplikasi lain yang memakai kamera, lalu coba lagi.",
+  "retry": "Coba lagi",
+  "typeLink": "Tautan",
+  "typeWifi": "Jaringan Wi-Fi",
+  "typeContact": "Kontak",
+  "typeEmail": "Alamat email",
+  "typePhone": "Nomor telepon",
+  "typeSms": "Pesan teks",
+  "typeLocation": "Lokasi",
+  "typeProduct": "Kode produk",
+  "typeText": "Teks",
+  "actionCopy": "Salin",
+  "actionCopied": "Tersalin",
+  "actionShare": "Bagikan",
+  "actionShareCode": "Bagikan kode sebagai gambar",
+  "actionOpen": "Buka",
+  "actionCancel": "Batal",
+  "actionDelete": "Hapus",
+  "actionCall": "Telepon",
+  "actionSendMessage": "Kirim pesan",
+  "actionSendEmail": "Kirim email",
+  "actionOpenMaps": "Buka di peta",
+  "actionOpenLink": "Buka tautan",
+  "linkConfirmTitle": "Buka tautan ini?",
+  "linkConfirmBody": "Anda keluar dari Ryovx Scan untuk membuka alamat ini di browser.",
+  "linkInsecure": "Alamat ini tidak terenkripsi. Apa pun yang dikirim melaluinya bisa dibaca di jalan.",
+  "wifiNetwork": "Jaringan",
+  "wifiPassword": "Kata sandi",
+  "wifiSecurity": "Keamanan",
+  "wifiHidden": "Jaringan tersembunyi",
+  "wifiOpenNetwork": "Terbuka, tanpa kata sandi",
+  "wifiShowPassword": "Tampilkan kata sandi",
+  "wifiHidePassword": "Sembunyikan kata sandi",
+  "wifiOpenSettings": "Buka pengaturan Wi-Fi",
+  "contactOrganization": "Organisasi",
+  "contactJobTitle": "Jabatan",
+  "contactPhone": "Telepon",
+  "contactEmail": "Email",
+  "contactWebsite": "Situs web",
+  "contactNote": "Catatan",
+  "contactShare": "Bagikan kontak",
+  "productNumber": "Nomor",
+  "productNoLookup": "Ryovx Scan tidak punya akses jaringan, jadi tidak mencari produk.",
+  "textContent": "Teks hasil pindai",
+  "historyTitle": "Riwayat",
+  "historyEmptyTitle": "Belum ada pindaian",
+  "historyEmptyBody": "Pindaian Anda disimpan di sini, hanya di ponsel ini.",
+  "historyClear": "Hapus riwayat",
+  "historyClearTitle": "Hapus semua pindaian tersimpan?",
+  "historyClearBody": "Ini tidak bisa dibatalkan.",
+  "historyDeleted": "Terhapus",
+  "historySearch": "Cari",
+  "historySearchHint": "Cari di riwayat",
+  "historyFilterAll": "Semua",
+  "historyExport": "Ekspor",
+  "historyExportCsv": "Ekspor sebagai CSV",
+  "historyExportJson": "Ekspor sebagai JSON",
+  "historySelected": "{count} dipilih",
+  "@historySelected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "historyDeleteSelected": "Hapus pindaian terpilih",
+  "historyNoMatch": "Tidak ada yang cocok dengan pencarian itu.",
+  "timeJustNow": "Baru saja",
+  "timeToday": "Hari ini, {time}",
+  "@timeToday": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "timeYesterday": "Kemarin, {time}",
+  "@timeYesterday": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTitle": "Pengaturan",
+  "settingsScanning": "Pemindaian",
+  "settingsHaptics": "Getar saat memindai",
+  "settingsAutoTorch": "Sarankan lampu kilat saat cahaya kurang",
+  "settingsHistory": "Riwayat",
+  "settingsPrivacy": "Privasi",
+  "settingsAppearance": "Tampilan",
+  "settingsAppearanceSystem": "Sistem",
+  "settingsAppearanceLight": "Terang",
+  "settingsAppearanceDark": "Gelap",
+  "settingsLanguage": "Bahasa",
+  "settingsLanguageSystem": "Bahasa sistem",
+  "settingsLegal": "Hukum",
+  "privacyTitle": "Privasi",
+  "eulaTitle": "Perjanjian Lisensi Pengguna Akhir",
+  "consentTitle": "Sebelum mulai",
+  "consentBody": "Ryovx Scan membaca kode dengan kamera dan menyimpan semuanya di ponsel ini. Baca ketentuan lisensi, lalu terima untuk melanjutkan.",
+  "consentReadDone": "Lisensi sudah dibaca",
+  "consentAgree": "Saya sudah membaca dan menerima Perjanjian Lisensi Pengguna Akhir",
+  "consentContinue": "Lanjutkan",
+  "consentHint": "Gulir sampai akhir lisensi untuk melanjutkan.",
+  "privacyIntro": "Ryovx Scan membaca kode dengan kamera ponsel Anda. Yang dibacanya tetap di ponsel Anda.",
+  "privacyPermission": "Aplikasi ini meminta satu izin: Kamera. Tidak ada yang lain.",
+  "privacyNetwork": "Aplikasi ini sama sekali tidak punya izin jaringan, jadi tidak bisa mengirim apa pun ke mana pun. Anda bisa memeriksanya sendiri di pengaturan Android, tempat aplikasi ini tidak mencantumkan akses jaringan.",
+  "privacyCamera": "Umpan kamera dipakai untuk menemukan kode dan tidak pernah direkam atau disimpan.",
+  "privacyData": "Tanpa iklan. Tanpa analitik. Tanpa akun. Tanpa pelacakan.",
+  "privacyHistory": "Riwayat pindaian disimpan di perangkat ini dan tidak di tempat lain. Anda bisa menghapusnya dari Pengaturan.",
+  "aboutTitle": "Tentang",
+  "aboutVersion": "Versi",
+  "aboutLicence": "Lisensi",
+  "aboutLicenceValue": "GNU General Public License v3.0",
+  "aboutBody": "Ryovx Scan dibuat oleh Ryovx. Aplikasi ini melakukan satu hal: membaca kode, cepat dan privat.",
+  "formatQr": "Kode QR",
+  "formatCode": "Kode",
+  "actionFailed": "Tidak ada yang bisa membukanya di ponsel ini.",
+  "linkAddress": "Alamat",
+  "wifiCopyPassword": "Salin kata sandi",
+  "generateTitle": "Buat kode",
+  "generateContent": "Isi",
+  "generateShare": "Bagikan gambar",
+  "generateInvalid": "Isi itu tidak bisa dikodekan dalam format ini.",
+  "generateNote": "Kode digambar di ponsel. Tidak ada yang dikirim ke mana pun, dan gambar dibagikan lewat share sheet sistem, jadi hanya pergi ke tempat yang Anda kirimi.",
+  "generateLatinOnly": "Format ini hanya memuat huruf Latin. QR memuat semua bahasa.",
+  "createQr": "Kode QR",
+  "createBarcode": "Barcode",
+  "qrKind": "Isi",
+  "qrLink": "Tautan",
+  "qrText": "Teks",
+  "qrWifi": "Jaringan Wi-Fi",
+  "qrWifiOpen": "Terbuka",
+  "qrContact": "Kontak",
+  "qrEmail": "Email",
+  "qrPhone": "Nomor telepon",
+  "qrSms": "Pesan teks",
+  "qrWhatsapp": "Pesan WhatsApp",
+  "qrLocation": "Lokasi",
+  "qrEvent": "Acara kalender",
+  "qrOtp": "Kata sandi sekali pakai",
+  "qrCrypto": "Alamat Bitcoin",
+  "qrStyle": "Gaya",
+  "qrStylePlain": "Hitam di atas putih",
+  "qrStyleCustom": "Sendiri",
+  "qrStyleShape": "Bentuk modul",
+  "qrStyleSquare": "Kotak",
+  "qrStyleRounded": "Membulat",
+  "qrStyleDots": "Titik",
+  "qrStyleDiamond": "Berlian",
+  "qrStyleColour": "Warna",
+  "qrStyleGradient": "Gradien",
+  "qrStyleLogoChoose": "Pilih logo",
+  "qrStyleLogoChange": "Ganti logo",
+  "qrStyleLogoRemove": "Hapus logo",
+  "qrStyleNote": "Hitam di atas putih terbaca di semua ponsel. Logo atau gradien membuat kode lebih menarik dan bisa menghentikan pembaca di kasir, jadi simpan untuk layar dan cetakan yang Anda kendalikan.",
+  "fieldFirstName": "Nama depan",
+  "fieldLastName": "Nama belakang",
+  "fieldSubject": "Subjek",
+  "fieldMessage": "Pesan",
+  "fieldLatitude": "Lintang",
+  "fieldLongitude": "Bujur",
+  "fieldLabel": "Label",
+  "fieldTitle": "Judul",
+  "fieldPlace": "Tempat",
+  "fieldIssuer": "Penerbit",
+  "fieldAccount": "Akun",
+  "fieldSecret": "Kunci rahasia",
+  "fieldAmount": "Jumlah",
+  "fieldDurationMinutes": "{minutes} menit",
+  "@fieldDurationMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "eulaVersion": "Versi {version}",
+  "@eulaVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  }
+}

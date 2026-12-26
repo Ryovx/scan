@@ -1,0 +1,228 @@
+{
+  "@@locale": "tl",
+  "appTitle": "Ryovx Scan",
+  "appTagline": "Release Your Own Vision. eXcel.",
+  "scanHint": "Itutok ang camera sa isang code",
+  "resultAnnounce": "Na-scan ang {text}",
+  "@resultAnnounce": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "batchOn": "Batch mode",
+  "batchOff": "Naka-on ang batch mode",
+  "batchCount": "{count} na-scan",
+  "@batchCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "batchDuplicate": "Nasa batch na ito",
+  "batchTitle": "Batch",
+  "batchEmpty": "Wala pang na-scan sa batch na ito.",
+  "batchCopyAll": "Kopyahin lahat",
+  "batchShareAll": "Ibahagi lahat",
+  "batchClear": "I-empty ang batch",
+  "scanLowLight": "Madilim? Buksan ang flash.",
+  "scanLowLightAction": "Buksan",
+  "scanTorchOn": "Buksan ang flash",
+  "scanTorchOff": "Patayin ang flash",
+  "scanSwitchCamera": "Palitan ang camera",
+  "scanFromImage": "Mag-scan mula sa larawan",
+  "scanImageNoCode": "Walang code na nakita sa larawang iyon.",
+  "scanImageFailed": "Hindi mabuksan ang larawang iyon.",
+  "cameraDeniedTitle": "Naka-off ang access sa camera",
+  "cameraDeniedBody": "Kailangan ng Ryovx Scan ang camera para makabasa ng code. Hindi nito kailanman nire-record o ina-upload ang nakikita nito.",
+  "cameraDeniedAction": "Buksan ang settings",
+  "cameraFailedTitle": "Hindi nag-start ang camera",
+  "cameraFailedBody": "Isara ang ibang app na gumagamit ng camera, pagkatapos subukan muli.",
+  "retry": "Subukan muli",
+  "typeLink": "Link",
+  "typeWifi": "Wi-Fi network",
+  "typeContact": "Contact",
+  "typeEmail": "Email address",
+  "typePhone": "Numero ng telepono",
+  "typeSms": "Text message",
+  "typeLocation": "Lokasyon",
+  "typeProduct": "Product code",
+  "typeText": "Text",
+  "actionCopy": "Kopyahin",
+  "actionCopied": "Nakopya",
+  "actionShare": "Ibahagi",
+  "actionShareCode": "Ibahagi ang code bilang larawan",
+  "actionOpen": "Buksan",
+  "actionCancel": "Kanselahin",
+  "actionDelete": "Burahin",
+  "actionCall": "Tumawag",
+  "actionSendMessage": "Magpadala ng mensahe",
+  "actionSendEmail": "Magpadala ng email",
+  "actionOpenMaps": "Buksan sa maps",
+  "actionOpenLink": "Buksan ang link",
+  "linkConfirmTitle": "Buksan ang link na ito?",
+  "linkConfirmBody": "Aalis ka sa Ryovx Scan para buksan ang address na ito sa browser mo.",
+  "linkInsecure": "Hindi naka-encrypt ang address na ito. Mababasa sa daan ang anumang ipinadala dito.",
+  "wifiNetwork": "Network",
+  "wifiPassword": "Password",
+  "wifiSecurity": "Seguridad",
+  "wifiHidden": "Nakatagong network",
+  "wifiOpenNetwork": "Bukas, walang password",
+  "wifiShowPassword": "Ipakita ang password",
+  "wifiHidePassword": "Itago ang password",
+  "wifiOpenSettings": "Buksan ang Wi-Fi settings",
+  "contactOrganization": "Organisasyon",
+  "contactJobTitle": "Tungkulin",
+  "contactPhone": "Telepono",
+  "contactEmail": "Email",
+  "contactWebsite": "Website",
+  "contactNote": "Tala",
+  "contactShare": "Ibahagi ang contact",
+  "productNumber": "Numero",
+  "productNoLookup": "Walang access sa network ang Ryovx Scan, kaya hindi ito naghahanap ng produkto.",
+  "textContent": "Na-scan na text",
+  "historyTitle": "Kasaysayan",
+  "historyEmptyTitle": "Wala pang scan",
+  "historyEmptyBody": "Naka-save dito sa teleponong ito lang ang mga scan mo.",
+  "historyClear": "Burahin ang kasaysayan",
+  "historyClearTitle": "Burahin ang lahat ng naka-save na scan?",
+  "historyClearBody": "Hindi na ito maibabalik.",
+  "historyDeleted": "Nabura",
+  "historySearch": "Maghanap",
+  "historySearchHint": "Maghanap sa kasaysayan",
+  "historyFilterAll": "Lahat",
+  "historyExport": "I-export",
+  "historyExportCsv": "I-export bilang CSV",
+  "historyExportJson": "I-export bilang JSON",
+  "historySelected": "{count} ang napili",
+  "@historySelected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "historyDeleteSelected": "Burahin ang mga napiling scan",
+  "historyNoMatch": "Walang tumugma sa paghahanap na iyon.",
+  "timeJustNow": "Ngayon lang",
+  "timeToday": "Ngayon, {time}",
+  "@timeToday": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "timeYesterday": "Kahapon, {time}",
+  "@timeYesterday": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTitle": "Settings",
+  "settingsScanning": "Pag-scan",
+  "settingsHaptics": "Vibrate kapag may scan",
+  "settingsAutoTorch": "Imungkahi ang flash kapag madilim",
+  "settingsHistory": "Kasaysayan",
+  "settingsPrivacy": "Privacy",
+  "settingsAppearance": "Itsura",
+  "settingsAppearanceSystem": "System",
+  "settingsAppearanceLight": "Maliwanag",
+  "settingsAppearanceDark": "Madilim",
+  "settingsLanguage": "Wika",
+  "settingsLanguageSystem": "Wika ng system",
+  "settingsLegal": "Legal",
+  "privacyTitle": "Privacy",
+  "eulaTitle": "Kasunduan sa Lisensya ng End User",
+  "consentTitle": "Bago magsimula",
+  "consentBody": "Nagbabasa ang Ryovx Scan ng code gamit ang camera at inilalagay ang lahat sa teleponong ito. Basahin ang mga tuntunin ng lisensya, pagkatapos tanggapin ang mga ito para magpatuloy.",
+  "consentReadDone": "Nabasa ang lisensya",
+  "consentAgree": "Nabasa ko at tinatanggap ko ang Kasunduan sa Lisensya ng End User",
+  "consentContinue": "Magpatuloy",
+  "consentHint": "Mag-scroll hanggang sa dulo ng lisensya para magpatuloy.",
+  "privacyIntro": "Nagbabasa ang Ryovx Scan ng code gamit ang camera ng telepono mo. Nananatili sa telepono mo ang nababasa nito.",
+  "privacyPermission": "Isang pahintulot lang ang hinihingi nito: Camera. Wala nang iba.",
+  "privacyNetwork": "Wala itong pahintulot sa network, kaya wala itong maipapadala kahit saan. Makikita mo ito mismo sa settings ng Android, kung saan walang nakalistang network access ang app.",
+  "privacyCamera": "Ginagamit ang camera para humanap ng code at hindi ito kailanman nire-record o nise-save.",
+  "privacyData": "Walang ads. Walang analytics. Walang account. Walang tracking.",
+  "privacyHistory": "Naka-save sa device na ito lang ang kasaysayan ng scan. Mabubura mo ito sa Settings.",
+  "aboutTitle": "Tungkol",
+  "aboutVersion": "Bersyon",
+  "aboutLicence": "Lisensya",
+  "aboutLicenceValue": "GNU General Public License v3.0",
+  "aboutBody": "Ginawa ng Ryovx ang Ryovx Scan. Isang bagay lang ang ginagawa nito: nagbabasa ng code, mabilis at pribado.",
+  "formatQr": "QR code",
+  "formatCode": "Code",
+  "actionFailed": "Walang makakabukas niyan sa teleponong ito.",
+  "linkAddress": "Address",
+  "wifiCopyPassword": "Kopyahin ang password",
+  "generateTitle": "Gumawa ng code",
+  "generateContent": "Nilalaman",
+  "generateShare": "Ibahagi ang larawan",
+  "generateInvalid": "Hindi ma-encode ang nilalamang iyan sa format na ito.",
+  "generateNote": "Ginagawa ang code sa telepono. Walang ipinapadala kahit saan, at ibinabahagi ang larawan sa share sheet ng system, kaya pupunta lang ito kung saan mo ipadala.",
+  "generateLatinOnly": "Latin na character lang ang kaya ng format na ito. Kaya ng QR ang lahat ng wika.",
+  "createQr": "QR code",
+  "createBarcode": "Barcode",
+  "qrKind": "Nilalaman",
+  "qrLink": "Link",
+  "qrText": "Text",
+  "qrWifi": "Wi-Fi network",
+  "qrWifiOpen": "Bukas",
+  "qrContact": "Contact",
+  "qrEmail": "Email",
+  "qrPhone": "Numero ng telepono",
+  "qrSms": "Text message",
+  "qrWhatsapp": "Mensahe sa WhatsApp",
+  "qrLocation": "Lokasyon",
+  "qrEvent": "Event sa kalendaryo",
+  "qrOtp": "One-time password",
+  "qrCrypto": "Bitcoin address",
+  "qrStyle": "Istilo",
+  "qrStylePlain": "Itim sa puti",
+  "qrStyleCustom": "Sarili",
+  "qrStyleShape": "Hugis ng module",
+  "qrStyleSquare": "Parisukat",
+  "qrStyleRounded": "Bilog ang sulok",
+  "qrStyleDots": "Tuldok",
+  "qrStyleDiamond": "Diyamante",
+  "qrStyleColour": "Kulay",
+  "qrStyleGradient": "Gradient",
+  "qrStyleLogoChoose": "Pumili ng logo",
+  "qrStyleLogoChange": "Palitan ang logo",
+  "qrStyleLogoRemove": "Alisin ang logo",
+  "qrStyleNote": "Nababasa ang itim sa puti sa lahat ng telepono. Pinapaganda ng logo o gradient ang code at maaaring hadlangan ang reader sa counter, kaya itabi ang mga ito para sa screen at print na kontrolado mo.",
+  "fieldFirstName": "Pangalan",
+  "fieldLastName": "Apelyido",
+  "fieldSubject": "Paksa",
+  "fieldMessage": "Mensahe",
+  "fieldLatitude": "Latitude",
+  "fieldLongitude": "Longitude",
+  "fieldLabel": "Label",
+  "fieldTitle": "Pamagat",
+  "fieldPlace": "Lugar",
+  "fieldIssuer": "Tagapagbigay",
+  "fieldAccount": "Account",
+  "fieldSecret": "Secret key",
+  "fieldAmount": "Halaga",
+  "fieldDurationMinutes": "{minutes} min",
+  "@fieldDurationMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "eulaVersion": "Bersyon {version}",
+  "@eulaVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  }
+}

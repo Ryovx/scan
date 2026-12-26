@@ -40,15 +40,17 @@ class SettingsPage extends StatelessWidget {
             _SectionHeader(l10n.settingsAppearance),
             Padding(
               padding: const EdgeInsets.fromLTRB(20, 4, 20, 8),
-              child: SegmentedButton<Appearance>(
-                showSelectedIcon: false,
-                segments: [
-                  ButtonSegment(value: Appearance.system, label: Text(l10n.settingsAppearanceSystem)),
-                  ButtonSegment(value: Appearance.light, label: Text(l10n.settingsAppearanceLight)),
-                  ButtonSegment(value: Appearance.dark, label: Text(l10n.settingsAppearanceDark)),
+              child: Wrap(
+                spacing: 8,
+                runSpacing: 8,
+                children: [
+                  for (final appearance in Appearance.values)
+                    ChoiceChip(
+                      label: Text(_appearanceLabel(l10n, appearance)),
+                      selected: scope.preferences.appearance == appearance,
+                      onSelected: (_) => scope.preferences.setAppearance(appearance),
+                    ),
                 ],
-                selected: {scope.preferences.appearance},
-                onSelectionChanged: (selection) => scope.preferences.setAppearance(selection.first),
               ),
             ),
             ListTile(
@@ -169,3 +171,9 @@ class _SectionHeader extends StatelessWidget {
     );
   }
 }
+
+String _appearanceLabel(AppLocalizations l10n, Appearance appearance) => switch (appearance) {
+      Appearance.system => l10n.settingsAppearanceSystem,
+      Appearance.light => l10n.settingsAppearanceLight,
+      Appearance.dark => l10n.settingsAppearanceDark,
+    };
