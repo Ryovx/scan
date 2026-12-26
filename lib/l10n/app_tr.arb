@@ -1,0 +1,228 @@
+{
+  "@@locale": "tr",
+  "appTitle": "Ryovx Scan",
+  "appTagline": "Release Your Own Vision. eXcel.",
+  "scanHint": "Kamerayı bir koda doğrultun",
+  "resultAnnounce": "{text} okundu",
+  "@resultAnnounce": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "batchOn": "Toplu mod",
+  "batchOff": "Toplu mod açık",
+  "batchCount": "{count} okundu",
+  "batchDuplicate": "Zaten grupta",
+  "batchTitle": "Toplu okuma",
+  "batchEmpty": "Bu grupta henüz bir şey okunmadı.",
+  "batchCopyAll": "Tümünü kopyala",
+  "batchShareAll": "Tümünü paylaş",
+  "batchClear": "Grubu temizle",
+  "@batchCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanLowLight": "Işık az mı? Flaşı açın.",
+  "scanLowLightAction": "Aç",
+  "scanTorchOn": "Flaşı aç",
+  "scanTorchOff": "Flaşı kapat",
+  "scanSwitchCamera": "Kamerayı değiştir",
+  "scanFromImage": "Görselden okut",
+  "scanImageNoCode": "Bu görselde kod bulunamadı.",
+  "scanImageFailed": "Bu görsel açılamadı.",
+  "cameraDeniedTitle": "Kamera erişimi kapalı",
+  "cameraDeniedBody": "Ryovx Scan kodları okumak için kameraya ihtiyaç duyar. Gördüklerini asla kaydetmez veya yüklemez.",
+  "cameraDeniedAction": "Ayarları aç",
+  "cameraFailedTitle": "Kamera başlamadı",
+  "cameraFailedBody": "Kamerayı kullanan başka bir uygulamayı kapatıp yeniden deneyin.",
+  "retry": "Yeniden dene",
+  "typeLink": "Bağlantı",
+  "typeWifi": "Wi-Fi ağı",
+  "typeContact": "Kişi",
+  "typeEmail": "E-posta adresi",
+  "typePhone": "Telefon numarası",
+  "typeSms": "Kısa mesaj",
+  "typeLocation": "Konum",
+  "typeProduct": "Ürün kodu",
+  "typeText": "Metin",
+  "actionCopy": "Kopyala",
+  "actionCopied": "Kopyalandı",
+  "actionShare": "Paylaş",
+  "actionShareCode": "Kodu görsel olarak paylaş",
+  "actionOpen": "Aç",
+  "actionCancel": "Vazgeç",
+  "actionDelete": "Sil",
+  "actionCall": "Ara",
+  "actionSendMessage": "Mesaj gönder",
+  "actionSendEmail": "E-posta gönder",
+  "actionOpenMaps": "Haritada aç",
+  "actionOpenLink": "Bağlantıyı aç",
+  "linkConfirmTitle": "Bu bağlantı açılsın mı?",
+  "linkConfirmBody": "Bu adresi tarayıcınızda açmak için Ryovx Scan'den ayrılıyorsunuz.",
+  "linkInsecure": "Bu adres şifreli değil. Üzerinden gönderilen her şey yolda okunabilir.",
+  "wifiNetwork": "Ağ",
+  "wifiPassword": "Şifre",
+  "wifiSecurity": "Güvenlik",
+  "wifiHidden": "Gizli ağ",
+  "wifiOpenNetwork": "Açık, şifresiz",
+  "wifiShowPassword": "Şifreyi göster",
+  "wifiHidePassword": "Şifreyi gizle",
+  "wifiOpenSettings": "Wi-Fi ayarlarını aç",
+  "contactOrganization": "Kurum",
+  "contactJobTitle": "Görev",
+  "contactPhone": "Telefon",
+  "contactEmail": "E-posta",
+  "contactWebsite": "Web sitesi",
+  "contactNote": "Not",
+  "contactShare": "Kişiyi paylaş",
+  "productNumber": "Numara",
+  "productNoLookup": "Ryovx Scan ağa erişemez, bu yüzden ürün sorgusu yapmaz.",
+  "textContent": "Okunan metin",
+  "historyTitle": "Geçmiş",
+  "historyEmptyTitle": "Henüz okuma yok",
+  "historyEmptyBody": "Okuduğunuz kodlar burada, yalnızca bu telefonda saklanır.",
+  "historyClear": "Geçmişi temizle",
+  "historyClearTitle": "Kayıtlı tüm okumalar silinsin mi?",
+  "historyClearBody": "Bu işlem geri alınamaz.",
+  "historyDeleted": "Silindi",
+  "historySearch": "Ara",
+  "historySearchHint": "Geçmişte ara",
+  "historyFilterAll": "Tümü",
+  "historyExport": "Dışa aktar",
+  "historyExportCsv": "CSV olarak aktar",
+  "historyExportJson": "JSON olarak aktar",
+  "historySelected": "{count} seçili",
+  "historyDeleteSelected": "Seçili okumaları sil",
+  "historyNoMatch": "Bu aramayla eşleşen bir şey yok.",
+  "@historySelected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "timeJustNow": "Az önce",
+  "timeToday": "Bugün, {time}",
+  "@timeToday": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "timeYesterday": "Dün, {time}",
+  "@timeYesterday": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTitle": "Ayarlar",
+  "settingsScanning": "Okuma",
+  "settingsHaptics": "Okurken titret",
+  "settingsAutoTorch": "Az ışıkta flaşı öner",
+  "settingsHistory": "Geçmiş",
+  "settingsPrivacy": "Gizlilik",
+  "settingsAppearance": "Görünüm",
+  "settingsAppearanceSystem": "Sistem",
+  "settingsAppearanceLight": "Açık",
+  "settingsAppearanceDark": "Koyu",
+  "settingsLanguage": "Dil",
+  "settingsLanguageSystem": "Sistem dili",
+  "settingsLegal": "Yasal",
+  "privacyTitle": "Gizlilik",
+  "eulaTitle": "Son Kullanıcı Lisans Sözleşmesi",
+  "consentTitle": "Başlamadan önce",
+  "consentBody": "Ryovx Scan kodları kamerayla okur ve her şeyi bu telefonda tutar. Lisans koşullarını okuyun, devam etmek için kabul edin.",
+  "consentReadDone": "Lisans okundu",
+  "consentAgree": "Son Kullanıcı Lisans Sözleşmesi'ni okudum ve kabul ediyorum",
+  "consentContinue": "Devam et",
+  "consentHint": "Devam etmek için lisansın sonuna kadar kaydırın.",
+  "privacyIntro": "Ryovx Scan kodları telefonunuzun kamerasıyla okur. Okuduğu her şey telefonunuzda kalır.",
+  "privacyPermission": "Tek bir izin ister: Kamera. Başkası yok.",
+  "privacyNetwork": "Ağ izni hiç yok, bu yüzden hiçbir yere bir şey gönderemez. Bunu Android ayarlarından kendiniz doğrulayabilirsiniz; uygulama orada hiçbir ağ erişimi göstermez.",
+  "privacyCamera": "Kamera görüntüsü kod bulmak için kullanılır, asla kaydedilmez veya saklanmaz.",
+  "privacyData": "Reklam yok. Analiz yok. Hesap yok. İzleme yok.",
+  "privacyHistory": "Okuma geçmişi bu cihazda saklanır, başka hiçbir yerde değil. Ayarlardan silebilirsiniz.",
+  "aboutTitle": "Hakkında",
+  "aboutVersion": "Sürüm",
+  "aboutLicence": "Lisans",
+  "aboutLicenceValue": "GNU General Public License v3.0",
+  "aboutBody": "Ryovx Scan, Ryovx tarafından geliştirilir. Tek bir şey yapar: kodları hızlı ve gizli biçimde okur.",
+  "formatQr": "QR kod",
+  "formatCode": "Kod",
+  "actionFailed": "Bu telefonda bunu açabilecek bir şey yok.",
+  "linkAddress": "Adres",
+  "wifiCopyPassword": "Şifreyi kopyala",
+  "generateTitle": "Kod oluştur",
+  "generateContent": "İçerik",
+  "generateShare": "Görseli paylaş",
+  "generateInvalid": "Bu içerik bu biçimde kodlanamaz.",
+  "generateNote": "Kod telefonda çizilir. Hiçbir yere gönderilmez ve görsel sistemin paylaşım sayfasıyla çıkar, yani yalnızca sizin gönderdiğiniz yere gider.",
+  "generateLatinOnly": "Bu biçim yalnızca Latin karakterleri taşır. QR her dili taşır.",
+  "createQr": "QR kod",
+  "createBarcode": "Barkod",
+  "qrKind": "İçerik",
+  "qrLink": "Bağlantı",
+  "qrText": "Metin",
+  "qrWifi": "Wi-Fi ağı",
+  "qrWifiOpen": "Açık",
+  "qrContact": "Kişi",
+  "qrEmail": "E-posta",
+  "qrPhone": "Telefon numarası",
+  "qrSms": "Kısa mesaj",
+  "qrWhatsapp": "WhatsApp mesajı",
+  "qrLocation": "Konum",
+  "qrEvent": "Takvim etkinliği",
+  "qrOtp": "Tek kullanımlık şifre",
+  "qrCrypto": "Bitcoin adresi",
+  "qrStyle": "Stil",
+  "qrStylePlain": "Beyaz üzerine siyah",
+  "qrStyleCustom": "Özel",
+  "qrStyleShape": "Modül biçimi",
+  "qrStyleSquare": "Kareler",
+  "qrStyleRounded": "Yuvarlak",
+  "qrStyleDots": "Noktalar",
+  "qrStyleDiamond": "Elmaslar",
+  "qrStyleColour": "Renk",
+  "qrStyleGradient": "Renk geçişi",
+  "qrStyleLogoChoose": "Logo seç",
+  "qrStyleLogoChange": "Logoyu değiştir",
+  "qrStyleLogoRemove": "Logoyu kaldır",
+  "qrStyleNote": "Beyaz üzerine siyah her telefonda okunur. Logo veya renk geçişi kodu güzelleştirir ama kasada okuyucuyu durdurabilir; onları denetiminizdeki ekranlar ve baskılar için saklayın.",
+  "fieldFirstName": "Ad",
+  "fieldLastName": "Soyad",
+  "fieldSubject": "Konu",
+  "fieldMessage": "Mesaj",
+  "fieldLatitude": "Enlem",
+  "fieldLongitude": "Boylam",
+  "fieldLabel": "Etiket",
+  "fieldTitle": "Başlık",
+  "fieldPlace": "Yer",
+  "fieldIssuer": "Veren",
+  "fieldAccount": "Hesap",
+  "fieldSecret": "Gizli anahtar",
+  "fieldAmount": "Tutar",
+  "fieldDurationMinutes": "{minutes} dk",
+  "@fieldDurationMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "eulaVersion": "Sürüm {version}",
+  "@eulaVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  }
+}

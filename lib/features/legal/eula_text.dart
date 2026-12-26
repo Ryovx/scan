@@ -146,6 +146,52 @@ const Map<String, List<EulaSection>> _eulaSections = {
       "Ces conditions sont régies par le droit de la République arabe d'Égypte. Les questions peuvent être posées sur github.com/Ryovx/scan/issues.",
     ),
   ],
+  'tr': [
+    EulaSection(
+      '1. Bu sözleşme',
+      "Bu Son Kullanıcı Lisans Sözleşmesi, Ryovx Scan uygulaması için sizinle Ryovx arasında yapılmıştır. Uygulamayı kurmak veya kullanmak kabul ettiğiniz anlamına gelir. Kabul etmiyorsanız uygulamayı kullanmayın.",
+    ),
+    EulaSection(
+      '2. Size verilen lisans',
+      "Ryovx, sahip olduğunuz veya denetlediğiniz cihazlarda Ryovx Scan'i kullanmanız için size ücretsiz, kişisel, münhasır olmayan ve devredilemez bir lisans verir. Uygulama GNU General Public License v3.0 ile yayımlanır ve kaynak kodu bu lisansla yönetilir.",
+    ),
+    EulaSection(
+      '3. Uygulama ne yapar',
+      "Ryovx Scan QR kodları ve barkodları kamerayla okur, oluşturmasını istediğiniz kodları çizer. Ağ izni yoktur, hesabı yoktur, ölçümleme yapmaz. Okuduğu veya oluşturduğu her şey cihazınızda kalır.",
+    ),
+    EulaSection(
+      '4. Kodlar başkalarından gelir',
+      "Bir kodu onu üreten yazar. Ryovx Scan kodun içeriğini gösterir, ancak bir bağlantının, Wi-Fi ağının, ödeme adresinin veya başka bir içeriğin güvenli ya da doğru olduğunu denetlemez. Bağlantı açmak, ağa katılmak veya adrese ödeme yapmak sizin kararınızdır.",
+    ),
+    EulaSection(
+      '5. Oluşturduğunuz kodlar',
+      "Kodladığınız içerikten siz sorumlusunuz. Uygulamayı hukuka aykırı, yanıltıcı veya başkasının kimliğine bürünen kodlar oluşturmak için kullanmayın.",
+    ),
+    EulaSection(
+      '6. Gizliliğiniz',
+      "Uygulama sizinle ilgili hiçbir şey toplamaz ve hiçbir yere bir şey göndermez. Okuma geçmişi bu cihazda saklanır ve ayarlardan her zaman silinebilir.",
+    ),
+    EulaSection(
+      '7. Garanti yok',
+      "Ryovx Scan olduğu gibi sunulur, hiçbir garanti verilmez. Ryovx her kodun okunacağını, oluşturduğu bir kodun her cihazda okunacağını veya bir koddan okunan içeriğin güvenli olduğunu taahhüt etmez.",
+    ),
+    EulaSection(
+      '8. Sorumluluğun sınırları',
+      "Yasanın izin verdiği ölçüde Ryovx, uygulamayı kullanmanızdan veya okuduğunuz ya da oluşturduğunuz içerikten doğan kayıp ve zararlardan sorumlu değildir. Buradaki hiçbir hüküm, yaşadığınız yerdeki tüketici hukukundan doğan haklarınızı sınırlamaz.",
+    ),
+    EulaSection(
+      '9. Koşulların değişmesi',
+      "Bu koşullar yeni bir sürümle değişebilir. Değiştiğinde uygulama yeni sürümü gösterir ve devam etmeden önce kabul etmenizi ister.",
+    ),
+    EulaSection(
+      '10. Lisansın sona ermesi',
+      "Uygulamayı kaldırarak istediğiniz zaman sona erdirebilirsiniz. Bu koşulları ihlal ederseniz de sona erer.",
+    ),
+    EulaSection(
+      '11. Uygulanacak hukuk ve iletişim',
+      "Bu koşullar Mısır Arap Cumhuriyeti hukukuna tabidir. Sorular github.com/Ryovx/scan/issues adresinden iletilebilir.",
+    ),
+  ],
   'ja': [
     EulaSection(
       '1. 本契約について',
