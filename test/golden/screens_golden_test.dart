@@ -86,7 +86,7 @@ void main() {
     'text': PayloadParser.parse('Gate 4, floor 2, meeting room B', BarcodeFormat.qrCode),
   };
 
-  for (final locale in const [Locale('en'), Locale('ar'), Locale('fr'), Locale('ja'), Locale('tr'), Locale('zh')]) {
+  for (final locale in const [Locale('en'), Locale('ar'), Locale('fr'), Locale('ja'), Locale('tr'), Locale('ur'), Locale('zh')]) {
     for (final scale in const [1.0, 1.6]) {
       final suffix = '${locale.languageCode}_${scale == 1.0 ? 'normal' : 'large'}';
       for (final entry in payloads.entries) {

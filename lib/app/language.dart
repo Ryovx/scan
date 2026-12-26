@@ -1,6 +1,6 @@
 const String systemLanguage = 'system';
 
-const List<String> appLanguageCodes = ['en', 'ar', 'fr', 'ja', 'tr', 'zh'];
+const List<String> appLanguageCodes = ['en', 'ar', 'fr', 'ja', 'tr', 'ur', 'zh'];
 
 const Map<String, String> appLanguageNames = {
   'en': 'English',
@@ -8,6 +8,7 @@ const Map<String, String> appLanguageNames = {
   'fr': 'Français',
   'ja': '日本語',
   'tr': 'Türkçe',
+  'ur': 'اردو',
   'zh': '中文',
 };
 

@@ -1,0 +1,228 @@
+{
+  "@@locale": "ur",
+  "appTitle": "Ryovx Scan",
+  "appTagline": "Release Your Own Vision. eXcel.",
+  "scanHint": "کیمرہ کسی کوڈ کی طرف رکھیں",
+  "resultAnnounce": "اسکین ہوا: {text}",
+  "@resultAnnounce": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "batchOn": "بیچ موڈ",
+  "batchOff": "بیچ موڈ آن",
+  "batchCount": "{count} اسکین ہوئے",
+  "@batchCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "batchDuplicate": "پہلے ہی بیچ میں ہے",
+  "batchTitle": "بیچ",
+  "batchEmpty": "اس بیچ میں ابھی کوئی اسکین نہیں ہوا۔",
+  "batchCopyAll": "سب کاپی کریں",
+  "batchShareAll": "سب شیئر کریں",
+  "batchClear": "بیچ خالی کریں",
+  "scanLowLight": "روشنی کم ہے؟ فلیش آن کریں۔",
+  "scanLowLightAction": "آن کریں",
+  "scanTorchOn": "فلیش آن کریں",
+  "scanTorchOff": "فلیش بند کریں",
+  "scanSwitchCamera": "کیمرہ تبدیل کریں",
+  "scanFromImage": "تصویر سے اسکین کریں",
+  "scanImageNoCode": "اس تصویر میں کوئی کوڈ نہیں ملا۔",
+  "scanImageFailed": "وہ تصویر کھولی نہیں جا سکی۔",
+  "cameraDeniedTitle": "کیمرہ تک رسائی بند ہے",
+  "cameraDeniedBody": "Ryovx Scan کو کوڈ پڑھنے کے لیے کیمرہ چاہیے۔ یہ جو دیکھتا ہے اسے کبھی ریکارڈ یا اپ لوڈ نہیں کرتا۔",
+  "cameraDeniedAction": "ترتیبات کھولیں",
+  "cameraFailedTitle": "کیمرہ شروع نہیں ہوا",
+  "cameraFailedBody": "کیمرہ استعمال کرنے والی کوئی دوسری ایپ بند کریں، پھر دوبارہ کوشش کریں۔",
+  "retry": "دوبارہ کوشش کریں",
+  "typeLink": "لنک",
+  "typeWifi": "وائی فائی نیٹ ورک",
+  "typeContact": "رابطہ",
+  "typeEmail": "ای میل پتہ",
+  "typePhone": "فون نمبر",
+  "typeSms": "متن پیغام",
+  "typeLocation": "مقام",
+  "typeProduct": "پروڈکٹ کوڈ",
+  "typeText": "متن",
+  "actionCopy": "کاپی",
+  "actionCopied": "کاپی ہو گیا",
+  "actionShare": "شیئر",
+  "actionShareCode": "کوڈ تصویر کے طور پر شیئر کریں",
+  "actionOpen": "کھولیں",
+  "actionCancel": "منسوخ",
+  "actionDelete": "حذف کریں",
+  "actionCall": "کال کریں",
+  "actionSendMessage": "پیغام بھیجیں",
+  "actionSendEmail": "ای میل بھیجیں",
+  "actionOpenMaps": "نقشے میں کھولیں",
+  "actionOpenLink": "لنک کھولیں",
+  "linkConfirmTitle": "یہ لنک کھولیں؟",
+  "linkConfirmBody": "آپ یہ پتہ براؤزر میں کھولنے کے لیے Ryovx Scan سے باہر جا رہے ہیں۔",
+  "linkInsecure": "یہ پتہ خفیہ نہیں ہے۔ اس پر بھیجی گئی ہر چیز راستے میں پڑھی جا سکتی ہے۔",
+  "wifiNetwork": "نیٹ ورک",
+  "wifiPassword": "پاس ورڈ",
+  "wifiSecurity": "سیکیورٹی",
+  "wifiHidden": "چھپا ہوا نیٹ ورک",
+  "wifiOpenNetwork": "کھلا، پاس ورڈ نہیں",
+  "wifiShowPassword": "پاس ورڈ دکھائیں",
+  "wifiHidePassword": "پاس ورڈ چھپائیں",
+  "wifiOpenSettings": "وائی فائی ترتیبات کھولیں",
+  "contactOrganization": "ادارہ",
+  "contactJobTitle": "عہدہ",
+  "contactPhone": "فون",
+  "contactEmail": "ای میل",
+  "contactWebsite": "ویب سائٹ",
+  "contactNote": "نوٹ",
+  "contactShare": "رابطہ شیئر کریں",
+  "productNumber": "نمبر",
+  "productNoLookup": "Ryovx Scan کے پاس نیٹ ورک تک رسائی نہیں، اس لیے یہ پروڈکٹ تلاش نہیں کرتا۔",
+  "textContent": "اسکین شدہ متن",
+  "historyTitle": "تاریخ",
+  "historyEmptyTitle": "ابھی کوئی اسکین نہیں",
+  "historyEmptyBody": "آپ کے اسکین یہیں، صرف اسی فون پر محفوظ ہوتے ہیں۔",
+  "historyClear": "تاریخ صاف کریں",
+  "historyClearTitle": "ہر محفوظ اسکین حذف کریں؟",
+  "historyClearBody": "اسے واپس نہیں کیا جا سکتا۔",
+  "historyDeleted": "حذف ہو گیا",
+  "historySearch": "تلاش",
+  "historySearchHint": "تاریخ میں تلاش کریں",
+  "historyFilterAll": "سب",
+  "historyExport": "برآمد کریں",
+  "historyExportCsv": "CSV کے طور پر برآمد کریں",
+  "historyExportJson": "JSON کے طور پر برآمد کریں",
+  "historySelected": "{count} منتخب",
+  "@historySelected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "historyDeleteSelected": "منتخب اسکین حذف کریں",
+  "historyNoMatch": "اس تلاش سے کچھ نہیں ملا۔",
+  "timeJustNow": "ابھی",
+  "timeToday": "آج، {time}",
+  "@timeToday": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "timeYesterday": "کل، {time}",
+  "@timeYesterday": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTitle": "ترتیبات",
+  "settingsScanning": "اسکیننگ",
+  "settingsHaptics": "اسکین پر کمپن",
+  "settingsAutoTorch": "کم روشنی میں فلیش تجویز کریں",
+  "settingsHistory": "تاریخ",
+  "settingsPrivacy": "رازداری",
+  "settingsAppearance": "ظاہری شکل",
+  "settingsAppearanceSystem": "سسٹم",
+  "settingsAppearanceLight": "روشن",
+  "settingsAppearanceDark": "گہرا",
+  "settingsLanguage": "زبان",
+  "settingsLanguageSystem": "سسٹم کی زبان",
+  "settingsLegal": "قانونی",
+  "privacyTitle": "رازداری",
+  "eulaTitle": "اختتامی صارف لائسنس معاہدہ",
+  "consentTitle": "شروع کرنے سے پہلے",
+  "consentBody": "Ryovx Scan کیمرے سے کوڈ پڑھتا ہے اور سب کچھ اسی فون پر رکھتا ہے۔ لائسنس کی شرائط پڑھیں، پھر جاری رکھنے کے لیے انہیں قبول کریں۔",
+  "consentReadDone": "لائسنس پڑھ لیا",
+  "consentAgree": "میں نے اختتامی صارف لائسنس معاہدہ پڑھ لیا اور قبول کرتا ہوں",
+  "consentContinue": "جاری رکھیں",
+  "consentHint": "جاری رکھنے کے لیے لائسنس کے آخر تک اسکرول کریں۔",
+  "privacyIntro": "Ryovx Scan آپ کے فون کے کیمرے سے کوڈ پڑھتا ہے۔ جو پڑھا جاتا ہے وہ آپ کے فون پر ہی رہتا ہے۔",
+  "privacyPermission": "یہ صرف ایک اجازت مانگتا ہے: کیمرہ۔ اس کے علاوہ کوئی نہیں۔",
+  "privacyNetwork": "اس کے پاس نیٹ ورک کی اجازت بالکل نہیں، اس لیے یہ کچھ بھی کہیں نہیں بھیج سکتا۔ آپ خود اینڈرائیڈ کی ترتیبات میں دیکھ سکتے ہیں، جہاں ایپ کسی نیٹ ورک تک رسائی نہیں دکھاتی۔",
+  "privacyCamera": "کیمرے کی فیڈ صرف کوڈ ڈھونڈنے کے لیے استعمال ہوتی ہے اور کبھی ریکارڈ یا محفوظ نہیں ہوتی۔",
+  "privacyData": "نہ اشتہار۔ نہ تجزیات۔ نہ اکاؤنٹ۔ نہ ٹریکنگ۔",
+  "privacyHistory": "اسکین کی تاریخ اسی ڈیوائس پر محفوظ ہوتی ہے، کہیں اور نہیں۔ آپ اسے ترتیبات سے حذف کر سکتے ہیں۔",
+  "aboutTitle": "تعارف",
+  "aboutVersion": "ورژن",
+  "aboutLicence": "لائسنس",
+  "aboutLicenceValue": "GNU General Public License v3.0",
+  "aboutBody": "Ryovx Scan کو Ryovx بناتا ہے۔ یہ ایک کام کرتا ہے: کوڈ پڑھنا، تیز اور نجی طور پر۔",
+  "formatQr": "QR کوڈ",
+  "formatCode": "کوڈ",
+  "actionFailed": "اس فون پر کوئی چیز اسے نہیں کھول سکتی۔",
+  "linkAddress": "پتہ",
+  "wifiCopyPassword": "پاس ورڈ کاپی کریں",
+  "generateTitle": "کوڈ بنائیں",
+  "generateContent": "مواد",
+  "generateShare": "تصویر شیئر کریں",
+  "generateInvalid": "یہ مواد اس فارمیٹ میں انکوڈ نہیں ہو سکتا۔",
+  "generateNote": "کوڈ فون پر بنایا جاتا ہے۔ کہیں کچھ نہیں بھیجا جاتا، اور تصویر سسٹم کے شیئر شیٹ سے شیئر ہوتی ہے، تو یہ صرف وہیں جاتی ہے جہاں آپ بھیجتے ہیں۔",
+  "generateLatinOnly": "یہ فارمیٹ صرف لاطینی حروف لے سکتا ہے۔ QR ہر زبان لے سکتا ہے۔",
+  "createQr": "QR کوڈ",
+  "createBarcode": "بارکوڈ",
+  "qrKind": "مواد",
+  "qrLink": "لنک",
+  "qrText": "متن",
+  "qrWifi": "وائی فائی نیٹ ورک",
+  "qrWifiOpen": "کھلا",
+  "qrContact": "رابطہ",
+  "qrEmail": "ای میل",
+  "qrPhone": "فون نمبر",
+  "qrSms": "متن پیغام",
+  "qrWhatsapp": "واٹس ایپ پیغام",
+  "qrLocation": "مقام",
+  "qrEvent": "کیلنڈر تقریب",
+  "qrOtp": "یک وقتی پاس ورڈ",
+  "qrCrypto": "بٹ کوائن پتہ",
+  "qrStyle": "انداز",
+  "qrStylePlain": "سفید پر سادہ سیاہ",
+  "qrStyleCustom": "حسبِ ضرورت",
+  "qrStyleShape": "ماڈیول کی شکل",
+  "qrStyleSquare": "مربع",
+  "qrStyleRounded": "گول کنارے",
+  "qrStyleDots": "نقطے",
+  "qrStyleDiamond": "ہیرے",
+  "qrStyleColour": "رنگ",
+  "qrStyleGradient": "گریڈینٹ",
+  "qrStyleLogoChoose": "لوگو منتخب کریں",
+  "qrStyleLogoChange": "لوگو تبدیل کریں",
+  "qrStyleLogoRemove": "لوگو ہٹائیں",
+  "qrStyleNote": "سفید پر سیاہ ہر فون پر پڑھا جاتا ہے۔ لوگو یا گریڈینٹ کوڈ کو بہتر دکھاتا ہے اور کاؤنٹر پر ریڈر روک سکتا ہے، اس لیے انہیں ان اسکرینوں اور پرنٹ کے لیے رکھیں جو آپ کے قابو میں ہیں۔",
+  "fieldFirstName": "پہلا نام",
+  "fieldLastName": "آخری نام",
+  "fieldSubject": "موضوع",
+  "fieldMessage": "پیغام",
+  "fieldLatitude": "عرض بلد",
+  "fieldLongitude": "طول بلد",
+  "fieldLabel": "لیبل",
+  "fieldTitle": "عنوان",
+  "fieldPlace": "جگہ",
+  "fieldIssuer": "جاری کنندہ",
+  "fieldAccount": "اکاؤنٹ",
+  "fieldSecret": "خفیہ کلید",
+  "fieldAmount": "رقم",
+  "fieldDurationMinutes": "{minutes} منٹ",
+  "@fieldDurationMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "eulaVersion": "ورژن {version}",
+  "@eulaVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  }
+}
