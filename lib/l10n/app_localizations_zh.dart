@@ -19,6 +19,11 @@ class AppLocalizationsZh extends AppLocalizations {
   String get scanHint => '将摄像头对准二维码或条形码';
 
   @override
+  String resultAnnounce(String text) {
+    return '已读取 $text';
+  }
+
+  @override
   String get batchOn => '批量扫描';
 
   @override

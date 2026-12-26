@@ -117,6 +117,12 @@ abstract class AppLocalizations {
   /// **'Point the camera at a code'**
   String get scanHint;
 
+  /// No description provided for @resultAnnounce.
+  ///
+  /// In en, this message translates to:
+  /// **'Scanned {text}'**
+  String resultAnnounce(String text);
+
   /// No description provided for @batchOn.
   ///
   /// In en, this message translates to:

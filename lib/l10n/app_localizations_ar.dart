@@ -19,6 +19,11 @@ class AppLocalizationsAr extends AppLocalizations {
   String get scanHint => 'وجّه الكاميرا نحو الرمز';
 
   @override
+  String resultAnnounce(String text) {
+    return 'تم قراءة $text';
+  }
+
+  @override
   String get batchOn => 'وضع الدفعة';
 
   @override

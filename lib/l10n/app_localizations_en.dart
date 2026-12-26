@@ -19,6 +19,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get scanHint => 'Point the camera at a code';
 
   @override
+  String resultAnnounce(String text) {
+    return 'Scanned $text';
+  }
+
+  @override
   String get batchOn => 'Batch mode';
 
   @override

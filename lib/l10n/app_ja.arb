@@ -3,6 +3,14 @@
   "appTitle": "Ryovx Scan",
   "appTagline": "Release Your Own Vision. eXcel.",
   "scanHint": "カメラをコードに向けてください",
+  "resultAnnounce": "{text} を読み取りました",
+  "@resultAnnounce": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
   "batchOn": "連続読み取り",
   "batchOff": "連続読み取り中",
   "batchCount": "{count} 件",

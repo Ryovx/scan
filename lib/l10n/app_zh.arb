@@ -3,6 +3,14 @@
   "appTitle": "Ryovx Scan",
   "appTagline": "Release Your Own Vision. eXcel.",
   "scanHint": "将摄像头对准二维码或条形码",
+  "resultAnnounce": "已读取 {text}",
+  "@resultAnnounce": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
   "batchOn": "批量扫描",
   "batchOff": "批量模式已开",
   "batchCount": "已扫描 {count} 个",

@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/semantics.dart';
 import 'package:flutter/services.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
 
@@ -181,6 +182,12 @@ class _ScannerPageState extends State<ScannerPage> with WidgetsBindingObserver {
     final scope = AppScope.of(context);
     final payload = PayloadParser.parse(value, format);
     await scope.history.add(value, format);
+    if (!ExternalSession.scanning.value && mounted) {
+      SemanticsService.announce(
+        AppLocalizations.of(context).resultAnnounce(payload.headline),
+        Directionality.of(context),
+      );
+    }
     if (ExternalSession.scanning.value) {
       await ExternalSession.complete(value, format.name);
       return;
@@ -314,6 +321,7 @@ class _ScannerPageState extends State<ScannerPage> with WidgetsBindingObserver {
                     onBatch: _toggleBatch,
                     batchOn: _batchMode,
                     batchCount: _batch.count,
+                    onPickImage: _scanFromImage,
                   ),
                   const Spacer(),
                   ValueListenableBuilder<bool>(

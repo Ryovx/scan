@@ -19,6 +19,11 @@ class AppLocalizationsJa extends AppLocalizations {
   String get scanHint => 'カメラをコードに向けてください';
 
   @override
+  String resultAnnounce(String text) {
+    return '$text を読み取りました';
+  }
+
+  @override
   String get batchOn => '連続読み取り';
 
   @override

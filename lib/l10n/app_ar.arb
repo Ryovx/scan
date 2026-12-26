@@ -3,6 +3,14 @@
   "appTitle": "Ryovx Scan",
   "appTagline": "Release Your Own Vision. eXcel.",
   "scanHint": "وجّه الكاميرا نحو الرمز",
+  "resultAnnounce": "تم قراءة {text}",
+  "@resultAnnounce": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
   "batchOn": "وضع الدفعة",
   "batchOff": "وضع الدفعة مفعّل",
   "batchCount": "{count} مقروء",

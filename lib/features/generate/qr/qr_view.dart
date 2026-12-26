@@ -311,17 +311,23 @@ class _QrViewState extends State<QrView> {
       runSpacing: 10,
       children: [
         for (final colour in qrPalette)
-          GestureDetector(
+          Semantics(
+            button: true,
+            selected: colour == selected,
+            label: AppLocalizations.of(context).qrStyleColour,
             onTap: () => onPick(colour),
-            child: Container(
-              width: 34,
-              height: 34,
-              decoration: BoxDecoration(
-                color: colour,
-                shape: BoxShape.circle,
-                border: Border.all(
-                  color: colour == selected ? Theme.of(context).colorScheme.primary : Colors.transparent,
-                  width: 3,
+            child: GestureDetector(
+              onTap: () => onPick(colour),
+              child: Container(
+                width: 34,
+                height: 34,
+                decoration: BoxDecoration(
+                  color: colour,
+                  shape: BoxShape.circle,
+                  border: Border.all(
+                    color: colour == selected ? Theme.of(context).colorScheme.primary : Colors.transparent,
+                    width: 3,
+                  ),
                 ),
               ),
             ),

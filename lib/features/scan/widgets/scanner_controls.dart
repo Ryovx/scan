@@ -73,6 +73,7 @@ class ScannerTopBar extends StatelessWidget {
     required this.onBatch,
     required this.batchOn,
     required this.batchCount,
+    required this.onPickImage,
   });
 
   final VoidCallback onHistory;
@@ -81,6 +82,7 @@ class ScannerTopBar extends StatelessWidget {
   final VoidCallback onBatch;
   final bool batchOn;
   final int batchCount;
+  final VoidCallback onPickImage;
 
   @override
   Widget build(BuildContext context) {
@@ -105,6 +107,7 @@ class ScannerTopBar extends StatelessWidget {
               ),
             ),
           const Spacer(),
+          _RoundButton(tooltip: l10n.scanFromImage, icon: Icons.image_outlined, onPressed: onPickImage),
           _RoundButton(tooltip: l10n.historyTitle, icon: Icons.history_rounded, onPressed: onHistory),
           _RoundButton(tooltip: l10n.settingsTitle, icon: Icons.tune_rounded, onPressed: onSettings),
         ],
