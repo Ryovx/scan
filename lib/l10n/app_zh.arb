@@ -81,6 +81,22 @@
   "historyClearTitle": "删除所有已保存的扫描记录？",
   "historyClearBody": "此操作无法撤销。",
   "historyDeleted": "已删除",
+  "historySearch": "搜索",
+  "historySearchHint": "搜索记录",
+  "historyFilterAll": "全部",
+  "historyExport": "导出",
+  "historyExportCsv": "导出为 CSV",
+  "historyExportJson": "导出为 JSON",
+  "historySelected": "已选 {count} 项",
+  "historyDeleteSelected": "删除所选记录",
+  "historyNoMatch": "没有匹配的内容。",
+  "@historySelected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "timeJustNow": "刚刚",
   "timeToday": "今天 {time}",
   "timeYesterday": "昨天 {time}",

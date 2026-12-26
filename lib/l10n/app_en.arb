@@ -81,6 +81,22 @@
   "historyClearTitle": "Delete every saved scan?",
   "historyClearBody": "This cannot be undone.",
   "historyDeleted": "Deleted",
+  "historySearch": "Search",
+  "historySearchHint": "Search history",
+  "historyFilterAll": "All",
+  "historyExport": "Export",
+  "historyExportCsv": "Export as CSV",
+  "historyExportJson": "Export as JSON",
+  "historySelected": "{count} selected",
+  "historyDeleteSelected": "Delete the selected scans",
+  "historyNoMatch": "Nothing matches that search.",
+  "@historySelected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "timeJustNow": "Just now",
   "timeToday": "Today, {time}",
   "@timeToday": {

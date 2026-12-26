@@ -81,6 +81,22 @@
   "historyClearTitle": "حذف كل ما حُفظ في السجل؟",
   "historyClearBody": "لا يمكن التراجع عن هذا.",
   "historyDeleted": "تم الحذف",
+  "historySearch": "بحث",
+  "historySearchHint": "ابحث في السجل",
+  "historyFilterAll": "الكل",
+  "historyExport": "تصدير",
+  "historyExportCsv": "تصدير CSV",
+  "historyExportJson": "تصدير JSON",
+  "historySelected": "{count} محدد",
+  "historyDeleteSelected": "احذف المقروء المحدد",
+  "historyNoMatch": "لا شيء يطابق هذا البحث.",
+  "@historySelected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "timeJustNow": "الآن",
   "timeToday": "اليوم، {time}",
   "timeYesterday": "أمس، {time}",

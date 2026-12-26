@@ -240,6 +240,35 @@ class AppLocalizationsEn extends AppLocalizations {
   String get historyDeleted => 'Deleted';
 
   @override
+  String get historySearch => 'Search';
+
+  @override
+  String get historySearchHint => 'Search history';
+
+  @override
+  String get historyFilterAll => 'All';
+
+  @override
+  String get historyExport => 'Export';
+
+  @override
+  String get historyExportCsv => 'Export as CSV';
+
+  @override
+  String get historyExportJson => 'Export as JSON';
+
+  @override
+  String historySelected(int count) {
+    return '$count selected';
+  }
+
+  @override
+  String get historyDeleteSelected => 'Delete the selected scans';
+
+  @override
+  String get historyNoMatch => 'Nothing matches that search.';
+
+  @override
   String get timeJustNow => 'Just now';
 
   @override

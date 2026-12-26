@@ -234,6 +234,35 @@ class AppLocalizationsJa extends AppLocalizations {
   String get historyDeleted => '削除しました';
 
   @override
+  String get historySearch => '検索';
+
+  @override
+  String get historySearchHint => '履歴を検索';
+
+  @override
+  String get historyFilterAll => 'すべて';
+
+  @override
+  String get historyExport => '書き出し';
+
+  @override
+  String get historyExportCsv => 'CSV で書き出す';
+
+  @override
+  String get historyExportJson => 'JSON で書き出す';
+
+  @override
+  String historySelected(int count) {
+    return '$count 件を選択中';
+  }
+
+  @override
+  String get historyDeleteSelected => '選択した項目を削除';
+
+  @override
+  String get historyNoMatch => '一致する項目がありません。';
+
+  @override
   String get timeJustNow => 'たった今';
 
   @override

@@ -11,6 +11,7 @@ OUTPUT = ROOT / 'assets' / 'fonts'
 
 EXTRA = ''.join(chr(code) for code in range(0x20, 0x7F))
 EXTRA += '،؛؟ـ«»…—“”‘’°±×÷€£¥'
+EXTRA += '上午下午年月日时分秒、。「」・ー！？（）'
 
 LANGUAGES = {
     'ja': {'arb': 'app_ja.arb', 'font': 'NotoSansJP-Subset.ttf'},

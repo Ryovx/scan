@@ -543,6 +543,60 @@ abstract class AppLocalizations {
   /// **'Deleted'**
   String get historyDeleted;
 
+  /// No description provided for @historySearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Search'**
+  String get historySearch;
+
+  /// No description provided for @historySearchHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Search history'**
+  String get historySearchHint;
+
+  /// No description provided for @historyFilterAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get historyFilterAll;
+
+  /// No description provided for @historyExport.
+  ///
+  /// In en, this message translates to:
+  /// **'Export'**
+  String get historyExport;
+
+  /// No description provided for @historyExportCsv.
+  ///
+  /// In en, this message translates to:
+  /// **'Export as CSV'**
+  String get historyExportCsv;
+
+  /// No description provided for @historyExportJson.
+  ///
+  /// In en, this message translates to:
+  /// **'Export as JSON'**
+  String get historyExportJson;
+
+  /// No description provided for @historySelected.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} selected'**
+  String historySelected(int count);
+
+  /// No description provided for @historyDeleteSelected.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete the selected scans'**
+  String get historyDeleteSelected;
+
+  /// No description provided for @historyNoMatch.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing matches that search.'**
+  String get historyNoMatch;
+
   /// No description provided for @timeJustNow.
   ///
   /// In en, this message translates to:

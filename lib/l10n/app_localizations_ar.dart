@@ -240,6 +240,35 @@ class AppLocalizationsAr extends AppLocalizations {
   String get historyDeleted => 'تم الحذف';
 
   @override
+  String get historySearch => 'بحث';
+
+  @override
+  String get historySearchHint => 'ابحث في السجل';
+
+  @override
+  String get historyFilterAll => 'الكل';
+
+  @override
+  String get historyExport => 'تصدير';
+
+  @override
+  String get historyExportCsv => 'تصدير CSV';
+
+  @override
+  String get historyExportJson => 'تصدير JSON';
+
+  @override
+  String historySelected(int count) {
+    return '$count محدد';
+  }
+
+  @override
+  String get historyDeleteSelected => 'احذف المقروء المحدد';
+
+  @override
+  String get historyNoMatch => 'لا شيء يطابق هذا البحث.';
+
+  @override
   String get timeJustNow => 'الآن';
 
   @override

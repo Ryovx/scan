@@ -51,6 +51,16 @@ final class HistoryStore extends ChangeNotifier {
     await _persist();
   }
 
+  Future<void> removeMany(Iterable<String> ids) async {
+    final removing = ids.toSet();
+    if (removing.isEmpty) return;
+    final before = _records.length;
+    _records.removeWhere((record) => removing.contains(record.id));
+    if (_records.length == before) return;
+    notifyListeners();
+    await _persist();
+  }
+
   Future<void> remove(String id) async {
     final index = _records.indexWhere((record) => record.id == id);
     if (index < 0) return;

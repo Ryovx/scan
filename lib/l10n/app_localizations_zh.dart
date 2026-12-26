@@ -234,6 +234,35 @@ class AppLocalizationsZh extends AppLocalizations {
   String get historyDeleted => '已删除';
 
   @override
+  String get historySearch => '搜索';
+
+  @override
+  String get historySearchHint => '搜索记录';
+
+  @override
+  String get historyFilterAll => '全部';
+
+  @override
+  String get historyExport => '导出';
+
+  @override
+  String get historyExportCsv => '导出为 CSV';
+
+  @override
+  String get historyExportJson => '导出为 JSON';
+
+  @override
+  String historySelected(int count) {
+    return '已选 $count 项';
+  }
+
+  @override
+  String get historyDeleteSelected => '删除所选记录';
+
+  @override
+  String get historyNoMatch => '没有匹配的内容。';
+
+  @override
   String get timeJustNow => '刚刚';
 
   @override
