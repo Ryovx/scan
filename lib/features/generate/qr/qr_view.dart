@@ -114,6 +114,7 @@ class _QrViewState extends State<QrView> {
       children: [
         DropdownButtonFormField<QrKind>(
           initialValue: _kind,
+          isExpanded: true,
           decoration: InputDecoration(labelText: l10n.qrKind, border: const OutlineInputBorder()),
           items: [
             for (final kind in QrKind.values)
@@ -124,7 +125,7 @@ class _QrViewState extends State<QrView> {
                   children: [
                     Icon(kind.icon, size: 20),
                     const SizedBox(width: 12),
-                    Text(kind.label(l10n)),
+                    Flexible(child: Text(kind.label(l10n), overflow: TextOverflow.ellipsis)),
                   ],
                 ),
               ),

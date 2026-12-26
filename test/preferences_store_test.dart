@@ -27,7 +27,7 @@ void main() {
     final preferences = PreferencesStore.inMemory();
     await preferences.setLanguage('ar');
     expect(preferences.locale, const Locale('ar'));
-    await preferences.setLanguage('fr');
+    await preferences.setLanguage('de');
     expect(preferences.language, systemLanguage);
     expect(preferences.locale, isNull);
   });

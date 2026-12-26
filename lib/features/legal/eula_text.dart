@@ -100,6 +100,52 @@ const Map<String, List<EulaSection>> _eulaSections = {
       'تخضع هذه الشروط لقوانين جمهورية مصر العربية. ويمكن طرح الأسئلة على github.com/Ryovx/scan/issues.',
     ),
   ],
+  'fr': [
+    EulaSection(
+      '1. Ce contrat',
+      "Ce contrat de licence utilisateur final est conclu entre vous et Ryovx pour l'application Ryovx Scan. Installer ou utiliser l'application vaut acceptation. Si vous ne l'acceptez pas, n'utilisez pas l'application.",
+    ),
+    EulaSection(
+      '2. La licence accordée',
+      "Ryovx vous accorde une licence personnelle, non exclusive et non transférable d'utiliser Ryovx Scan sur les appareils que vous possédez ou contrôlez, à titre gratuit. L'application est publiée sous la GNU General Public License v3.0, et cette licence régit son code source.",
+    ),
+    EulaSection(
+      "3. Ce que fait l'application",
+      "Ryovx Scan lit les codes QR et les codes-barres avec la caméra et dessine les codes que vous lui demandez de créer. Elle n'a aucune autorisation réseau, aucun compte et aucune mesure d'audience. Tout ce qu'elle lit ou crée reste sur votre appareil.",
+    ),
+    EulaSection(
+      "4. Les codes viennent d'autres personnes",
+      "Un code est écrit par celui qui l'a fabriqué. Ryovx Scan vous montre ce qu'il contient, mais ne vérifie pas qu'un lien, un réseau Wi-Fi, une adresse de paiement ou tout autre contenu est sûr ou vrai. Ouvrir un lien, rejoindre un réseau ou payer une adresse reste votre décision.",
+    ),
+    EulaSection(
+      '5. Les codes que vous créez',
+      "Vous êtes responsable de ce que vous encodez. N'utilisez pas l'application pour créer des codes illicites ou trompeurs, ni pour usurper l'identité de quelqu'un d'autre.",
+    ),
+    EulaSection(
+      '6. Votre vie privée',
+      "L'application ne collecte rien sur vous et n'envoie rien nulle part. L'historique des scans est stocké sur cet appareil et peut être supprimé à tout moment depuis les réglages.",
+    ),
+    EulaSection(
+      '7. Absence de garantie',
+      "Ryovx Scan est fourni en l'état, sans garantie d'aucune sorte. Ryovx ne promet pas que chaque code sera lu, qu'un code créé sera lisible sur tous les appareils, ni que le contenu lu dans un code est sûr.",
+    ),
+    EulaSection(
+      '8. Limites de responsabilité',
+      "Dans la mesure permise par la loi, Ryovx n'est pas responsable des pertes ou dommages résultant de votre usage de l'application ou des contenus que vous avez scannés ou créés. Rien ici ne limite les droits que vous tenez de la loi sur la consommation de votre pays.",
+    ),
+    EulaSection(
+      '9. Modification de ces conditions',
+      "Ces conditions peuvent changer avec une nouvelle version. Le cas échéant, l'application affiche la nouvelle version et vous demande de l'accepter avant de continuer.",
+    ),
+    EulaSection(
+      '10. Fin de la licence',
+      "Vous pouvez y mettre fin à tout moment en désinstallant l'application. Elle prend aussi fin si vous enfreignez ces conditions.",
+    ),
+    EulaSection(
+      '11. Droit applicable et contact',
+      "Ces conditions sont régies par le droit de la République arabe d'Égypte. Les questions peuvent être posées sur github.com/Ryovx/scan/issues.",
+    ),
+  ],
   'ja': [
     EulaSection(
       '1. 本契約について',

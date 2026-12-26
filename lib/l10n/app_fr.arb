@@ -1,0 +1,228 @@
+{
+  "@@locale": "fr",
+  "appTitle": "Ryovx Scan",
+  "appTagline": "Release Your Own Vision. eXcel.",
+  "scanHint": "Pointez la caméra vers un code",
+  "resultAnnounce": "{text} scanné",
+  "@resultAnnounce": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "batchOn": "Mode lot",
+  "batchOff": "Mode lot activé",
+  "batchCount": "{count} scannés",
+  "batchDuplicate": "Déjà dans le lot",
+  "batchTitle": "Lot",
+  "batchEmpty": "Rien de scanné dans ce lot pour le moment.",
+  "batchCopyAll": "Tout copier",
+  "batchShareAll": "Tout partager",
+  "batchClear": "Vider le lot",
+  "@batchCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanLowLight": "Peu de lumière ? Allumez le flash.",
+  "scanLowLightAction": "Allumer",
+  "scanTorchOn": "Allumer le flash",
+  "scanTorchOff": "Éteindre le flash",
+  "scanSwitchCamera": "Changer de caméra",
+  "scanFromImage": "Scanner depuis une image",
+  "scanImageNoCode": "Aucun code trouvé dans cette image.",
+  "scanImageFailed": "Cette image n'a pas pu être ouverte.",
+  "cameraDeniedTitle": "L'accès à la caméra est désactivé",
+  "cameraDeniedBody": "Ryovx Scan a besoin de la caméra pour lire les codes. Il n'enregistre ni n'envoie jamais ce qu'il voit.",
+  "cameraDeniedAction": "Ouvrir les réglages",
+  "cameraFailedTitle": "La caméra n'a pas démarré",
+  "cameraFailedBody": "Fermez toute autre application qui utilise la caméra, puis réessayez.",
+  "retry": "Réessayer",
+  "typeLink": "Lien",
+  "typeWifi": "Réseau Wi-Fi",
+  "typeContact": "Contact",
+  "typeEmail": "Adresse e-mail",
+  "typePhone": "Numéro de téléphone",
+  "typeSms": "Message texte",
+  "typeLocation": "Lieu",
+  "typeProduct": "Code produit",
+  "typeText": "Texte",
+  "actionCopy": "Copier",
+  "actionCopied": "Copié",
+  "actionShare": "Partager",
+  "actionShareCode": "Partager le code en image",
+  "actionOpen": "Ouvrir",
+  "actionCancel": "Annuler",
+  "actionDelete": "Supprimer",
+  "actionCall": "Appeler",
+  "actionSendMessage": "Envoyer un message",
+  "actionSendEmail": "Envoyer un e-mail",
+  "actionOpenMaps": "Ouvrir dans la carte",
+  "actionOpenLink": "Ouvrir le lien",
+  "linkConfirmTitle": "Ouvrir ce lien ?",
+  "linkConfirmBody": "Vous quittez Ryovx Scan pour ouvrir cette adresse dans votre navigateur.",
+  "linkInsecure": "Cette adresse n'est pas chiffrée. Ce qui y circule peut être lu en chemin.",
+  "wifiNetwork": "Réseau",
+  "wifiPassword": "Mot de passe",
+  "wifiSecurity": "Sécurité",
+  "wifiHidden": "Réseau masqué",
+  "wifiOpenNetwork": "Ouvert, sans mot de passe",
+  "wifiShowPassword": "Afficher le mot de passe",
+  "wifiHidePassword": "Masquer le mot de passe",
+  "wifiOpenSettings": "Ouvrir les réglages Wi-Fi",
+  "contactOrganization": "Organisation",
+  "contactJobTitle": "Fonction",
+  "contactPhone": "Téléphone",
+  "contactEmail": "E-mail",
+  "contactWebsite": "Site web",
+  "contactNote": "Note",
+  "contactShare": "Partager le contact",
+  "productNumber": "Numéro",
+  "productNoLookup": "Ryovx Scan n'a aucun accès au réseau, il ne cherche donc pas les produits.",
+  "textContent": "Texte scanné",
+  "historyTitle": "Historique",
+  "historyEmptyTitle": "Aucun scan pour le moment",
+  "historyEmptyBody": "Les codes que vous scannez sont enregistrés ici, sur ce téléphone uniquement.",
+  "historyClear": "Effacer l'historique",
+  "historyClearTitle": "Supprimer tous les scans enregistrés ?",
+  "historyClearBody": "Cette action est irréversible.",
+  "historyDeleted": "Supprimé",
+  "historySearch": "Rechercher",
+  "historySearchHint": "Rechercher dans l'historique",
+  "historyFilterAll": "Tout",
+  "historyExport": "Exporter",
+  "historyExportCsv": "Exporter en CSV",
+  "historyExportJson": "Exporter en JSON",
+  "historySelected": "{count} sélectionnés",
+  "historyDeleteSelected": "Supprimer les scans sélectionnés",
+  "historyNoMatch": "Rien ne correspond à cette recherche.",
+  "@historySelected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "timeJustNow": "À l'instant",
+  "timeToday": "Aujourd'hui, {time}",
+  "@timeToday": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "timeYesterday": "Hier, {time}",
+  "@timeYesterday": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTitle": "Réglages",
+  "settingsScanning": "Scan",
+  "settingsHaptics": "Vibrer au scan",
+  "settingsAutoTorch": "Proposer le flash en faible lumière",
+  "settingsHistory": "Historique",
+  "settingsPrivacy": "Confidentialité",
+  "settingsAppearance": "Apparence",
+  "settingsAppearanceSystem": "Système",
+  "settingsAppearanceLight": "Clair",
+  "settingsAppearanceDark": "Sombre",
+  "settingsLanguage": "Langue",
+  "settingsLanguageSystem": "Langue du système",
+  "settingsLegal": "Mentions légales",
+  "privacyTitle": "Confidentialité",
+  "eulaTitle": "Contrat de licence utilisateur final",
+  "consentTitle": "Avant de commencer",
+  "consentBody": "Ryovx Scan lit les codes avec la caméra et garde tout sur ce téléphone. Lisez les conditions de la licence, puis acceptez-les pour continuer.",
+  "consentReadDone": "Licence lue",
+  "consentAgree": "J'ai lu et j'accepte le contrat de licence utilisateur final",
+  "consentContinue": "Continuer",
+  "consentHint": "Faites défiler jusqu'à la fin de la licence pour continuer.",
+  "privacyIntro": "Ryovx Scan lit les codes avec la caméra de votre téléphone. Ce qu'il lit reste sur votre téléphone.",
+  "privacyPermission": "Il demande une seule autorisation : la caméra. Aucune autre.",
+  "privacyNetwork": "Il n'a aucune autorisation réseau, il ne peut donc rien envoyer nulle part. Vous pouvez le vérifier vous-même dans les réglages Android, où l'application n'apparaît avec aucun accès réseau.",
+  "privacyCamera": "Le flux de la caméra sert à trouver des codes et n'est jamais enregistré ni conservé.",
+  "privacyData": "Aucune publicité. Aucune analyse. Aucun compte. Aucun suivi.",
+  "privacyHistory": "L'historique des scans est stocké sur cet appareil et nulle part ailleurs. Vous pouvez le supprimer depuis les réglages.",
+  "aboutTitle": "À propos",
+  "aboutVersion": "Version",
+  "aboutLicence": "Licence",
+  "aboutLicenceValue": "GNU General Public License v3.0",
+  "aboutBody": "Ryovx Scan est développé par Ryovx. Il fait une chose : lire des codes, vite et en privé.",
+  "formatQr": "Code QR",
+  "formatCode": "Code",
+  "actionFailed": "Rien sur ce téléphone ne peut ouvrir cela.",
+  "linkAddress": "Adresse",
+  "wifiCopyPassword": "Copier le mot de passe",
+  "generateTitle": "Créer un code",
+  "generateContent": "Contenu",
+  "generateShare": "Partager l'image",
+  "generateInvalid": "Ce contenu ne peut pas être encodé dans ce format.",
+  "generateNote": "Le code est dessiné sur le téléphone. Rien n'est envoyé nulle part, et l'image part par le partage du système, donc uniquement là où vous l'envoyez.",
+  "generateLatinOnly": "Ce format ne porte que des caractères latins. Le QR porte toutes les langues.",
+  "createQr": "Code QR",
+  "createBarcode": "Code-barres",
+  "qrKind": "Contenu",
+  "qrLink": "Lien",
+  "qrText": "Texte",
+  "qrWifi": "Réseau Wi-Fi",
+  "qrWifiOpen": "Ouvert",
+  "qrContact": "Contact",
+  "qrEmail": "E-mail",
+  "qrPhone": "Numéro de téléphone",
+  "qrSms": "Message texte",
+  "qrWhatsapp": "Message WhatsApp",
+  "qrLocation": "Lieu",
+  "qrEvent": "Événement",
+  "qrOtp": "Mot de passe à usage unique",
+  "qrCrypto": "Adresse Bitcoin",
+  "qrStyle": "Style",
+  "qrStylePlain": "Noir sur blanc",
+  "qrStyleCustom": "Personnalisé",
+  "qrStyleShape": "Forme des modules",
+  "qrStyleSquare": "Carrés",
+  "qrStyleRounded": "Arrondis",
+  "qrStyleDots": "Points",
+  "qrStyleDiamond": "Losanges",
+  "qrStyleColour": "Couleur",
+  "qrStyleGradient": "Dégradé",
+  "qrStyleLogoChoose": "Choisir un logo",
+  "qrStyleLogoChange": "Changer le logo",
+  "qrStyleLogoRemove": "Retirer le logo",
+  "qrStyleNote": "Le noir sur blanc se lit sur tous les téléphones. Un logo ou un dégradé embellit le code et peut l'empêcher d'être lu en caisse : gardez-les pour les écrans et les impressions que vous maîtrisez.",
+  "fieldFirstName": "Prénom",
+  "fieldLastName": "Nom",
+  "fieldSubject": "Objet",
+  "fieldMessage": "Message",
+  "fieldLatitude": "Latitude",
+  "fieldLongitude": "Longitude",
+  "fieldLabel": "Libellé",
+  "fieldTitle": "Titre",
+  "fieldPlace": "Lieu",
+  "fieldIssuer": "Émetteur",
+  "fieldAccount": "Compte",
+  "fieldSecret": "Clé secrète",
+  "fieldAmount": "Montant",
+  "fieldDurationMinutes": "{minutes} min",
+  "@fieldDurationMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "eulaVersion": "Version {version}",
+  "@eulaVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  }
+}
