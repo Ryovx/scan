@@ -316,6 +316,7 @@ class _QrViewState extends State<QrView> {
             selected: colour == selected,
             label: AppLocalizations.of(context).qrStyleColour,
             onTap: () => onPick(colour),
+            excludeSemantics: true,
             child: GestureDetector(
               onTap: () => onPick(colour),
               child: Container(
