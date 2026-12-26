@@ -53,6 +53,7 @@
   "actionCopy": "コピー",
   "actionCopied": "コピーしました",
   "actionShare": "共有",
+  "actionShareCode": "コードを画像で共有",
   "actionOpen": "開く",
   "actionCancel": "キャンセル",
   "actionDelete": "削除",

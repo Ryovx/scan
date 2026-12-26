@@ -53,6 +53,7 @@
   "actionCopy": "复制",
   "actionCopied": "已复制",
   "actionShare": "分享",
+  "actionShareCode": "把码作为图片分享",
   "actionOpen": "打开",
   "actionCancel": "取消",
   "actionDelete": "删除",

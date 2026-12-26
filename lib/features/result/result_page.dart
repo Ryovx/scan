@@ -1,4 +1,10 @@
+import 'dart:io';
+
 import 'package:flutter/material.dart';
+import 'package:path_provider/path_provider.dart';
+import 'package:share_plus/share_plus.dart';
+
+import '../../api/code_writer.dart';
 
 import '../../app/scope.dart';
 import '../../core/barcode/model/scan_payload.dart';
@@ -25,7 +31,17 @@ class ResultPage extends StatelessWidget {
     final scheme = Theme.of(context).colorScheme;
 
     return Scaffold(
-      appBar: AppBar(title: Text(payloadKindLabel(l10n, payload.kind))),
+      appBar: AppBar(
+        title: Text(payloadKindLabel(l10n, payload.kind)),
+        actions: [
+          IconButton(
+            tooltip: l10n.actionShareCode,
+            icon: const Icon(Icons.qr_code_2_rounded),
+            onPressed: () => _shareCode(context),
+          ),
+          const SizedBox(width: 4),
+        ],
+      ),
       body: SafeArea(
         top: false,
         child: ListView(
@@ -233,4 +249,13 @@ class ResultPage extends StatelessWidget {
   }
 
   Future<void> _share(BuildContext context) => ExternalActions.share(payload.raw);
+
+  Future<void> _shareCode(BuildContext context) async {
+    final png = CodeWriter.qr(payload.raw);
+    if (png == null) return;
+    final directory = await getTemporaryDirectory();
+    final file = File('${directory.path}/ryovx-scan-code.png');
+    await file.writeAsBytes(png);
+    await SharePlus.instance.share(ShareParams(files: [XFile(file.path, mimeType: 'image/png')]));
+  }
 }

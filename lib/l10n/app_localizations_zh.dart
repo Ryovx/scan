@@ -131,6 +131,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get actionShare => '分享';
 
   @override
+  String get actionShareCode => '把码作为图片分享';
+
+  @override
   String get actionOpen => '打开';
 
   @override

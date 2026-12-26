@@ -333,6 +333,12 @@ abstract class AppLocalizations {
   /// **'Share'**
   String get actionShare;
 
+  /// No description provided for @actionShareCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Share the code as an image'**
+  String get actionShareCode;
+
   /// No description provided for @actionOpen.
   ///
   /// In en, this message translates to:

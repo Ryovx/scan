@@ -53,6 +53,7 @@
   "actionCopy": "Copy",
   "actionCopied": "Copied",
   "actionShare": "Share",
+  "actionShareCode": "Share the code as an image",
   "actionOpen": "Open",
   "actionCancel": "Cancel",
   "actionDelete": "Delete",

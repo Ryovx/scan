@@ -133,6 +133,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get actionShare => 'مشاركة';
 
   @override
+  String get actionShareCode => 'شارك الرمز كصورة';
+
+  @override
   String get actionOpen => 'فتح';
 
   @override

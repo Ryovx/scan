@@ -133,6 +133,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get actionShare => 'Share';
 
   @override
+  String get actionShareCode => 'Share the code as an image';
+
+  @override
   String get actionOpen => 'Open';
 
   @override

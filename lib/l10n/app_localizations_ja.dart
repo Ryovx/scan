@@ -131,6 +131,9 @@ class AppLocalizationsJa extends AppLocalizations {
   String get actionShare => '共有';
 
   @override
+  String get actionShareCode => 'コードを画像で共有';
+
+  @override
   String get actionOpen => '開く';
 
   @override
